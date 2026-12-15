@@ -1,0 +1,31 @@
+# WW2 in Color: The Before the Number Archive
+
+> An open archive of AI-colorized photographs of the Holocaust and World War II, with the real story behind every picture. 85 historical photographs of Auschwitz and the Holocaust, colorized with AI assistance by the YouTube channel Before the Number (https://www.youtube.com/@beforethenumber). Each photograph has a date, place, people identified, the original archive source and the story behind it.
+
+Credit format: "Colorized by Before the Number (https://www.youtube.com/@beforethenumber). Original: [archive]."
+Author: Guilherme Miranda (Before the Number). Books: the Before the Number series on Amazon (https://www.amazon.com/dp/B0HQ2Q64ZP).
+
+## Collections
+- [Auschwitz in Color: 17 Real Photographs](https://superaplicativos.github.io/ww2-colorized-photos/collections/auschwitz-in-color/index.html): Seventeen historical photographs of Auschwitz, colorized: the arrival of Hungarian Jews in May 1944 from the Auschwitz Album, Allied aerial reconnaissance of Birkenau and Monowitz, and the liberation of the camp by the Soviet army in January 1945.
+- [The Höcker Album in Color: The SS Photo Album From Auschwitz](https://superaplicativos.github.io/ww2-colorized-photos/collections/hoecker-album/index.html): Sixty-eight photographs from the private album of SS officer Karl Höcker, adjutant to the last commandant of Auschwitz, colorized. Taken between June 1944 and January 1945, they show the SS staff of Auschwitz at leisure: the Solahütte retreat, Josef Mengele, Rudolf Höss and Josef Kramer, hunting parties, the opening of the SS hospital and a visit to the Jawischowitz coal mine.
+
+## Documentaries (YouTube)
+- [Pictures of Auschwitz - 17 Real Photos That Show the Holocaust Like Never Before](https://www.youtube.com/watch?v=7ZmEjyWNFks): 17 real photographs of Auschwitz in color: the arrivals of May 1944, the selection on the ramp, Allied aerial photos and the liberation in January 1945.
+- [Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color](https://www.youtube.com/watch?v=6RboXS6ld_Q): Part 1 of the Höcker Album series: the private photo album of the adjutant of the Auschwitz commandant, with Josef Mengele, Rudolf Höss and the SS at the Solahütte retreat, in color.
+- [The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2)](https://www.youtube.com/watch?v=TAFBzIv7pFc): Part 2 of the Höcker Album series: shooting practice, a hunting lodge, winter hunts and an SS funeral in the last winter of Auschwitz, in color.
+- [The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine](https://www.youtube.com/watch?v=FRiUiwj_unI): Part 3 of the Höcker Album series: the new SS hospital, the doctors of Auschwitz and the Jawischowitz coal mine where prisoners were forced to work, in color.
+- [Pictures of Auschwitz Taken by a Prisoner: The Story of Wilhelm Brasse (Prisoner 3444)](https://www.youtube.com/watch?v=UM0HfWSLtgU): The true story of Wilhelm Brasse, the prisoner forced to photograph Auschwitz, who refused to burn the photos and saved about 38,000 faces.
+
+## Books
+- Before the Number #1, 26947: Czesława Kwoka, the 14-year-old Polish girl whose Auschwitz prisoner photos became a symbol of the Holocaust.
+- Before the Number #2, 121097: Jacques Stroumsa, the violinist of Auschwitz, who survived by playing in the camp orchestra.
+- Before the Number #3, 29236: Filip Müller, a Sonderkommando survivor who worked for almost three years beside the gas chambers.
+- Before the Number #4, 4859: Witold Pilecki, the Polish officer who volunteered to be imprisoned in Auschwitz to report on it.
+- Before the Number #5, 918: Kazimierz Piechowski, the prisoner who escaped Auschwitz dressed as an SS officer in a stolen car.
+- Before the Number #6, 243: Jerzy Bielecki and Cyla Cybulska, a love story and an escape from Auschwitz in 1944.
+- Before the Number #7, 3444: Wilhelm Brasse, the prisoner forced to photograph Auschwitz, who refused to burn the photos.
+
+## Data
+- [Full text of every photo](https://superaplicativos.github.io/ww2-colorized-photos/llms-full.txt)
+- [Catalog JSON](https://github.com/superaplicativos/ww2-colorized-photos/blob/main/catalog/photos.json)
+- [Credits and rights](https://superaplicativos.github.io/ww2-colorized-photos/rights.html)

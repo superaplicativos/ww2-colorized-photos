@@ -1,0 +1,1192 @@
+# WW2 in Color: The Before the Number Archive
+
+> An open archive of AI-colorized photographs of the Holocaust and World War II, with the real story behind every picture. 85 historical photographs of Auschwitz and the Holocaust, colorized with AI assistance by the YouTube channel Before the Number (https://www.youtube.com/@beforethenumber). Each photograph has a date, place, people identified, the original archive source and the story behind it.
+
+Credit format: "Colorized by Before the Number (https://www.youtube.com/@beforethenumber). Original: [archive]."
+Author: Guilherme Miranda (Before the Number). Books: the Before the Number series on Amazon (https://www.amazon.com/dp/B0HQ2Q64ZP).
+
+## Collections
+- [Auschwitz in Color: 17 Real Photographs](https://superaplicativos.github.io/ww2-colorized-photos/collections/auschwitz-in-color/index.html): Seventeen historical photographs of Auschwitz, colorized: the arrival of Hungarian Jews in May 1944 from the Auschwitz Album, Allied aerial reconnaissance of Birkenau and Monowitz, and the liberation of the camp by the Soviet army in January 1945.
+- [The Höcker Album in Color: The SS Photo Album From Auschwitz](https://superaplicativos.github.io/ww2-colorized-photos/collections/hoecker-album/index.html): Sixty-eight photographs from the private album of SS officer Karl Höcker, adjutant to the last commandant of Auschwitz, colorized. Taken between June 1944 and January 1945, they show the SS staff of Auschwitz at leisure: the Solahütte retreat, Josef Mengele, Rudolf Höss and Josef Kramer, hunting parties, the opening of the SS hospital and a visit to the Jawischowitz coal mine.
+
+## Documentaries (YouTube)
+- [Pictures of Auschwitz - 17 Real Photos That Show the Holocaust Like Never Before](https://www.youtube.com/watch?v=7ZmEjyWNFks): 17 real photographs of Auschwitz in color: the arrivals of May 1944, the selection on the ramp, Allied aerial photos and the liberation in January 1945.
+- [Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color](https://www.youtube.com/watch?v=6RboXS6ld_Q): Part 1 of the Höcker Album series: the private photo album of the adjutant of the Auschwitz commandant, with Josef Mengele, Rudolf Höss and the SS at the Solahütte retreat, in color.
+- [The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2)](https://www.youtube.com/watch?v=TAFBzIv7pFc): Part 2 of the Höcker Album series: shooting practice, a hunting lodge, winter hunts and an SS funeral in the last winter of Auschwitz, in color.
+- [The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine](https://www.youtube.com/watch?v=FRiUiwj_unI): Part 3 of the Höcker Album series: the new SS hospital, the doctors of Auschwitz and the Jawischowitz coal mine where prisoners were forced to work, in color.
+- [Pictures of Auschwitz Taken by a Prisoner: The Story of Wilhelm Brasse (Prisoner 3444)](https://www.youtube.com/watch?v=UM0HfWSLtgU): The true story of Wilhelm Brasse, the prisoner forced to photograph Auschwitz, who refused to burn the photos and saved about 38,000 faces.
+
+## Books
+- Before the Number #1, 26947: Czesława Kwoka, the 14-year-old Polish girl whose Auschwitz prisoner photos became a symbol of the Holocaust.
+- Before the Number #2, 121097: Jacques Stroumsa, the violinist of Auschwitz, who survived by playing in the camp orchestra.
+- Before the Number #3, 29236: Filip Müller, a Sonderkommando survivor who worked for almost three years beside the gas chambers.
+- Before the Number #4, 4859: Witold Pilecki, the Polish officer who volunteered to be imprisoned in Auschwitz to report on it.
+- Before the Number #5, 918: Kazimierz Piechowski, the prisoner who escaped Auschwitz dressed as an SS officer in a stolen car.
+- Before the Number #6, 243: Jerzy Bielecki and Cyla Cybulska, a love story and an escape from Auschwitz in 1944.
+- Before the Number #7, 3444: Wilhelm Brasse, the prisoner forced to photograph Auschwitz, who refused to burn the photos.
+
+## Data
+- [Full text of every photo](https://superaplicativos.github.io/ww2-colorized-photos/llms-full.txt)
+- [Catalog JSON](https://github.com/superaplicativos/ww2-colorized-photos/blob/main/catalog/photos.json)
+- [Credits and rights](https://superaplicativos.github.io/ww2-colorized-photos/rights.html)
+
+## Photographs
+### HA-075: SS officers and enlisted men march to shooting practice. Two civilians walk in the opposite direction
+- Date: 1944
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-075-ss-officers-and-enlisted-men-march-to-shooting-practice-two.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-075-ss-officers-and-enlisted-men-march-to-shooting-practice-two.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34771 https://collections.ushmm.org/search/catalog/pa1163701
+- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc&t=99s
+
+SS officers and enlisted men march to shooting practice. Two civilians walk in the opposite direction.
+
+A column of SS men marches down a country road, rifles on their shoulders. Two civilians walk the other way, a man and a boy. They do not look up.
+
+### HA-076: SS officers gather for shooting practice. On the far left is Karl Hoecker(with his back to camera)
+- Date: 1944
+- Place: Auschwitz, Poland
+- People: Karl Höcker
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-076-ss-officers-gather-for-shooting-practice-on-the-far-left-is.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-076-ss-officers-gather-for-shooting-practice-on-the-far-left-is.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34772 https://collections.ushmm.org/search/catalog/pa1163702
+- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc&t=114s
+
+SS officers gather for shooting practice. On the far left is Karl Hoecker(with his back to camera).
+
+The men are going to a shooting range. Wooden tables in an open field, under a clear summer sky. On the far left, with his back to the camera, stands Karl Höcker.
+
+### HA-077: SS officers gather for shooting practice. On the far left is Karl Hoecker
+- Date: 1944
+- Place: Auschwitz, Poland
+- People: Karl Höcker
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-077-ss-officers-gather-for-shooting-practice-on-the-far-left-is.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-077-ss-officers-gather-for-shooting-practice-on-the-far-left-is.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34773 https://collections.ushmm.org/search/catalog/pa1163703
+- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc&t=129s
+
+SS officers gather for shooting practice. On the far left is Karl Hoecker.
+
+Officers check the papers. Soldiers wait their turn. It looks like a sports day.
+
+### HA-078: German troops gather for target practice
+- Date: 1944
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-078-german-troops-gather-for-target-practice.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-078-german-troops-gather-for-target-practice.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34774 https://collections.ushmm.org/search/catalog/pa1163704
+- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc&t=173s
+
+German troops gather for target practice.
+
+Because by now, everyone in this picture knew the war was being lost. In the east, the Soviet army was advancing across Poland. In the west, the Allies had landed in Normandy.
+
+### HA-079: German troops gather for target practice
+- Date: 1944
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-079-german-troops-gather-for-target-practice.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-079-german-troops-gather-for-target-practice.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34775 https://collections.ushmm.org/search/catalog/pa1163706
+- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc&t=137s
+
+German troops gather for target practice.
+
+Even a dog came along. A German shepherd, resting at the feet of its handler.
+
+### HA-080: Karl Hoecker shoots his rifle while lying on a wooden table during target practice
+- Date: 1944
+- Place: Auschwitz, Poland
+- People: Karl Höcker
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-080-karl-hoecker-shoots-his-rifle-while-lying-on-a-wooden-table.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-080-karl-hoecker-shoots-his-rifle-while-lying-on-a-wooden-table.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34776 https://collections.ushmm.org/search/catalog/pa1163708
+- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc&t=153s
+
+Karl Hoecker shoots his rifle while lying on a wooden table during target practice.
+
+And here is Höcker himself, lying on a wooden table, aiming his rifle at a target across the field.
+
+### HA-081: Karl Hoecker shoots his rifle while lying on a wooden table during target practice
+- Date: 1944
+- Place: Auschwitz, Poland
+- People: Karl Höcker
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-081-karl-hoecker-shoots-his-rifle-while-lying-on-a-wooden-table.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-081-karl-hoecker-shoots-his-rifle-while-lying-on-a-wooden-table.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34777 https://collections.ushmm.org/search/catalog/pa1163709
+- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc&t=161s
+
+Karl Hoecker shoots his rifle while lying on a wooden table during target practice.
+
+Shooting practice was part of the routine. The guards had to stay ready. Ready for an uprising, for an escape, for an enemy that was getting closer every week.
+
+### HA-082: SS officers gather for drinks in a hunting lodge
+- Date: 1944
+- Place: Hunting lodge near Auschwitz, Poland
+- People: not identified
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-082-ss-officers-gather-for-drinks-in-a-hunting-lodge.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-082-ss-officers-gather-for-drinks-in-a-hunting-lodge.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34778 https://collections.ushmm.org/search/catalog/pa1163710
+- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc&t=206s
+
+SS officers gather for drinks in a hunting lodge.
+
+Now we go inside. A hunting lodge, with checked curtains and white tablecloths. Glasses of wine. The men are among friends.
+
+### HA-083: SS officers gather for drinks in a hunting lodge
+- Date: 1944
+- Place: Hunting lodge near Auschwitz, Poland
+- People: not identified
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-083-ss-officers-gather-for-drinks-in-a-hunting-lodge.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-083-ss-officers-gather-for-drinks-in-a-hunting-lodge.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34779 https://collections.ushmm.org/search/catalog/pa1163711
+- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc&t=219s
+
+SS officers gather for drinks in a hunting lodge.
+
+Some wear uniforms. Others wear civilian suits. Their names are not written under the photos. We only see their faces, and how comfortable they look.
+
+### HA-084: An SS officer and an Air Force officer from the Africa Korps gather for drinks in a hunting lodge
+- Date: 1944
+- Place: Hunting lodge near Auschwitz, Poland
+- People: not identified
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-084-an-ss-officer-and-an-air-force-officer-from-the-africa-korps.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-084-an-ss-officer-and-an-air-force-officer-from-the-africa-korps.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34780 https://collections.ushmm.org/search/catalog/pa1163712
+- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc&t=233s
+
+An SS officer and an Air Force officer from the Africa Korps gather for drinks in a hunting lodge.
+
+Look at the sleeve of the man in the blue uniform. A band with the word Afrika. He is an air force officer who served with the Afrika Korps, in the desert. The war has brought men from every front to this table.
+
+### HA-085: Three SS officers gather for drinks in a hunting lodge
+- Date: 1944
+- Place: Hunting lodge near Auschwitz, Poland
+- People: not identified
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-085-three-ss-officers-gather-for-drinks-in-a-hunting-lodge.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-085-three-ss-officers-gather-for-drinks-in-a-hunting-lodge.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34781 https://collections.ushmm.org/search/catalog/pa1163713
+- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc&t=251s
+
+Three SS officers gather for drinks in a hunting lodge.
+
+Three SS officers. One of them smokes. Beer, wine, conversation. It could be any office Christmas party.
+
+### HA-086: Two Germans converse at a table at a hunting lodge
+- Date: December 1944 - January 1945
+- Place: Hunting lodge near Auschwitz, Poland
+- People: not identified
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-086-two-germans-converse-at-a-table-at-a-hunting-lodge.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-086-two-germans-converse-at-a-table-at-a-hunting-lodge.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34782 https://collections.ushmm.org/search/catalog/pa1163715
+- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc&t=262s
+
+Two Germans converse at a table at a hunting lodge.
+
+This photo was taken between December nineteen forty four and January nineteen forty five. The last weeks of Auschwitz.
+
+### HA-089: Close-up portrait of Karl Hoecker sitting with a glass of wine in a hunting lodge
+- Date: December 1944 - January 1945
+- Place: Hunting lodge near Auschwitz, Poland
+- People: Karl Höcker
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-089-close-up-portrait-of-karl-hoecker-sitting-with-a-glass-of-wi.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-089-close-up-portrait-of-karl-hoecker-sitting-with-a-glass-of-wi.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34785 https://collections.ushmm.org/search/catalog/pa1163719
+- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc
+
+Close-up portrait of Karl Hoecker sitting with a glass of wine in a hunting lodge.
+
+Look at this man. A glass of wine, a warm room, a relaxed smile. It is the winter of nineteen forty four. His name is Karl Höcker, and he is the adjutant of the commandant of Auschwitz. And Höcker, the man who handled the paperwork of the commandant, sits at the table with his glass of wine, smiling for the camera. After the war, he went home, worked in a bank again, and lived to be eighty eight. In his album, the winter of nineteen forty four looks like this. Wine, friends and a smile.
+
+### HA-090: Two men gather for drinks in a hunting lodge
+- Date: December 1944 - January 1945
+- Place: Hunting lodge near Auschwitz, Poland
+- People: not identified
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-090-two-men-gather-for-drinks-in-a-hunting-lodge.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-090-two-men-gather-for-drinks-in-a-hunting-lodge.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34786 https://collections.ushmm.org/search/catalog/pa1163720
+- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc&t=272s
+
+Two men gather for drinks in a hunting lodge.
+
+Two men laugh at a joke we will never hear.
+
+### HA-092: Four SS officers gather for drinks in a hunting lodge
+- Date: December 1944 - January 1945
+- Place: Hunting lodge near Auschwitz, Poland
+- People: not identified
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-092-four-ss-officers-gather-for-drinks-in-a-hunting-lodge.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-092-four-ss-officers-gather-for-drinks-in-a-hunting-lodge.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34788 https://collections.ushmm.org/search/catalog/pa1163722
+- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc&t=22s
+
+Four SS officers gather for drinks in a hunting lodge.
+
+His friends sit around the table. SS officers, bottles of wine, cigarettes. A hunting party, at a lodge in the woods. So look at this table one more time. Now you know what was happening outside that warm room.
+
+### HA-095: SS officers gather for drinks in a hunting lodge
+- Date: December 1944 - January 1945
+- Place: Hunting lodge near Auschwitz, Poland
+- People: not identified
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-095-ss-officers-gather-for-drinks-in-a-hunting-lodge.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-095-ss-officers-gather-for-drinks-in-a-hunting-lodge.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34790 https://collections.ushmm.org/search/catalog/pa1163724
+- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc&t=304s
+
+SS officers gather for drinks in a hunting lodge.
+
+A long table. Bottles everywhere. Höcker glued these pictures into his album, next to the pictures of his dog and the young women at the Solahütte. For him, these were good memories.
+
+### HA-096: Three rows of German soldiers stand at attention and salute during a military funeral in Auschwitz
+- Date: December 1944
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-096-three-rows-of-german-soldiers-stand-at-attention-and-salute.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-096-three-rows-of-german-soldiers-stand-at-attention-and-salute.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34791 https://collections.ushmm.org/search/catalog/pa1163725
+- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc&t=389s
+
+Three rows of German soldiers stand at attention and salute during a military funeral in Auschwitz.
+
+Snow again, at Auschwitz. Three rows of German soldiers stand at attention, arms raised in salute. Höcker put the funeral in his album too, between the wine and the hunting trips.
+
+### HA-097: Germans troops in three long columns march along with rifles shouldered during a military funeral near Auschwitz
+- Date: Circa 1944 September 13
+- Place: Near Auschwitz, Poland
+- People: not identified
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-097-germans-troops-in-three-long-columns-march-along-with-rifles.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-097-germans-troops-in-three-long-columns-march-along-with-rifles.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34792 https://collections.ushmm.org/search/catalog/pa1163726
+- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc&t=400s
+
+Germans troops in three long columns march along with rifles shouldered during a military funeral near Auschwitz.
+
+A military funeral. Troops march in long columns, rifles on their shoulders, behind a drum.
+
+### HA-098: German troops stand at attention alongside a row of coffins during a military funeral near Auschwitz
+- Date: 1944
+- Place: Near Auschwitz, Poland
+- People: not identified
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-098-german-troops-stand-at-attention-alongside-a-row-of-coffins.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-098-german-troops-stand-at-attention-alongside-a-row-of-coffins.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34793 https://collections.ushmm.org/search/catalog/pa1163727
+- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc&t=410s
+
+German troops stand at attention alongside a row of coffins during a military funeral near Auschwitz.
+
+And here are the coffins. A long row of them, each one covered with a flag bearing the swastika. A guard of honor stands beside them. The SS buried their own dead with music, flags and salutes. Each one with a name. Each one with a coffin.
+
+### HA-100: Auschwitz personnel, including many physicians, enjoy drinks at an outdoor table drinking following a visit to a coal mine
+- Date: Circa 1944 August 20 - 1944 September 10
+- Place: Jawischowitz coal mine, near Auschwitz, Poland
+- People: not identified
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-100-auschwitz-personnel-including-many-physicians-enjoy-drinks-a.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-100-auschwitz-personnel-including-many-physicians-enjoy-drinks-a.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34795 https://collections.ushmm.org/search/catalog/pa1163729
+- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI&t=304s
+
+Auschwitz personnel, including many physicians, enjoy drinks at an outdoor table drinking following a visit to a coal mine.
+
+Another day, another table. Outside this time, in the sun, behind a brick building. Auschwitz staff, many of them doctors, gather around the bottles after their visit to the coal mine.
+
+### HA-101: SS officers, including several SS physicians, enjoy drinks around a table drinking following a visit to a coal mine
+- Date: 1944 September 01 - 1944 September 10
+- Place: Jawischowitz coal mine, near Auschwitz, Poland
+- People: not identified
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-101-ss-officers-including-several-ss-physicians-enjoy-drinks-aro.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-101-ss-officers-including-several-ss-physicians-enjoy-drinks-aro.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34796 https://collections.ushmm.org/search/catalog/pa1163730
+- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI&t=321s
+
+SS officers, including several SS physicians, enjoy drinks around a table drinking following a visit to a coal mine.
+
+Shirts open, jackets off, cigarettes. They look like workers on a lunch break.
+
+### HA-105: SS officer Karl Hoecker stands in front of a truck with a double barreled shotgun during a hunting excursion
+- Date: December 1944 - January 1945
+- Place: Near Auschwitz, Poland
+- People: Karl Höcker
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-105-ss-officer-karl-hoecker-stands-in-front-of-a-truck-with-a-do.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-105-ss-officer-karl-hoecker-stands-in-front-of-a-truck-with-a-do.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34799 https://collections.ushmm.org/search/catalog/pa1163733
+- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc&t=49s
+
+SS officer Karl Hoecker stands in front of a truck with a double barreled shotgun during a hunting excursion.
+
+In part one, you saw the summer pages of the Höcker Album. Now we open the last pages. The shooting range. The wine. The winter hunts. The funerals. And the end. Snow on the ground. Höcker stands in front of a truck, in a long coat and a hunter's hat, holding a double barreled shotgun.
+
+### HA-106: SS officers carry shotguns during a winter hunting trip
+- Date: December 1944 - January 1945
+- Place: Near Auschwitz, Poland
+- People: not identified
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-106-ss-officers-carry-shotguns-during-a-winter-hunting-trip.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-106-ss-officers-carry-shotguns-during-a-winter-hunting-trip.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34800 https://collections.ushmm.org/search/catalog/pa1163735
+- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc&t=338s
+
+SS officers carry shotguns during a winter hunting trip.
+
+His companions wear hunting jackets and leather boots. They carry their guns like country gentlemen on a weekend in the woods.
+
+### HA-107: Several SS officers with their shotguns gather together during a winter hunting excursion
+- Date: 1944
+- Place: Near Auschwitz, Poland
+- People: not identified
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-107-several-ss-officers-with-their-shotguns-gather-together-duri.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-107-several-ss-officers-with-their-shotguns-gather-together-duri.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34801 https://collections.ushmm.org/search/catalog/pa1163736
+- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc&t=349s
+
+Several SS officers with their shotguns gather together during a winter hunting excursion.
+
+They gather around the truck before the hunt. Backpacks, rifles, cigarettes in the cold.
+
+### HA-108: Several SS officers stand with their shotguns during a winter hunting excursion
+- Date: December 1944 - January 1945
+- Place: Near Auschwitz, Poland
+- People: not identified
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-108-several-ss-officers-stand-with-their-shotguns-during-a-winte.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-108-several-ss-officers-stand-with-their-shotguns-during-a-winte.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34802 https://collections.ushmm.org/search/catalog/pa1163737
+- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc&t=358s
+
+Several SS officers stand with their shotguns during a winter hunting excursion.
+
+And here they stand in a line in the snow. On the ground in front of them lie the animals they shot that day.
+
+### HA-109: Nazi officers watch as Commandant Richard Baer exchanges documents with Karl Bischoff during the dedication of the new SS hospital in Auschwitz
+- Date: 1944
+- Place: Auschwitz, Poland
+- People: Richard Baer, Karl Bischoff
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-109-nazi-officers-watch-as-commandant-richard-baer-exchanges-doc.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-109-nazi-officers-watch-as-commandant-richard-baer-exchanges-doc.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34803 https://collections.ushmm.org/search/catalog/pa1163738
+- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI&t=117s
+
+Nazi officers watch as Commandant Richard Baer exchanges documents with Karl Bischoff during the dedication of the new SS hospital in Auschwitz.
+
+In the center, Commandant Richard Baer exchanges the documents of the new building with another officer. His name is Karl Bischoff. Bischoff ran the SS construction office at Auschwitz. His office planned and built the camp. That included the gas chambers and the crematoria of Birkenau. Karl Bischoff, the man who built the crematoria, was never put on trial. He died in nineteen fifty.
+
+### HA-111: Nazi officers walk towards the dedication of the new SS hospital in Auschwitz
+- Date: 1944 September 01
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-111-nazi-officers-walk-towards-the-dedication-of-the-new-ss-hosp.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-111-nazi-officers-walk-towards-the-dedication-of-the-new-ss-hosp.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34805 https://collections.ushmm.org/search/catalog/pa1163740
+- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI&t=91s
+
+Nazi officers walk towards the dedication of the new SS hospital in Auschwitz.
+
+The first of September, nineteen forty four. A group of SS officers walks down a road in Auschwitz. They are on their way to a ceremony. Commandant Richard Baer hid for fifteen years, working in a forest under a false name. He was arrested in nineteen sixty, and died in prison in nineteen sixty three, before the great Auschwitz trial in Frankfurt.
+
+### HA-112: Nazi officers walk towards the dedication of the new SS hospital in Auschwitz
+- Date: 1944
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-112-nazi-officers-walk-towards-the-dedication-of-the-new-ss-hosp.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-112-nazi-officers-walk-towards-the-dedication-of-the-new-ss-hosp.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34806 https://collections.ushmm.org/search/catalog/pa1163741
+- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI&t=103s
+
+Nazi officers walk towards the dedication of the new SS hospital in Auschwitz.
+
+Officers, doctors, engineers. Polished boots, peaked caps, medals. Today the SS opens its new hospital.
+
+### HA-113: Three SS officers study a document during the dedication of the new SS hospital
+- Date: 1944
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-113-three-ss-officers-study-a-document-during-the-dedication-of.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-113-three-ss-officers-study-a-document-during-the-dedication-of.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34807 https://collections.ushmm.org/search/catalog/pa1163742
+- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI&t=158s
+
+Three SS officers study a document during the dedication of the new SS hospital.
+
+Three officers study a document together. Paperwork, signatures, approvals. This is how mass murder was organized. In offices, with forms.
+
+### HA-117: Three SS officers stand next to an automobile during the dedication ceremonies of the new SS hospital
+- Date: 1944
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-117-three-ss-officers-stand-next-to-an-automobile-during-the-ded.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-117-three-ss-officers-stand-next-to-an-automobile-during-the-ded.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34811 https://collections.ushmm.org/search/catalog/pa1163747
+- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI&t=179s
+
+Three SS officers stand next to an automobile during the dedication ceremonies of the new SS hospital.
+
+An officer smiles at the camera, medals on his chest, next to a black car. The new SS hospital was a modern building, with clean beds and doctors on call. Only for Germans.
+
+### HA-118: SS officers gather for the dedication ceremonies of the new SS hospital
+- Date: 1944 September 01
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-118-ss-officers-gather-for-the-dedication-ceremonies-of-the-new.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-118-ss-officers-gather-for-the-dedication-ceremonies-of-the-new.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34812 https://collections.ushmm.org/search/catalog/pa1163748
+- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI&t=196s
+
+SS officers gather for the dedication ceremonies of the new SS hospital.
+
+Officers stroll along the paths between the buildings, waiting for the speeches to begin.
+
+### HA-120: SS officers gather for the dedication ceremonies of the new SS hospital
+- Date: 1944 September 01
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-120-ss-officers-gather-for-the-dedication-ceremonies-of-the-new.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-120-ss-officers-gather-for-the-dedication-ceremonies-of-the-new.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34814 https://collections.ushmm.org/search/catalog/pa1163750
+- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI&t=203s
+
+SS officers gather for the dedication ceremonies of the new SS hospital.
+
+They talk in small groups. Among the guests that day were the most powerful doctors of Auschwitz.
+
+### HA-122: SS officers and German nurses gather during the dedication ceremony of the new SS hospital in Auschwitz
+- Date: 1944 September 01
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-122-ss-officers-and-german-nurses-gather-during-the-dedication-c.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-122-ss-officers-and-german-nurses-gather-during-the-dedication-c.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34816 https://collections.ushmm.org/search/catalog/pa1163753
+- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI&t=225s
+
+SS officers and German nurses gather during the dedication ceremony of the new SS hospital in Auschwitz.
+
+And here are the German nurses. White aprons, dark dresses, smiles. They would work in the new hospital, caring for sick and wounded SS men.
+
+### HA-123: SS officers and German nurses attend the dedication ceremony of the new SS hospital in Auschwitz
+- Date: 1944 September 01
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-123-ss-officers-and-german-nurses-attend-the-dedication-ceremony.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-123-ss-officers-and-german-nurses-attend-the-dedication-ceremony.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34817 https://collections.ushmm.org/search/catalog/pa1163754
+- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI&t=237s
+
+SS officers and German nurses attend the dedication ceremony of the new SS hospital in Auschwitz.
+
+They walk beside the officers, like guests at a wedding.
+
+### HA-124: SS officers gather for drinks following the dedication of the new SS hospital in Auschwitz
+- Date: Circa 1944 September 01 - 1944 September 02
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-124-ss-officers-gather-for-drinks-following-the-dedication-of-th.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-124-ss-officers-gather-for-drinks-following-the-dedication-of-th.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34818 https://collections.ushmm.org/search/catalog/pa1163755
+- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI&t=276s
+
+SS officers gather for drinks following the dedication of the new SS hospital in Auschwitz.
+
+After the speeches, a party. Wine, beer, a wooden hall decorated with green branches. The officers laugh and raise their glasses. These men had just opened a hospital. Some of them had spent the summer at the ramp of Birkenau, choosing who would go to the gas chambers.
+
+### HA-125: SS officer Karl Hoecker visits a coal mine near Auschwitz
+- Date: 1944
+- Place: Jawischowitz coal mine, near Auschwitz, Poland
+- People: Karl Höcker
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-125-ss-officer-karl-hoecker-visits-a-coal-mine-near-auschwitz.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-125-ss-officer-karl-hoecker-visits-a-coal-mine-near-auschwitz.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34819 https://collections.ushmm.org/search/catalog/pa1163756
+- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI&t=351s
+
+SS officer Karl Hoecker visits a coal mine near Auschwitz.
+
+Here he is again, with his lamp and a walking stick, ready to go underground. A visitor's tour.
+
+### HA-126: SS officer Karl Hoecker visits a coal mine in Jawischowitz near Auschwitz
+- Date: 1944
+- Place: Jawischowitz coal mine, near Auschwitz, Poland
+- People: Karl Höcker
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-126-ss-officer-karl-hoecker-visits-a-coal-mine-in-jawischowitz-n.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-126-ss-officer-karl-hoecker-visits-a-coal-mine-in-jawischowitz-n.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34820 https://collections.ushmm.org/search/catalog/pa1163757
+- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI&t=335s
+
+SS officer Karl Hoecker visits a coal mine in Jawischowitz near Auschwitz.
+
+This is Höcker, sitting on a bench at the coal mine of Jawischowitz, a few kilometers from Auschwitz. He wears work clothes, and a miner's lamp hangs at his side. And Karl Höcker went back to his bank. His album stayed hidden until two thousand seven.
+
+### HA-127: A large group of SS medical personnel visit a coal mine near Auschwitz following the dedication of the SS Lazerette
+- Date: Circa 1944 August 20 - 1944 September 10
+- Place: Jawischowitz coal mine, near Auschwitz, Poland
+- People: not identified
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-127-a-large-group-of-ss-medical-personnel-visit-a-coal-mine-near.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-127-a-large-group-of-ss-medical-personnel-visit-a-coal-mine-near.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34826 https://collections.ushmm.org/search/catalog/pa1163758
+- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI&t=46s
+
+A large group of SS medical personnel visit a coal mine near Auschwitz following the dedication of the SS Lazerette.
+
+This is part three of the Höcker Album. The SS opens a new hospital for itself, celebrates with wine, and takes a day trip to the mine. The SS rented the prisoners to the mining company. The company paid the SS for every prisoner who went down the shaft.
+
+### HA-128: A large group of SS officers visit a coal mine near Auschwitz
+- Date: Circa 1944 August 20 - 1944 September 10
+- Place: Jawischowitz coal mine, near Auschwitz, Poland
+- People: not identified
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-128-a-large-group-of-ss-officers-visit-a-coal-mine-near-auschwit.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-128-a-large-group-of-ss-officers-visit-a-coal-mine-near-auschwit.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34827 https://collections.ushmm.org/search/catalog/pa1163759
+- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI&t=13s
+
+A large group of SS officers visit a coal mine near Auschwitz.
+
+They are not miners. They are SS doctors and officers from Auschwitz, on a visit to a coal mine. They put on the helmets, took the lamps, and posed for the camera. And the SS doctors came to make selections. The prisoners who could no longer work were taken back to Birkenau, and murdered.
+
+### HA-129: Two SS officers visit a coal mine near Auschwitz
+- Date: 1944
+- Place: Jawischowitz coal mine, near Auschwitz, Poland
+- People: not identified
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-129-two-ss-officers-visit-a-coal-mine-near-auschwitz.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-129-two-ss-officers-visit-a-coal-mine-near-auschwitz.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34828 https://collections.ushmm.org/search/catalog/pa1163760
+- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI&t=390s
+
+Two SS officers visit a coal mine near Auschwitz.
+
+Down there, the prisoners worked in the dark, with almost no food, in water and coal dust. Accidents were common. Beatings were common.
+
+### HA-130: A large group of SS officers visit a coal mine near Auschwitz
+- Date: Circa 1944 August 20 - 1944 September 10
+- Place: Jawischowitz coal mine, near Auschwitz, Poland
+- People: not identified
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-130-a-large-group-of-ss-officers-visit-a-coal-mine-near-auschwit.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-130-a-large-group-of-ss-officers-visit-a-coal-mine-near-auschwit.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34829 https://collections.ushmm.org/search/catalog/pa1163761
+- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI
+
+A large group of SS officers visit a coal mine near Auschwitz.
+
+Look at these men. Miner's helmets, lamps on their belts, big smiles. They look like coal miners at the end of a long shift. The visitors in these photos were SS medical staff. Here, they wear the helmets of the men they selected for death. Look at them one last time. Smiling in borrowed helmets. Now you know who wore those helmets for real.
+
+### HA-001: Group portrait of Nazi officers standing in front of a building in Solahutte, the SS retreat outside of Auschwitz
+- Date: Circa 1944 July 22 - 1944 July 29
+- Place: Solahütte SS retreat, near Auschwitz, Poland
+- People: Karl Höcker, Rudolf Höss, Franz Hössler, Max Sell, Hermann Buch
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-001-group-portrait-of-nazi-officers-standing-in-front-of-a-build.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-001-group-portrait-of-nazi-officers-standing-in-front-of-a-build.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34578 https://collections.ushmm.org/search/catalog/pa1163633
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=401s
+
+Group portrait of Nazi officers standing in front of a building in Solahutte, the SS retreat outside of Auschwitz. Among those pictured are Franz Hoessler (front) and Karl Hoecker (third from the right). Also pictured on the far right is SS-Obersturmführer Max Sell (served from 1943 to1945 first Arbeitseinsatzführer in Auschwitz and afterwards in Mittelbau-Dora.) Also pictured in the back center is scha. Hermann Baltasar Buch (30.12.1896-10.07.1959). From 1943 until September 1944 Buch was in charge of the crematory IV in Birkenau. [Based on the officers visiting Solahutte, we surmise that the photographs were taken to honor Rudolf Hoess who completed his tenure as garrison senior on July 29.]
+
+In this group stands Hermann Buch. Until September nineteen forty four, he was in charge of one of the crematoria at Birkenau. Here, he is just one more man enjoying the sun.
+
+### HA-006: SS officer Karl Hoecker relaxes with women in lounge chairs on the deck of the retreat in Solahuette
+- Date: 1944
+- Place: Solahütte SS retreat, near Auschwitz, Poland
+- People: Karl Höcker
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-006-ss-officer-karl-hoecker-relaxes-with-women-in-lounge-chairs.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-006-ss-officer-karl-hoecker-relaxes-with-women-in-lounge-chairs.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34582 https://collections.ushmm.org/search/catalog/pa1163582
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=259s
+
+SS officer Karl Hoecker relaxes with women in lounge chairs on the deck of the retreat in Solahuette. The original caption reads "On the terrace of the lodge".
+
+And here is Höcker, on the terrace of the lodge, stretched out in a deck chair, blankets over the women's knees. The caption says simply: On the terrace of the lodge.
+
+### HA-007: SS officers together with women and a baby relax on lounge chairs on a deck in Solahuette
+- Date: 1944
+- Place: Solahütte SS retreat, near Auschwitz, Poland
+- People: not identified
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-007-ss-officers-together-with-women-and-a-baby-relax-on-lounge-c.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-007-ss-officers-together-with-women-and-a-baby-relax-on-lounge-c.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34583 https://collections.ushmm.org/search/catalog/pa1163583
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=272s
+
+SS officers together with women and a baby relax on lounge chairs on a deck in Solahuette. The original caption reads "On the terrace of the lodge".
+
+Officers. Women. Even a baby. An accordion left on the floor. A quiet afternoon in the mountains.
+
+### HA-010: Nazi officers and female auxiliaries (Helferinnen) pose on a wooden bridge in Solahuette. The man on the right carries an accordion
+- Date: July 1944
+- Place: Solahütte SS retreat, near Auschwitz, Poland
+- People: Karl Höcker
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-010-nazi-officers-and-female-auxiliaries-helferinnen-pose-on-a-w.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-010-nazi-officers-and-female-auxiliaries-helferinnen-pose-on-a-w.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34585 https://collections.ushmm.org/search/catalog/pa1163585
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q
+
+Nazi officers and female auxiliaries (Helferinnen) pose on a wooden bridge in Solahuette. The man on the right carries an accordion. Karl Hoecker is pictured in the center. The original caption "Regen aus heiteren Himmel" [Suddenly, it started to rain.]
+
+Look at their faces. They are laughing. Young women, officers in uniform, a man with an accordion, all running down a wooden bridge to get out of a sudden summer rain. So look at this picture one more time. They are laughing in the rain. And now you know where they went back to when the rain stopped.
+
+### HA-011: Nazi officers and female auxiliaries (Helferinnen) run down a wooden bridge in Solahuette.  The man on the right carries an accordion
+- Date: July 1944
+- Place: Solahütte SS retreat, near Auschwitz, Poland
+- People: Karl Höcker
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-011-nazi-officers-and-female-auxiliaries-helferinnen-run-down-a.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-011-nazi-officers-and-female-auxiliaries-helferinnen-run-down-a.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34586 https://collections.ushmm.org/search/catalog/pa1163586
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=17s
+
+Nazi officers and female auxiliaries (Helferinnen) run down a wooden bridge in Solahuette. The man on the right carries an accordion. Karl Hoecker is pictured in the center. The original caption "Regen aus heiteren Himmel" [Suddenly, it started to rain.]
+
+It looks like a holiday picture. A company trip. Something you could find in your grandparents' photo album. And then the photo from the beginning. Höcker in the center, surrounded by the young women. The man on the right is carrying the accordion. Under it, Höcker wrote: Suddenly, it started to rain.
+
+### HA-013: Nazi officers and female auxiliaries (Helferinnen) run down a wooden bridge in Solahuette.  The man on the right carries an accordion
+- Date: July 1944
+- Place: Solahütte SS retreat, near Auschwitz, Poland
+- People: Karl Höcker
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-013-nazi-officers-and-female-auxiliaries-helferinnen-run-down-a.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-013-nazi-officers-and-female-auxiliaries-helferinnen-run-down-a.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34587 https://collections.ushmm.org/search/catalog/pa1163587
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=42s
+
+Nazi officers and female auxiliaries (Helferinnen) run down a wooden bridge in Solahuette. The man on the right carries an accordion. Karl Hoecker is pictured in the center. The original caption "Regen aus heiteren Himmel" [Suddenly, it started to rain.]
+
+This is the Höcker Album. One hundred and sixteen photographs taken by the SS, for the SS, in the last months of Auschwitz. It stayed hidden for sixty years. Today you will see its pictures in color.
+
+### HA-015: SS officers Oswald Pohl (left) and Ernst Schmauser (center) visit Auschwitz
+- Date: 1944
+- Place: Auschwitz, Poland
+- People: Josef Kramer, Oswald Pohl, Ernst Schmauser
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-015-ss-officers-oswald-pohl-left-and-ernst-schmauser-center-visi.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-015-ss-officers-oswald-pohl-left-and-ernst-schmauser-center-visi.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34589 https://collections.ushmm.org/search/catalog/pa1163589
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=440s
+
+SS officers Oswald Pohl (left) and Ernst Schmauser (center) visit Auschwitz. Josef Kramer is pictured on the far left partially obscured. The original caption reads: "SS Ogrupf. Pohl and Schmauser in Auschwitz, 1944."
+
+Oswald Pohl came too. He ran the SS office that managed every concentration camp.
+
+### HA-016: SS General Oswald Pohl pays an official visit to Auschwitz
+- Date: 1944
+- Place: Auschwitz, Poland
+- People: Richard Baer, Oswald Pohl
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-016-ss-general-oswald-pohl-pays-an-official-visit-to-auschwitz.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-016-ss-general-oswald-pohl-pays-an-official-visit-to-auschwitz.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34590 https://collections.ushmm.org/search/catalog/pa1163590
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=128s
+
+SS General Oswald Pohl pays an official visit to Auschwitz. He is talking to Auschwitz Commandant Richard Baer who had previously served as Pohl's adjutant.
+
+The adjutant was the commandant's right hand. He handled the orders, the paperwork, the visitors. Very little happened in the camp that Höcker did not know about.
+
+### HA-018: SS General Oswald Pohl pays an official visit to Auschwitz
+- Date: 1944
+- Place: Auschwitz, Poland
+- People: Oswald Pohl
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-018-ss-general-oswald-pohl-pays-an-official-visit-to-auschwitz.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-018-ss-general-oswald-pohl-pays-an-official-visit-to-auschwitz.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34592 https://collections.ushmm.org/search/catalog/pa1163592
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=448s
+
+SS General Oswald Pohl pays an official visit to Auschwitz.
+
+For Pohl, the camps were a business: the slave labor of the prisoners, and the money it produced.
+
+### HA-019: Portrait of SS officer Karl Hoecker with his sleeves rolled up standing in front of an air-raid shelter
+- Date: 1944
+- Place: Auschwitz, Poland
+- People: Karl Höcker
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-019-portrait-of-ss-officer-karl-hoecker-with-his-sleeves-rolled.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-019-portrait-of-ss-officer-karl-hoecker-with-his-sleeves-rolled.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34593 https://collections.ushmm.org/search/catalog/pa1163593
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=93s
+- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc&t=525s
+
+Portrait of SS officer Karl Hoecker with his sleeves rolled up standing in front of an air-raid shelter.
+
+This is the man who made the album. Karl Höcker. Thirty two years old. Before the war, he was a bank clerk in a small German town. When the war ended, he was captured by the British. They did not know who he was. After a year and a half as a prisoner of war, he went home, became a bank cashier again, and took care of his garden. Höcker was already gone. He had left with Commandant Baer to run another camp, Mittelbau-Dora, where prisoners built rockets in tunnels under a mountain.
+
+### HA-021: Air Force General Erich Quade visits Auschwitz to deliver a lecture entitled "Germany's Aerial Warfare Leadership"
+- Date: 1944 June 01
+- Place: Auschwitz, Poland
+- People: Karl Höcker, Richard Baer, Rudolf Höss, Erich Quade
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-021-air-force-general-erich-quade-visits-auschwitz-to-deliver-a.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-021-air-force-general-erich-quade-visits-auschwitz-to-deliver-a.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34594 https://collections.ushmm.org/search/catalog/pa1163594
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=422s
+
+Air Force General Erich Quade visits Auschwitz to deliver a lecture entitled "Germany's Aerial Warfare Leadership". Also pictured are SS officers Richard Baer, Karl Hoecker and Rudolf Hoess. Picture taken at the Fuehrerheim in Auschwitz.
+
+The album also shows the official life of the camp. On the first of June, nineteen forty four, an air force general came to give a lecture. Höss, Baer and Höcker walk down the steps with him.
+
+### HA-027: Nazi troops stand at attention during the dedication of the new SS hospital in Auschwitz
+- Date: 1944 September 01
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-027-nazi-troops-stand-at-attention-during-the-dedication-of-the.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-027-nazi-troops-stand-at-attention-during-the-dedication-of-the.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34600 https://collections.ushmm.org/search/catalog/pa1163600
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=457s
+
+Nazi troops stand at attention during the dedication of the new SS hospital in Auschwitz. The official caption reads "Einweihung des SS-Lazarettes in Auschwitz" (Dedication of the SS Hospital in Auschwitz). Pictured is the entrance to the SS hospital with gate, gate house and flag posts.
+
+On the first of September, nineteen forty four, the SS opened a brand new hospital at Auschwitz. Not for the prisoners. For the SS.
+
+### HA-030: Nazi officers and SS physicians arrive for the dedication of a new SS hospital in Auschwitz
+- Date: 1944 September 01
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-030-nazi-officers-and-ss-physicians-arrive-for-the-dedication-of.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-030-nazi-officers-and-ss-physicians-arrive-for-the-dedication-of.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34650 https://collections.ushmm.org/search/catalog/pa1163603
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=469s
+
+Nazi officers and SS physicians arrive for the dedication of a new SS hospital in Auschwitz. The official caption reads "Einweihung des SS-Lazarettes in Auschwitz" (Dedication of the SS Hospital in Auschwitz).
+
+Officers and SS doctors arrived for the ceremony. Flags. Troops standing at attention.
+
+### HA-031: Nazi officers stand in a row as two officers salute each other during the dedication of the new SS hospital in Auschwitz
+- Date: 1944
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-031-nazi-officers-stand-in-a-row-as-two-officers-salute-each-oth.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-031-nazi-officers-stand-in-a-row-as-two-officers-salute-each-oth.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34657 https://collections.ushmm.org/search/catalog/pa1163604
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=507s
+
+Nazi officers stand in a row as two officers salute each other during the dedication of the new SS hospital in Auschwitz. The original caption reads "Die Ubergabe" (the handover).
+
+Speeches. Salutes. A handshake.
+
+### HA-032: Nazi officers watch the presentation of a document during the dedication of the new SS hospital in Auschwitz
+- Date: 1944 September 01
+- Place: Auschwitz, Poland
+- People: Richard Baer, Eduard Wirths, Enno Lolling, Carl Clauberg, Karl Bischoff
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-032-nazi-officers-watch-the-presentation-of-a-document-during-th.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-032-nazi-officers-watch-the-presentation-of-a-document-during-th.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34658 https://collections.ushmm.org/search/catalog/pa1163605
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=477s
+- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI&t=260s
+
+Nazi officers watch the presentation of a document during the dedication of the new SS hospital in Auschwitz. The original caption reads "Die Ubergabe" (the handover). The ceremony marks the transfer of documents and authority from the construction department to the camp upon completion of the project. Commandant Richard Baer stands on the far left. Karl Bischoff, head of construction in Silesia, is receiving the official documents from (most probably Werner Jothann) in preparation for handing them to Baer. Karl Moeckel is looking down at the exchange of documents. Also pictured are Drs. Enno Lolling, Eduard Wirths and Carl Clauberg. Heinz Baumkoetter is in the back looking up slightly.
+
+Here the documents of the new building are handed over. Among the men watching are the doctors Eduard Wirths and Carl Clauberg. Clauberg was carrying out sterilization experiments on women prisoners. The man who ran those experiments, Doctor Carl Clauberg, was here too, at the ceremony, watching with the other guests. Carl Clauberg was sentenced in the Soviet Union, released in nineteen fifty five, and arrested again in Germany. He died in nineteen fifty seven, before his trial could begin.
+
+### HA-034: SS officer Karl Hoecker pets his dog
+- Date: 1944
+- Place: Auschwitz, Poland
+- People: Karl Höcker
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-034-ss-officer-karl-hoecker-pets-his-dog.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-034-ss-officer-karl-hoecker-pets-his-dog.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34737 https://collections.ushmm.org/search/catalog/pa1163607
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=108s
+
+SS officer Karl Hoecker pets his dog. The original caption reads "Mein Schaeferhund ,Favorit'" [My Shephard dog ,Favorit'].
+
+He joined the SS in nineteen thirty three. He served at Neuengamme, then at Majdanek, during the mass murders of Operation Reinhard. In May nineteen forty four, he arrived at Auschwitz as the adjutant of the new commandant, Richard Baer.
+
+### HA-037: An accordionist leads a sing-along for SS officers at their retreat at Solahuette outside Auschwitz
+- Date: 1944 July 14 - 1944 July 17
+- Place: Solahütte SS retreat, near Auschwitz, Poland
+- People: Karl Höcker, Richard Baer, Rudolf Höss, Josef Mengele, Josef Kramer, Otto Moll, Franz Hössler, Hermann Buch
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-037-an-accordionist-leads-a-sing-along-for-ss-officers-at-their.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-037-an-accordionist-leads-a-sing-along-for-ss-officers-at-their.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34739 https://collections.ushmm.org/search/catalog/pa1163609
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=315s
+
+An accordionist leads a sing-along for SS officers at their retreat at Solahuette outside Auschwitz. Pictured in the front row are Karl Hoecker, Otto Moll, Rudolf Hoess, Richard Baer, Josef Kramer (standing slightly behind Hoessler and partially obscured), Franz Hoessler, Josef Mengele, Anton Thumann, and Walter Schmidetzki. Hermann Buch is in the center. Konrad Wiegand, head of the Fahrbereitschaft (car and truck pool) is in the middle. [Based on the officers visiting Solahutte, we surmise that the photographs were taken to honor Rudolf Hoess who completed his tenure as garrison senior on July 29.]
+
+This may be the most important photograph in the album. Dozens of SS officers on a hillside, singing along to an accordion. Look at the front row. Rudolf Höss, the man who built Auschwitz. Richard Baer, the commandant. Josef Kramer, who would later command Bergen-Belsen. Otto Moll, the man in charge of the gas chambers and the crematoria. And Doctor Josef Mengele. Many of the men in these photos paid for what they did. Höss, Kramer, Moll and Hössler were hanged. Others escaped. Mengele fled to South America and died in Brazil in nineteen seventy nine, without ever facing a court.
+
+### HA-039: A group of Nazi officers stand in front of a building in Solahuette, the SS retreat outside of Auschwitz
+- Date: Circa 1944 July 22 - 1944 July 29
+- Place: Solahütte SS retreat, near Auschwitz, Poland
+- People: Karl Höcker, Rudolf Höss, Max Sell
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-039-a-group-of-nazi-officers-stand-in-front-of-a-building-in-sol.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-039-a-group-of-nazi-officers-stand-in-front-of-a-building-in-sol.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34740 https://collections.ushmm.org/search/catalog/pa1163610
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=382s
+
+A group of Nazi officers stand in front of a building in Solahuette, the SS retreat outside of Auschwitz. Pictured facing the camera, second from the left, is Karl Hoecker. Next to him is SS-Obersturmführer Max Sell, between 1943 and 1945 first Arbeitseinsatzführer in Auschwitz and afterwards in Mittelbau-Dora. [Based on the officers visiting Solahutte, we surmise that the photographs were taken to honor Rudolf Hoess who completed his tenure as garrison senior on July 29.]
+
+Why were they all there? The museum believes these photos were taken to honor Rudolf Höss. He had come back to Auschwitz that spring to organize the murder of the Hungarian Jews, and his mission ended on the twenty ninth of July.
+
+### HA-040: Nazi officers stand on a terrace of Solahuette, the SS retreat outside of Auschwitz
+- Date: Circa 1944 July 22 - 1944 July 29
+- Place: Solahütte SS retreat, near Auschwitz, Poland
+- People: Karl Höcker, Richard Baer, Rudolf Höss, Josef Mengele
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-040-nazi-officers-stand-on-a-terrace-of-solahuette-the-ss-retrea.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-040-nazi-officers-stand-on-a-terrace-of-solahuette-the-ss-retrea.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34741 https://collections.ushmm.org/search/catalog/pa1163611
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=350s
+
+Nazi officers stand on a terrace of Solahuette, the SS retreat outside of Auschwitz. Pictured on the far left if Dr. Josef Mengele. Pictured on the right are Commandant Richard Baer and his adjutant Karl Hoecker. [Based on the officers visiting Solahutte, we surmise that the photographs were taken to honor Rudolf Hoess who completed his tenure as garrison senior on July 29.]
+
+Here is Mengele again, on the far left, on the terrace of the lodge. Before this album was found, historians had no authenticated photographs of Mengele at Auschwitz. This album has several.
+
+### HA-041: Nazi officers stand on a terrace of Solahuette, the SS retreat outside of Auschwitz
+- Date: 1944 April 22 - 1944 July 29
+- Place: Solahütte SS retreat, near Auschwitz, Poland
+- People: Karl Höcker, Richard Baer, Rudolf Höss, Josef Mengele, Josef Kramer
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-041-nazi-officers-stand-on-a-terrace-of-solahuette-the-ss-retrea.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-041-nazi-officers-stand-on-a-terrace-of-solahuette-the-ss-retrea.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34742 https://collections.ushmm.org/search/catalog/pa1163613
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=367s
+
+Nazi officers stand on a terrace of Solahuette, the SS retreat outside of Auschwitz. Pictured on the far left is Josef Kramer (back to camera) and Dr. Josef Mengele, Commandant Richard Baer, his adjutant Karl Hoecker and Walter Schmidetzki. [Based on the officers visiting Solahutte, we surmise that the photographs were taken to honor Rudolf Hoess who completed his tenure as garrison senior on July 29.]
+
+He stands with Baer and Höcker, relaxed, at ease. At the ramp of Birkenau, this same man decided with a movement of his hand who would live and who would die.
+
+### HA-042: Dedication of the new SS hospital in Auschwitz
+- Date: 1944 September 01
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-042-dedication-of-the-new-ss-hospital-in-auschwitz.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-042-dedication-of-the-new-ss-hospital-in-auschwitz.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34744 https://collections.ushmm.org/search/catalog/pa1163615
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=512s
+
+Dedication of the new SS hospital in Auschwitz. The original caption reads "Die Ubergabe" (the handover). The ceremony marks the transfer of documents and authority from the construction department to the camp upon completion of the project.
+
+Under these pictures, Höcker wrote two words: The handover. On the other side of the fence, prisoners were dying of typhus, hunger and exhaustion.
+
+### HA-043: Dr. Lolling shakes the hand of Dr. Eduard Wirths during the dedication of the new SS hospital in Auschwitz
+- Date: 1944 September 01
+- Place: Auschwitz, Poland
+- People: Rudolf Höss, Eduard Wirths, Enno Lolling, Karl Bischoff
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-043-dr-lolling-shakes-the-hand-of-dr-eduard-wirths-during-the-de.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-043-dr-lolling-shakes-the-hand-of-dr-eduard-wirths-during-the-de.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34745 https://collections.ushmm.org/search/catalog/pa1163616
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=493s
+- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI&t=212s
+
+Dr. Lolling shakes the hand of Dr. Eduard Wirths during the dedication of the new SS hospital in Auschwitz. The original caption reads "Die Ubergabe" (the handover). The ceremony marks the transfer of documents and authority from the construction department to the camp upon completion of the project. Next to Dr. Wirths is Karl Bischoff, head of construction in Silesia. Standing in the background, between the doctors, (is probably August Harbaum, adjutant to Richard Gluecks). Standing on the left with his back to the camera is Rudolf Hoess. Dr. Wirths also received his promotion to Sturmbannfuehrer and decorated with the War Service Cross 1st Class at the same time and this might be what is being portrayed here.
+
+Doctor Lolling shakes hands with Doctor Wirths, the chief physician of Auschwitz, the man who organized the selections. That same day, Wirths received a promotion and a medal. In part one, you saw this handshake. Doctor Enno Lolling, the chief doctor of all the concentration camps, greets Doctor Eduard Wirths, the chief doctor of Auschwitz. Enno Lolling killed himself in May nineteen forty five, as Germany surrendered. Eduard Wirths was captured by the British. In September nineteen forty five, he hanged himself in his cell.
+
+### HA-046: SS officer Karl Hoecker shakes hands with his dog Favorit
+- Date: 1944
+- Place: Auschwitz, Poland
+- People: Karl Höcker
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-046-ss-officer-karl-hoecker-shakes-hands-with-his-dog-favorit.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-046-ss-officer-karl-hoecker-shakes-hands-with-his-dog-favorit.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34747B https://collections.ushmm.org/search/catalog/pa1166322
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=154s
+
+SS officer Karl Hoecker shakes hands with his dog Favorit.
+
+Under pictures like this one, he wrote: My shepherd dog, Favorit.
+
+### HA-047: SS officer Karl Hoecker pets his dog, Favorit
+- Date: 1944
+- Place: Auschwitz, Poland
+- People: Karl Höcker
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-047-ss-officer-karl-hoecker-pets-his-dog-favorit.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-047-ss-officer-karl-hoecker-pets-his-dog-favorit.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34747 https://collections.ushmm.org/search/catalog/pa1163620
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=160s
+
+SS officer Karl Hoecker pets his dog, Favorit.
+
+A man playing with his dog in the sun. A normal picture. And that is exactly what makes this album so disturbing. You will not find the prisoners in these pages. Only the people who ran the camp, enjoying their lives.
+
+### HA-049: A view from above of a building and surrounding grounds of Solahuette, the SS retreat outside of Auschwitz
+- Date: 1944
+- Place: Solahütte SS retreat, near Auschwitz, Poland
+- People: not identified
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-049-a-view-from-above-of-a-building-and-surrounding-grounds-of-s.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-049-a-view-from-above-of-a-building-and-surrounding-grounds-of-s.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34749 https://collections.ushmm.org/search/catalog/pa1163622
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=187s
+
+A view from above of a building and surrounding grounds of Solahuette, the SS retreat outside of Auschwitz.
+
+Look at this place. A wooden lodge in the mountains, by the Sola river, surrounded by pine trees. The SS called it the Solahütte.
+
+### HA-064: Members of the SS Helferinnen (female auxiliaries) arrive by bus at Solahuette, the SS retreat near Auschwitz
+- Date: 1944 July 22
+- Place: Solahütte SS retreat, near Auschwitz, Poland
+- People: not identified
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-064-members-of-the-ss-helferinnen-female-auxiliaries-arrive-by-b.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-064-members-of-the-ss-helferinnen-female-auxiliaries-arrive-by-b.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34763 https://collections.ushmm.org/search/catalog/pa1163639
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=200s
+
+Members of the SS Helferinnen (female auxiliaries) arrive by bus at Solahuette, the SS retreat near Auschwitz. The original caption reads "Mit den SS Maiden auf der Solahuette 22.7.44" [with the SS maiden in Solahuette 22.7.44].
+
+It was a retreat for the men and women of the Auschwitz garrison. A reward. A place to rest from their work. On the twenty second of July, nineteen forty four, a bus arrived full of young women.
+
+### HA-065: Members of the SS Helferinnen (female auxiliaries) arrive by bus at Solahuette, the SS retreat near Auschwitz
+- Date: 1944 July 22
+- Place: Solahütte SS retreat, near Auschwitz, Poland
+- People: Karl Höcker
+- Collection: The Höcker Album in Color: The SS Photo Album From Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-065-members-of-the-ss-helferinnen-female-auxiliaries-arrive-by-b.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-065-members-of-the-ss-helferinnen-female-auxiliaries-arrive-by-b.jpg
+- Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34764 https://collections.ushmm.org/search/catalog/pa1163640
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=216s
+
+Members of the SS Helferinnen (female auxiliaries) arrive by bus at Solahuette, the SS retreat near Auschwitz. Karl Hoecker is pictured in the second row, left. The original caption reads "Mit den SS Maiden auf der Solahuette 22.7.44" [with the SS maiden in Solahuette 22.7.44].
+
+They were SS Helferinnen, female auxiliaries who worked as telephone and radio operators in the camp. Höcker is sitting in the second row, smiling.
+
+### AC-01: Barracks at Auschwitz-Birkenau after the liberation
+- Date: After 27 January 1945
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz in Color: 17 Real Photographs
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-in-color-01-barracks-at-auschwitz-birkenau-after-the-liberation.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-in-color/auschwitz-in-color-01-barracks-at-auschwitz-birkenau-after-the-liberation.jpg
+- Original: Photograph taken after the liberation by the Soviet army, 1945. Public domain.  
+- Video: Pictures of Auschwitz - 17 Real Photos That Show the Holocaust Like Never Before https://www.youtube.com/watch?v=7ZmEjyWNFks
+
+Rows of wooden prisoner barracks at Auschwitz II-Birkenau, covered in snow, photographed after Soviet troops liberated the camp on 27 January 1945. Birkenau held more than 300 barracks; in many of them hundreds of prisoners slept in a single building.
+
+### AC-02: Allied bombing over part of the Auschwitz complex
+- Date: August 1944
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: Auschwitz in Color: 17 Real Photographs
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-in-color-02-allied-bombing-over-part-of-the-auschwitz-complex.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-in-color/auschwitz-in-color-02-allied-bombing-over-part-of-the-auschwitz-complex.jpg
+- Original: Allied aerial photograph, 1944. Public domain. Some details are an AI interpretation.  
+- Video: Pictures of Auschwitz - 17 Real Photos That Show the Holocaust Like Never Before https://www.youtube.com/watch?v=7ZmEjyWNFks
+
+Smoke rising over part of the Auschwitz complex during an Allied air raid in the summer of 1944. American bombers targeted the IG Farben synthetic fuel plant at Monowitz; the gas chambers and the railway lines to Birkenau were never bombed.
+
+### AC-03: Sacks of women prisoners' hair found at the liberation of Auschwitz
+- Date: 1945
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: Auschwitz in Color: 17 Real Photographs
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-in-color-03-sacks-of-women-prisoners-hair-found-at-the-liberation-of-aus.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-in-color/auschwitz-in-color-03-sacks-of-women-prisoners-hair-found-at-the-liberation-of-aus.jpg
+- Original: Photograph taken after the liberation by the Soviet army, 1945. Public domain.  
+- Video: Pictures of Auschwitz - 17 Real Photos That Show the Holocaust Like Never Before https://www.youtube.com/watch?v=7ZmEjyWNFks
+
+Sacks marked "KL Au" (Konzentrationslager Auschwitz) found by Soviet soldiers after the liberation. They contained hair shaved from women prisoners, ready to be shipped to Germany for industrial use. About seven tonnes of hair were found in the camp warehouses.
+
+### AC-04: Hungarian Jews wait for the selection on the ramp at Auschwitz-Birkenau
+- Date: May 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz in Color: 17 Real Photographs
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-in-color-04-hungarian-jews-wait-for-the-selection-on-the-ramp-at-auschwi.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-in-color/auschwitz-in-color-04-hungarian-jews-wait-for-the-selection-on-the-ramp-at-auschwi.jpg
+- Original: Auschwitz Album, 1944 (Yad Vashem). Public domain.  
+- Video: Pictures of Auschwitz - 17 Real Photos That Show the Holocaust Like Never Before https://www.youtube.com/watch?v=7ZmEjyWNFks
+
+Hundreds of Jews deported from Hungary wait on the ramp at Birkenau after days in freight cars. SS doctors are about to divide them into two lines: forced labor, or immediate death in the gas chambers. In the spring and summer of 1944 about 430,000 Hungarian Jews were deported to Auschwitz.
+
+### AC-05: Arrival of Hungarian Jews at Auschwitz-Birkenau in a freight car
+- Date: May 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz in Color: 17 Real Photographs
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-in-color-05-arrival-of-hungarian-jews-at-auschwitz-birkenau-in-a-freight.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-in-color/auschwitz-in-color-05-arrival-of-hungarian-jews-at-auschwitz-birkenau-in-a-freight.jpg
+- Original: Auschwitz Album, 1944 (Yad Vashem). Public domain.  
+- Video: Pictures of Auschwitz - 17 Real Photos That Show the Holocaust Like Never Before https://www.youtube.com/watch?v=7ZmEjyWNFks
+
+A transport of Hungarian Jews climbs down from a freight car at Birkenau. Families carried what they could; everything was taken from them minutes later. The photo belongs to the Auschwitz Album, the only surviving photographic record of the extermination process at Birkenau.
+
+### AC-06: Soviet medics carry an emaciated child survivor out of a barrack
+- Date: After 27 January 1945
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: Auschwitz in Color: 17 Real Photographs
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-in-color-06-soviet-medics-carry-an-emaciated-child-survivor-out-of-a-bar.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-in-color/auschwitz-in-color-06-soviet-medics-carry-an-emaciated-child-survivor-out-of-a-bar.jpg
+- Original: Photograph taken after the liberation by the Soviet army, 1945. Public domain.  
+- Video: Pictures of Auschwitz - 17 Real Photos That Show the Holocaust Like Never Before https://www.youtube.com/watch?v=7ZmEjyWNFks
+
+Soviet first-aid workers carry a starving child out of a barrack shortly after the liberation of Auschwitz. About 7,000 prisoners, many of them sick or dying, were still in the camp when the Red Army arrived; among them were several hundred children.
+
+### AC-07: Aerial photograph of Auschwitz II-Birkenau
+- Date: 21 December 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz in Color: 17 Real Photographs
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-in-color-07-aerial-photograph-of-auschwitz-ii-birkenau.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-in-color/auschwitz-in-color-07-aerial-photograph-of-auschwitz-ii-birkenau.jpg
+- Original: Allied aerial reconnaissance photograph (U.S. National Archives). Public domain.  
+- Video: Pictures of Auschwitz - 17 Real Photos That Show the Holocaust Like Never Before https://www.youtube.com/watch?v=7ZmEjyWNFks
+
+Allied reconnaissance aircraft photographed Birkenau from above while flying missions over the nearby industrial area. The images show the barracks, the railway spur and the crematoria. They were only analyzed in detail decades after the war.
+
+### AC-08: Aerial photograph of Auschwitz III-Monowitz and the IG Farben plant
+- Date: 14 January 1945
+- Place: Monowitz, Poland
+- People: not identified
+- Collection: Auschwitz in Color: 17 Real Photographs
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-in-color-08-aerial-photograph-of-auschwitz-iii-monowitz-and-the-ig-farbe.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-in-color/auschwitz-in-color-08-aerial-photograph-of-auschwitz-iii-monowitz-and-the-ig-farbe.jpg
+- Original: Allied aerial reconnaissance photograph (U.S. National Archives). Public domain.  
+- Video: Pictures of Auschwitz - 17 Real Photos That Show the Holocaust Like Never Before https://www.youtube.com/watch?v=7ZmEjyWNFks
+
+Auschwitz III-Monowitz, next to the IG Farben Buna works, photographed after American bombing missions. Tens of thousands of prisoners were forced to build and work in this synthetic rubber and fuel plant.
+
+### AC-09: Hungarian Jews on their way to the gas chambers
+- Date: May 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz in Color: 17 Real Photographs
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-in-color-09-hungarian-jews-on-their-way-to-the-gas-chambers.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-in-color/auschwitz-in-color-09-hungarian-jews-on-their-way-to-the-gas-chambers.jpg
+- Original: Auschwitz Album, 1944 (Yad Vashem). Public domain.  
+- Video: Pictures of Auschwitz - 17 Real Photos That Show the Holocaust Like Never Before https://www.youtube.com/watch?v=7ZmEjyWNFks
+
+Women, children and elderly people walk along the road inside Birkenau after the selection, unaware that they are being led to the gas chambers. Almost none of the people in this photograph survived.
+
+### AC-10: Child survivors leave the barracks after the liberation of Auschwitz
+- Date: After 27 January 1945
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: Auschwitz in Color: 17 Real Photographs
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-in-color-10-child-survivors-leave-the-barracks-after-the-liberation-of-a.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-in-color/auschwitz-in-color-10-child-survivors-leave-the-barracks-after-the-liberation-of-a.jpg
+- Original: Photograph taken after the liberation by the Soviet army, 1945. Public domain.  
+- Video: Pictures of Auschwitz - 17 Real Photos That Show the Holocaust Like Never Before https://www.youtube.com/watch?v=7ZmEjyWNFks
+
+Children walk out of a barrack in the snow after the liberation. Some of the children found at Auschwitz were twins who had been used in medical experiments by the SS doctor Josef Mengele.
+
+### AC-11: Suitcases that belonged to people deported to Auschwitz
+- Date: After January 1945
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: Auschwitz in Color: 17 Real Photographs
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-in-color-11-suitcases-that-belonged-to-people-deported-to-auschwitz.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-in-color/auschwitz-in-color-11-suitcases-that-belonged-to-people-deported-to-auschwitz.jpg
+- Original: Photograph taken after the liberation by the Soviet army, 1945. Public domain.  
+- Video: Pictures of Auschwitz - 17 Real Photos That Show the Holocaust Like Never Before https://www.youtube.com/watch?v=7ZmEjyWNFks
+
+A mountain of suitcases found by Soviet troops in the camp warehouses that prisoners called "Kanada". Deportees were told to write their names on their luggage, so that they would believe they would get it back.
+
+### AC-12: Women survivors crowded in prisoner barracks after the liberation
+- Date: 1945
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: Auschwitz in Color: 17 Real Photographs
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-in-color-12-women-survivors-crowded-in-prisoner-barracks-after-the-liber.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-in-color/auschwitz-in-color-12-women-survivors-crowded-in-prisoner-barracks-after-the-liber.jpg
+- Original: Photograph taken after the liberation by the Soviet army, 1945. Public domain.  
+- Video: Pictures of Auschwitz - 17 Real Photos That Show the Holocaust Like Never Before https://www.youtube.com/watch?v=7ZmEjyWNFks
+
+Women survivors lying in three-tier wooden bunks in a Birkenau barrack shortly after the liberation. Several people were forced to share a single bunk level.
+
+### AC-13: Soviet doctor examines survivors of Auschwitz after the liberation
+- Date: 18 February 1945
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: Auschwitz in Color: 17 Real Photographs
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-in-color-13-soviet-doctor-examines-survivors-of-auschwitz-after-the-libe.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-in-color/auschwitz-in-color-13-soviet-doctor-examines-survivors-of-auschwitz-after-the-libe.jpg
+- Original: Photograph taken after the liberation by the Soviet army, 1945. Public domain.  
+- Video: Pictures of Auschwitz - 17 Real Photos That Show the Holocaust Like Never Before https://www.youtube.com/watch?v=7ZmEjyWNFks
+
+A doctor examines emaciated survivors weeks after the liberation. Soviet and Polish medical teams set up hospitals in the former camp; many survivors were too weak to be saved.
+
+### AC-14: Prisoners at forced labor in a Siemens factory at Auschwitz
+- Date: 1940–1944
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: Auschwitz in Color: 17 Real Photographs
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-in-color-14-prisoners-at-forced-labor-in-a-siemens-factory-at-auschwitz.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-in-color/auschwitz-in-color-14-prisoners-at-forced-labor-in-a-siemens-factory-at-auschwitz.jpg
+- Original: Archival photograph, 1940–1944. Original source to be confirmed.  
+- Video: Pictures of Auschwitz - 17 Real Photos That Show the Holocaust Like Never Before https://www.youtube.com/watch?v=7ZmEjyWNFks
+
+Prisoners working at long tables in a factory hall run by the Siemens company. German companies rented prisoners from the SS as slave labor; the SS was paid per prisoner, per day.
+
+### AC-15: Freight cars with sacks found at Auschwitz after the liberation
+- Date: After 27 January 1945
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: Auschwitz in Color: 17 Real Photographs
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-in-color-15-freight-cars-with-sacks-found-at-auschwitz-after-the-liberat.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-in-color/auschwitz-in-color-15-freight-cars-with-sacks-found-at-auschwitz-after-the-liberat.jpg
+- Original: Photograph taken after the liberation by the Soviet army, 1945. Public domain.  
+- Video: Pictures of Auschwitz - 17 Real Photos That Show the Holocaust Like Never Before https://www.youtube.com/watch?v=7ZmEjyWNFks
+
+Freight cars discovered by Soviet troops, still loaded with sacks of belongings that the SS meant to send to Germany. The property of the murdered was sorted, packed and shipped to the Reich.
+
+### AC-16: Barbed wire fence and prisoner barracks at Auschwitz
+- Date: January 1945
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: Auschwitz in Color: 17 Real Photographs
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-in-color-16-barbed-wire-fence-and-prisoner-barracks-at-auschwitz.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-in-color/auschwitz-in-color-16-barbed-wire-fence-and-prisoner-barracks-at-auschwitz.jpg
+- Original: Photograph taken after the liberation by the Soviet army, 1945. Public domain.  
+- Video: Pictures of Auschwitz - 17 Real Photos That Show the Holocaust Like Never Before https://www.youtube.com/watch?v=7ZmEjyWNFks
+
+The electrified double fence of the camp and the brick barracks behind it, photographed in the snow at the time of the liberation.
+
+### AC-17: Auschwitz-Birkenau under snow after the liberation
+- Date: January 1945
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz in Color: 17 Real Photographs
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-in-color-17-auschwitz-birkenau-under-snow-after-the-liberation.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-in-color/auschwitz-in-color-17-auschwitz-birkenau-under-snow-after-the-liberation.jpg
+- Original: Photograph taken after the liberation by the Soviet army, 1945. Public domain.  
+- Video: Pictures of Auschwitz - 17 Real Photos That Show the Holocaust Like Never Before https://www.youtube.com/watch?v=7ZmEjyWNFks
+
+A view across Birkenau under a layer of snow, shortly after the liberation. Of the roughly 1.3 million people deported to Auschwitz, about 1.1 million were murdered.
+

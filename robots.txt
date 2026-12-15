@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://superaplicativos.github.io/ww2-colorized-photos/sitemap.xml

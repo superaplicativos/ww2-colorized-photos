@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use these colorized photographs, please cite the archive and the original photograph."
+title: "WW2 in Color: The Before the Number Archive of Colorized Holocaust Photographs"
+type: dataset
+authors:
+  - name: "Before the Number"
+  - family-names: "Miranda"
+    given-names: "Guilherme"
+url: "https://superaplicativos.github.io/ww2-colorized-photos"
+repository-code: "https://github.com/superaplicativos/ww2-colorized-photos"
+keywords: [colorized photos, Holocaust, Auschwitz, World War II, Höcker Album, Auschwitz Album, history, AI colorization]
+date-released: 2026-12-15
