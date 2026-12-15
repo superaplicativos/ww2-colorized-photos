@@ -16,4 +16,7 @@ You may share the colorized images for education, journalism and remembrance wit
 ## Accuracy
 Colorization is an interpretation made with AI assistance. Colors and some small details may not be historically exact. For research, cite the original photograph.
 
+## Website template
+Design based on the Videograph template by Colorlib (colorlib.com), licensed under CC BY 3.0.
+
 Corrections are welcome: open an issue on [GitHub](https://github.com/superaplicativos/ww2-colorized-photos/issues).

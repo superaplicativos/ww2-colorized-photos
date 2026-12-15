@@ -34,16 +34,24 @@ def video_ld(v):
             "url": yt(v['id']), "publisher": {"@id": U + "/#org"}}
 CREDIT_LINE = f"Colorized by {S['brand']} ({S['youtube']})"
 
-# ---------------------------------------------------------------- html shell
-def shell(title, desc, path, body, ld, image=None, depth=0):
+# ---------------------------------------------------------------- html shell (Videograph template by Colorlib, war theme)
+VG_CSS = ['bootstrap.min.css', 'font-awesome.min.css', 'elegant-icons.css', 'owl.carousel.min.css', 'magnific-popup.css', 'slicknav.min.css', 'style.css']
+VG_JS = ['jquery-3.3.1.min.js', 'bootstrap.min.js', 'jquery.magnific-popup.min.js', 'mixitup.min.js', 'masonry.pkgd.min.js', 'jquery.slicknav.js', 'owl.carousel.min.js']
+def shell(title, desc, path, body, ld, image=None, depth=0, active=''):
     up = '../' * depth
     image = image or f"{U}/assets/og-image.jpg"
     canon = f"{U}/{path}" if path else f"{U}/"
+    css = ''.join(f'<link rel="stylesheet" href="{up}assets/vg/css/{c}">\n' for c in VG_CSS)
+    js = ''.join(f'<script src="{up}assets/vg/js/{j}"></script>\n' for j in VG_JS)
+    act = lambda k: ' class="active"' if k == active else ''
+    coll_links = ''.join(f'<li><a href="{up}collections/{c["slug"]}/index.html">{E(c["short"])}</a></li>' for c in C)
+    doc_links = ''.join(f'<li><a href="{yt(v)}" rel="noopener">{E(V[v]["title"][:46])}…</a></li>' for v in list(V)[:4])
+    amz = ''.join(f'<li><a href="{v}" rel="noopener">{E(k)}</a></li>' for k, v in list(S['amazon_series'].items())[:4])
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="google-site-verification" content="Ti_ocqoKkhviHMyl84iGh_a7lhfOhPaRMrYRpkjdWzI" />
 <title>{E(title)}</title>
 <meta name="description" content="{E(desc)}">
@@ -54,63 +62,124 @@ def shell(title, desc, path, body, ld, image=None, depth=0):
 <meta property="og:url" content="{canon}"><meta property="og:image" content="{image}">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{E(title)}">
 <meta name="twitter:description" content="{E(desc)}"><meta name="twitter:image" content="{image}">
-<link rel="stylesheet" href="{up}assets/style.css">
 <link rel="alternate" type="text/plain" title="llms.txt" href="{up}llms.txt">
+<link href="https://fonts.googleapis.com/css2?family=Play:wght@400;700&family=Josefin+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+{css}<link rel="stylesheet" href="{up}assets/war.css">
 <script type="application/ld+json">{json.dumps({"@context": "https://schema.org", "@graph": ld}, ensure_ascii=False)}</script>
 </head>
 <body>
-<header class="top"><a class="brand" href="{up}index.html">BEFORE THE NUMBER <span>· WW2 in Color</span></a>
-<nav><a href="{up}collections/auschwitz-in-color/index.html">Auschwitz in Color</a><a href="{up}collections/hoecker-album/index.html">Höcker Album</a><a href="{up}rights.html">Credits &amp; rights</a>
-<a class="sub" href="{S['youtube_subscribe']}" rel="noopener">▶ Subscribe on YouTube</a></nav></header>
-<main>
+<div id="preloder"><div class="loader"></div></div>
+<header class="header">
+<div class="container"><div class="row">
+<div class="col-lg-3"><div class="header__logo"><a class="logo-text" href="{up}index.html">Before the Number<small>WW2 in Color · Archive</small></a></div></div>
+<div class="col-lg-9"><div class="header__nav__option">
+<nav class="header__nav__menu mobile-menu"><ul>
+<li{act('home')}><a href="{up}index.html">Home</a></li>
+<li{act('coll')}><a href="{up}index.html#collections">Collections</a><ul class="dropdown">{coll_links}</ul></li>
+<li><a href="{up}index.html#documentaries">Documentaries</a></li>
+<li><a href="{up}index.html#books">Books</a></li>
+<li{act('rights')}><a href="{up}rights.html">Credits</a></li>
+</ul></nav>
+<div class="header__nav__social"><a href="{S['youtube']}" rel="noopener" aria-label="YouTube"><i class="fa fa-youtube-play"></i></a><a href="{S['repo_url']}" rel="noopener" aria-label="GitHub"><i class="fa fa-github"></i></a><a class="sub-btn" href="{S['youtube_subscribe']}" rel="noopener">Subscribe</a></div>
+</div></div>
+</div><div id="mobile-menu-wrap"></div></div>
+</header>
 {body}
-</main>
-<footer>
-<div class="cta"><p><strong>Every number was once a name.</strong> New colorized photos and documentaries every week.</p>
-<a class="btn" href="{S['youtube_subscribe']}" rel="noopener">▶ Subscribe to Before the Number</a>
-<a class="btn ghost" href="{S['amazon_series']['English (amazon.com)']}" rel="noopener">📚 Read the books on Amazon</a></div>
-<p class="small">© {datetime.date.today().year} {E(S['brand'])} · {E(S['author'])}. Colorizations by {E(S['brand'])}; original photographs belong to the archives credited on each page. Colorization is an interpretation made with AI assistance and may not be historically exact. <a href="{up}rights.html">Credits &amp; rights</a> · <a href="{S['repo_url']}">Source on GitHub</a></p>
+<section class="callto spad set-bg" data-setbg="{up}{img(CTA_PHOTO)}">
+<div class="container"><div class="row"><div class="col-lg-8"><div class="callto__text">
+<h2>Every number was once a name.</h2>
+<p>New colorized photographs and documentaries every week</p>
+<a href="{S['youtube_subscribe']}" rel="noopener">Subscribe on YouTube</a>
+</div></div></div></div>
+</section>
+<footer class="footer">
+<div class="container">
+<div class="footer__top"><div class="row">
+<div class="col-lg-6 col-md-6"><div class="footer__top__logo"><a class="logo-text" href="{up}index.html">Before the Number<small>WW2 in Color · Archive</small></a></div></div>
+<div class="col-lg-6 col-md-6"><div class="footer__top__social"><a href="{S['youtube']}" rel="noopener" aria-label="YouTube"><i class="fa fa-youtube-play"></i></a><a href="{S['repo_url']}" rel="noopener" aria-label="GitHub"><i class="fa fa-github"></i></a><a href="{S['amazon_series']['English (amazon.com)']}" rel="noopener" aria-label="Amazon"><i class="fa fa-amazon"></i></a></div></div>
+</div></div>
+<div class="footer__option"><div class="row">
+<div class="col-lg-4 col-md-6 col-sm-6"><div class="footer__option__item"><h5>About the archive</h5>
+<p>{E(S['tagline'])} Created by {E(S['brand'])}, the history channel about the people behind the prisoner numbers.</p>
+<a href="{S['youtube_subscribe']}" class="read__more" rel="noopener">Subscribe <span class="arrow_right"></span></a></div></div>
+<div class="col-lg-2 col-md-3 col-sm-3"><div class="footer__option__item"><h5>Collections</h5><ul>{coll_links}<li><a href="{up}rights.html">Credits &amp; rights</a></li></ul></div></div>
+<div class="col-lg-3 col-md-3 col-sm-6"><div class="footer__option__item"><h5>Documentaries</h5><ul>{doc_links}</ul></div></div>
+<div class="col-lg-3 col-md-12"><div class="footer__option__item"><h5>The books</h5><ul>{amz}</ul></div></div>
+</div></div>
+<div class="footer__copyright"><div class="row"><div class="col-lg-12 text-center">
+<p class="disclaimer">Colorizations by {E(S['brand'])} ({E(S['author'])}); original photographs belong to the archives credited on each page. Colorization is an interpretation made with AI assistance and may not be historically exact.</p>
+<!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+<p class="footer__copyright__text">Copyright &copy; {datetime.date.today().year} {E(S['brand'])}. All rights reserved | This template is made with <i class="fa fa-heart-o" aria-hidden="true"></i> by <a href="https://colorlib.com" target="_blank" rel="noopener">Colorlib</a></p>
+<!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+</div></div></div>
+</div>
 </footer>
+{js}<script src="{up}assets/site.js"></script>
 </body>
 </html>
 """
-
-def card(p, up=''):
-    return (f'<a class="card" href="{up}{page_url(p)}"><img src="{up}{thumb(p)}" alt="{E(alt(p))}" loading="lazy" '
-            f'width="{min(720, p["width"])}" height="{int(min(720, p["width"]) * p["height"] / p["width"])}"><span>{E(p["title"])}<em>{E(p["date"])}</em></span></a>')
-def video_cards(ids, up=''):
-    return '<div class="videos">' + ''.join(
-        f'<a class="video" href="{yt(v)}" rel="noopener"><img src="{ytthumb(v)}" alt="{E(V[v]["title"])}" loading="lazy" width="480" height="360"><span>▶ {E(V[v]["title"])}</span></a>'
-        for v in ids) + '</div>'
+PID = {p['id']: p for p in P}
+CTA_PHOTO = PID.get('AC-17', P[0])
+def bg_img(p, up, cls='cover-img'):
+    return f'<img class="{cls}" src="{up}{thumb(p)}" alt="{E(alt(p))}" loading="lazy">'
+def play(p):
+    v = p['videos'][0] if p['videos'] else None
+    return f'<a href="{yt(v["id"], v["t"])}" class="play-btn video-popup" aria-label="Watch the story on YouTube"><i class="fa fa-play"></i></a>' if v else ''
+def filt(p):
+    t = (p['title'] + ' ' + p['place']).lower()
+    for k, rx in [('solahutte', 'solah'), ('hospital', 'hospital'), ('mine', 'coal mine'), ('hunting', 'hunting|shotgun'), ('shooting', 'shooting|target'),
+                  ('funeral', 'funeral'), ('aerial', 'aerial|bombing'), ('arrivals', 'hungarian'), ('liberation', 'liberat|survivor|after|1945')]:
+        if re.search(rx, t): return k
+    return 'camp'
+FILTER_NAMES = {'solahutte': 'Solahütte retreat', 'hospital': 'SS hospital', 'mine': 'Coal mine', 'hunting': 'Hunting', 'shooting': 'Shooting range',
+                'funeral': 'Funeral', 'aerial': 'Aerial photos', 'arrivals': 'Arrivals 1944', 'liberation': 'Liberation 1945', 'camp': 'In the camp'}
+def portfolio_item(p, up):
+    return f"""<div class="col-lg-4 col-md-6 col-sm-6 mix {filt(p)}"><div class="portfolio__item">
+<div class="portfolio__item__video"><a href="{up}{page_url(p)}" aria-label="{E(p['title'])}">{bg_img(p, up)}</a>{play(p)}</div>
+<div class="portfolio__item__text"><h4><a href="{up}{page_url(p)}">{E(p['title'])}</a></h4><ul><li>{E(p['date'])}</li><li>{E(p['place'].split(',')[0])}</li></ul></div>
+</div></div>"""
+def video_slider(ids, up):
+    items = ''.join(f"""<div class="col-lg-4"><div class="blog__item latest__item">
+<a class="video-card video-popup" href="{yt(v)}"><img src="{ytthumb(v)}" alt="{E(V[v]['title'])}" loading="lazy"><span class="play-btn"><i class="fa fa-play"></i></span></a>
+<h4>{E(V[v]['title'])}</h4><ul><li>{E(V[v]['date'])}</li><li>{int(re.search(r'(\d+)M', V[v]['duration']).group(1))} min</li></ul>
+<p>{E(V[v]['description'])}</p><a href="{yt(v)}" rel="noopener">Watch on YouTube <span class="arrow_right"></span></a></div></div>""" for v in ids)
+    return f'<div class="row"><div class="latest__slider owl-carousel">{items}</div></div>'
+def breadcrumb(h1, lead, crumbs, bg, up):
+    links = ''.join(f'<a href="{u}">{E(t)}</a>' for t, u in crumbs[:-1]) + f'<span>{E(crumbs[-1][0])}</span>'
+    return f"""<div class="breadcrumb-option spad set-bg" data-setbg="{up}{img(bg)}"><div class="container"><div class="row"><div class="col-lg-12 text-center"><div class="breadcrumb__text">
+<span class="file-tag">Archive · {E(crumbs[-1][0])}</span><h1>{E(h1)}</h1>{f'<p>{E(lead)}</p>' if lead else ''}<div class="breadcrumb__links">{links}</div></div></div></div></div></div>"""
 
 # ---------------------------------------------------------------- photo pages
 for c in C:
     ph = c['photos']
     for i, p in enumerate(ph):
         prev, nxt = ph[i - 1], ph[(i + 1) % len(ph)]
-        vids = ''.join(f'<li><a href="{yt(v["id"], v["t"])}" rel="noopener">▶ Watch the story{(" at " + ts(v["t"])) if v["t"] else ""}: {E(v["title"])}</a></li>' for v in p['videos'])
         o = p['original']
         orig = E(o['archive']) + (f' · {E(o["id"])}' if o['id'] else '') + (f' · <a href="{E(o["url"])}" rel="noopener">original record</a>' if o['url'] else '')
-        people = ', '.join(E(x) for x in p['people']) or '—'
+        vids = ''.join(f'<a class="watch-btn video-popup" href="{yt(v["id"], v["t"])}"><i class="fa fa-play"></i> Watch the story{(" at " + ts(v["t"])) if v["t"] else ""}</a>' for v in p['videos'])
+        tags = ''.join(f'<a href="../collections/{c["slug"]}/index.html">{E(x)}</a>' for x in p['people'])
         desc = (p['caption'][:150] + '…') if len(p['caption']) > 155 else p['caption']
-        body = f"""<nav class="crumbs"><a href="../index.html">Archive</a> › <a href="../collections/{c['slug']}/index.html">{E(c['short'])}</a> › {E(p['id'])}</nav>
-<article class="photo">
-<h1>{E(p['title'])} <small>(colorized)</small></h1>
-<figure><a href="../{img(p)}"><img src="../{img(p)}" alt="{E(alt(p))}" width="{p['width']}" height="{p['height']}"></a>
+        body = f"""<section class="blog-hero spad set-bg" data-setbg="../{img(p)}"><div class="container"><div class="row d-flex justify-content-center"><div class="col-lg-10"><div class="blog__hero__text">
+<span class="file-tag">Archive file · {E(p['id'])}</span><h1>{E(p['title'])} <small>(colorized)</small></h1>
+<ul><li>{E(p['date'])}</li><li>{E(p['place'])}</li><li><a href="../collections/{c['slug']}/index.html">{E(c['short'])}</a></li></ul></div></div></div></div></section>
+<div class="blog-details spad"><div class="container"><div class="row d-flex justify-content-center"><div class="col-lg-10"><div class="blog__details__content">
+<figure class="photo-figure"><a href="../{img(p)}"><img src="../{img(p)}" alt="{E(alt(p))}" width="{p['width']}" height="{p['height']}"></a>
 <figcaption>{E(p['place'])} · {E(p['date'])} · {E(CREDIT_LINE)}</figcaption></figure>
-<div class="cols"><div>
-<h2>What the photograph shows</h2><p>{E(p['caption'])}</p>
-{f"<h2>The story</h2><p>{E(p['story'])}</p>" if p['story'] else ''}
-<ul class="watch">{vids}</ul>
-</div><aside>
-<dl><dt>Archive ID</dt><dd>{E(p['id'])}</dd><dt>Date</dt><dd>{E(p['date'])}</dd><dt>Place</dt><dd>{E(p['place'])}</dd>
-<dt>People identified</dt><dd>{people}</dd><dt>Original photograph</dt><dd>{orig}</dd>
-<dt>Colorization</dt><dd>AI-assisted colorization by {E(S['brand'])}, 2026</dd>
-<dt>Full resolution</dt><dd><a href="../{img(p)}">{p['width']} × {p['height']} px JPEG</a></dd>
+<div class="blog__details__text"><h2>What the photograph shows</h2><p>{E(p['caption'])}</p></div>
+{f'<div class="blog__details__quote"><p>{E(p["story"])}</p><h6>From the documentary narration</h6><i class="fa fa-quote-right"></i></div>' if p['story'] else ''}
+<div>{vids}<a class="watch-btn" href="{S['youtube_subscribe']}" rel="noopener" style="background:#00bfe7"><i class="fa fa-youtube-play"></i> Subscribe</a></div>
+<dl class="details-list"><dt>Archive ID</dt><dd>{E(p['id'])}</dd><dt>Date</dt><dd>{E(p['date'])}</dd><dt>Place</dt><dd>{E(p['place'])}</dd>
+<dt>People identified</dt><dd>{', '.join(E(x) for x in p['people']) or 'Not identified'}</dd><dt>Original photograph</dt><dd>{orig}</dd>
+<dt>Colorization</dt><dd>AI-assisted colorization by {E(S['brand'])}, 2026</dd><dt>Full resolution</dt><dd><a href="../{img(p)}">{p['width']} × {p['height']} px JPEG</a></dd>
 <dt>How to credit</dt><dd>"{E(CREDIT_LINE)}. Original: {E(o['credit'])}."</dd></dl>
-</aside></div>
-<p class="pn"><a href="{prev['slug']}.html">← {E(prev['title'][:60])}</a><a href="{nxt['slug']}.html">{E(nxt['title'][:60])} →</a></p>
-</article>"""
+{f'<div class="blog__details__tags"><span><i class="fa fa-tag"></i> People:</span>{tags}</div>' if tags else ''}
+<div class="blog__details__option"><div class="row">
+<div class="col-lg-6 col-md-6 col-sm-6"><a href="{prev['slug']}.html" class="blog__details__option__item"><h5><i class="fa fa-angle-left"></i> Previous photo</h5>
+<div class="blog__details__option__item__img"><img src="../{thumb(prev)}" alt="{E(alt(prev))}" loading="lazy"></div><div class="blog__details__option__item__text"><h6>{E(prev['title'][:70])}</h6><span>{E(prev['date'])}</span></div></a></div>
+<div class="col-lg-6 col-md-6 col-sm-6"><a href="{nxt['slug']}.html" class="blog__details__option__item blog__details__option__item--right"><h5>Next photo <i class="fa fa-angle-right"></i></h5>
+<div class="blog__details__option__item__img"><img src="../{thumb(nxt)}" alt="{E(alt(nxt))}" loading="lazy"></div><div class="blog__details__option__item__text"><h6>{E(nxt['title'][:70])}</h6><span>{E(nxt['date'])}</span></div></a></div>
+</div></div>
+</div></div></div></div></div>"""
         ld = [ORG, {"@type": "ImageObject", "@id": f"{U}/{page_url(p)}#image", "name": p['title'] + " (colorized)", "description": p['caption'],
                     "contentUrl": f"{U}/{img(p)}", "thumbnailUrl": f"{U}/{thumb(p)}", "width": p['width'], "height": p['height'],
                     "encodingFormat": "image/jpeg", "creator": {"@id": U + "/#org"}, "creditText": f"{CREDIT_LINE}. Original: {o['credit']}.",
@@ -125,24 +194,36 @@ for c in C:
                   {"@type": "ListItem", "position": 2, "name": c['short'], "item": f"{U}/collections/{c['slug']}/index.html"},
                   {"@type": "ListItem", "position": 3, "name": p['title']}]}]
         write(page_url(p), shell(f"{p['title']} ({p['date']}) – Colorized Photo | {c['short']}", f"Colorized photograph: {desc}",
-                                 page_url(p), body, ld, f"{U}/{img(p)}", 1))
+                                 page_url(p), body, ld, f"{U}/{img(p)}", 1, 'coll'))
 
 # ---------------------------------------------------------------- collection pages
 for c in C:
+    up = '../../'
+    keys = list(dict.fromkeys(filt(p) for p in c['photos']))
+    filters = '<li class="active" data-filter="*">All</li>' + ''.join(f'<li data-filter=".{k}">{FILTER_NAMES[k]}</li>' for k in keys)
     facts = ''.join(f'<li>{E(f)}</li>' for f in c['facts'])
-    body = f"""<nav class="crumbs"><a href="../../index.html">Archive</a> › {E(c['short'])}</nav>
-<section class="intro"><h1>{E(c['title'])}</h1><p class="lead">{E(c['description'])}</p>
-<h2>Key facts</h2><ul class="facts">{facts}</ul>
-<h2>Watch the documentaries</h2>{video_cards(c['videos'], '../../')}</section>
-<h2>All {len(c['photos'])} photographs</h2>
-<div class="grid">{''.join(card(p, '../../') for p in c['photos'])}</div>"""
+    body = breadcrumb(c['title'], c['description'], [('Home', f'{up}index.html'), (c['short'], '')], c['photos'][min(3, len(c['photos']) - 1)], up) + f"""
+<section class="services spad"><div class="container"><div class="row">
+<div class="col-lg-5"><div class="services__title"><div class="section-title"><span>Key facts</span><h2>{len(c['photos'])} photographs</h2></div>
+<p>Every photograph has its own page with the date, the place, the people identified, the original archive record and the minute of the documentary where its story is told.</p>
+<a href="{S['youtube_subscribe']}" class="primary-btn" rel="noopener">Subscribe on YouTube</a></div></div>
+<div class="col-lg-7 blog__details__text"><ul class="facts">{facts}</ul></div>
+</div></div></section>
+<div class="wire"></div>
+<section class="latest spad"><div class="container"><div class="row"><div class="col-lg-12"><div class="section-title center-title"><span>Watch</span><h2>The documentaries</h2></div></div></div>
+{video_slider(c['videos'], up)}</div></section>
+<div class="wire"></div>
+<section class="portfolio spad"><div class="container">
+<div class="row"><div class="col-lg-12"><ul class="portfolio__filter">{filters}</ul></div></div>
+<div class="row portfolio__gallery">{''.join(portfolio_item(p, up) for p in c['photos'])}</div>
+</div></section>"""
     ld = [ORG, {"@type": "CollectionPage", "name": c['title'], "description": c['description'], "url": f"{U}/collections/{c['slug']}/index.html",
                 "isPartOf": {"@type": "WebSite", "name": S['name'], "url": U + "/"},
                 "mainEntity": {"@type": "ImageGallery", "name": c['title'], "numberOfItems": len(c['photos']),
                                "associatedMedia": [{"@type": "ImageObject", "contentUrl": f"{U}/{img(p)}", "name": p['title'], "url": f"{U}/{page_url(p)}"} for p in c['photos']]}},
           *[video_ld(v) for v in c['videos']]]
     write(f"collections/{c['slug']}/index.html", shell(f"{c['title']} | {S['brand']}", c['description'][:160],
-                                                       f"collections/{c['slug']}/index.html", body, ld, f"{U}/{img(c['photos'][0])}", 2))
+                                                       f"collections/{c['slug']}/index.html", body, ld, f"{U}/{img(c['photos'][0])}", 2, 'coll'))
     rows = '\n'.join(f"| [![{p['title']}](../../{thumb(p)})]({U}/{page_url(p)}) | **{p['title']}**<br>{p['date']} · {p['place']}<br>{p['caption'][:220]}{'…' if len(p['caption']) > 220 else ''}<br>[Photo page]({U}/{page_url(p)}) · [Full resolution](../../{img(p)})"
                      + (f" · [Original]({p['original']['url']})" if p['original']['url'] else '')
                      + ''.join(f" · [▶ Video{(' ' + ts(v['t'])) if v['t'] else ''}]({yt(v['id'], v['t'])})" for v in p['videos'][:1]) + ' |' for p in c['photos'])
@@ -182,25 +263,57 @@ FAQ = [("What is the Before the Number colorized photo archive?",
         f"On the YouTube channel {S['brand']}: {S['youtube']}. Each photo page links to the exact minute where its story is told."),
        ("What are the Before the Number books?",
         "A series of true stories of Auschwitz prisoners, each named after a prisoner number, available on Amazon in several languages.")]
-books_html = ''.join(f"<li><strong>#{b['n']} · {E(b['number'])}</strong> — {E(b['person'])}: {E(b['about'])}</li>" for b in B)
+SLIDES = [('HA-037', 'The Höcker Album · 1944', 'The SS photo album from Auschwitz, in color', 'collections/hoecker-album/index.html', 'See the 68 photographs'),
+          ('AC-04', 'Auschwitz-Birkenau · May 1944', 'Auschwitz in color: 17 real photographs', 'collections/auschwitz-in-color/index.html', 'See the collection'),
+          ('HA-010', f'{len(P)} colorized photographs', 'WW2 in color: the faces behind the numbers', S['youtube_subscribe'], 'Subscribe on YouTube')]
+slides = ''.join(f"""<div class="hero__item set-bg" data-setbg="{img(PID[k])}"><div class="container"><div class="row"><div class="col-lg-7"><div class="hero__text">
+<span>{E(sp)}</span>{'<h1>' if n == 0 else '<h2>'}{E(h)}{'</h1>' if n == 0 else '</h2>'}<a href="{u}" class="primary-btn">{E(b)}</a></div></div></div></div></div>""" for n, (k, sp, h, u, b) in enumerate(SLIDES))
+WORK = ['HA-011', 'HA-041', 'AC-06', 'HA-130', 'AC-09', 'HA-089', 'HA-098']
+SIZE = ['wide__item', 'small__item', 'small__item', 'large__item', 'small__item', 'small__item', 'wide__item']
+work = ''.join(f"""<div class="work__item {sz}">{bg_img(PID[k], '')}{play(PID[k])}<div class="work__item__hover"><h4><a href="{page_url(PID[k])}">{E(PID[k]['title'][:60])}</a></h4><ul><li>{E(PID[k]['date'])}</li><li>{E(COLL[PID[k]['collection']]['short'])}</li></ul></div></div>""" for k, sz in zip(WORK, SIZE))
+books = ''.join(f"""<div class="col-lg-3 col-md-4 col-sm-6"><a class="book-item d-block" href="{S['amazon_series']['English (amazon.com)']}" rel="noopener">
+{f'<img src="assets/books/{b["number"]}.jpg" alt="Before the Number #{b["n"]}: {E(b["number"])}, {E(b["person"])}" loading="lazy">' if os.path.exists(os.path.join(R, 'assets', 'books', b['number'] + '.jpg')) else f'<div class="book-noimg">{E(b["number"])}</div>'}
+<h5>#{b['n']} · {E(b['number'])}</h5><p>{E(b['person'])}: {E(b['about'])}</p></a></div>""" for b in B)
 amz = ' · '.join(f'<a href="{v}" rel="noopener">{E(k)}</a>' for k, v in S['amazon_series'].items())
-colls = ''.join(f"""<a class="coll" href="collections/{c['slug']}/index.html"><img src="{thumb(c['photos'][0])}" alt="{E(c['title'])}" loading="lazy"><span><strong>{E(c['title'])}</strong>{E(c['description'][:190])}… <em>{len(c['photos'])} photos →</em></span></a>""" for c in C)
-body = f"""<section class="hero"><h1>WW2 in Color: {len(P)} Real Holocaust Photographs, Colorized</h1>
-<p class="lead">{E(S['tagline'])} Created by <strong>{E(S['brand'])}</strong>, the history channel about the people behind the prisoner numbers.</p>
-<p><a class="btn" href="{S['youtube_subscribe']}" rel="noopener">▶ Subscribe on YouTube</a> <a class="btn ghost" href="#collections">Browse the archive</a></p>
-<p class="stats"><span><b>{len(P)}</b> colorized photos</span><span><b>{len(C)}</b> collections</span><span><b>{len(V)}</b> documentaries</span><span><b>{len(B)}</b> books</span></p></section>
-<h2 id="collections">Collections</h2><div class="colls">{colls}</div>
-<h2>Documentaries</h2>{video_cards(list(V))}
-<h2>From the archive</h2><div class="grid">{''.join(card(p) for p in P[::-1][:24])}</div>
-<section class="books"><h2>The Before the Number books</h2><p>True stories of Auschwitz prisoners, told in the first person, each named after a prisoner number:</p><ul>{books_html}</ul><p>On Amazon: {amz}</p></section>
-<section class="method"><h2>How the photographs are colorized</h2><p>Each picture starts from a scan of a historical photograph held by an archive. Color is added with AI-assisted tools and reviewed by hand against the original caption, the date and the place. Colorization is an interpretation: uniforms, skin tones and skies are plausible reconstructions, not measurements. For research, always cite the original photograph, which is linked on every page.</p></section>
-<section class="faq"><h2>Frequently asked questions</h2>{''.join(f'<details><summary>{E(q)}</summary><p>{E(a)}</p></details>' for q, a in FAQ)}</section>"""
+SERV = [('fa-camera-retro', 'Real photographs', 'Every image starts from an archival photograph: the Auschwitz Album, the Höcker Album, Soviet liberation photos and Allied aerial reconnaissance.'),
+        ('fa-paint-brush', 'Colorized with care', 'Color is added with AI-assisted tools and checked against the caption, the date and the place. It is an interpretation, never a replacement for the original.'),
+        ('fa-film', 'The story behind each one', 'Each photo links to the exact minute of the Before the Number documentary where its story is told.'),
+        ('fa-archive', 'Open and citable', 'Dates, places, people and original sources for every image, in pages, JSON and CSV, ready to cite.')]
+serv = ''.join(f'<div class="col-lg-6 col-md-6 col-sm-6"><div class="services__item"><i class="fa {i}"></i><h4>{E(t)}</h4><p>{E(d)}</p></div></div>' for i, t, d in SERV)
+counts = [('fa-camera', len(P), 'Colorized photos'), ('fa-folder-open', len(C), 'Collections'), ('fa-youtube-play', len(V), 'Documentaries'), ('fa-book', len(B), 'Books')]
+counter = ''.join(f'<div class="col-lg-3 col-md-6 col-sm-6"><div class="counter__item{cls}"><div class="counter__item__text"><i class="fa {i}"></i><h2 class="counter_num">{n}</h2><p>{E(t)}</p></div></div></div>'
+                  for (i, n, t), cls in zip(counts, ['', ' second__item', ' third__item', ' four__item']))
+body = f"""<section class="hero"><div class="hero__slider owl-carousel">{slides}</div></section>
+<section class="services spad"><div class="container"><div class="row">
+<div class="col-lg-4"><div class="services__title"><div class="section-title"><span>The archive</span><h2>History in color</h2></div>
+<p>{E(S['tagline'])}</p><a href="#collections" class="primary-btn">Browse the collections</a></div></div>
+<div class="col-lg-8"><div class="row">{serv}</div></div>
+</div></div></section>
+<section class="work"><div class="work__gallery"><div class="grid-sizer"></div>{work}</div></section>
+<section class="counter"><div class="container"><div class="counter__content"><div class="row">{counter}</div></div></div></section>
+<section class="portfolio spad" id="collections"><div class="container">
+<div class="row"><div class="col-lg-12"><div class="section-title center-title"><span>Collections</span><h2>Browse the archive</h2></div></div></div>
+<div class="row">{''.join(f'''<div class="col-lg-6"><div class="portfolio__item"><div class="portfolio__item__video" style="height:330px"><a href="collections/{c['slug']}/index.html">{bg_img(c['photos'][0], '')}</a></div>
+<div class="portfolio__item__text"><span class="file-tag">{len(c['photos'])} photos</span><h4><a href="collections/{c['slug']}/index.html">{E(c['title'])}</a></h4><p style="color:#adadad">{E(c['description'])}</p></div></div></div>''' for c in C)}</div>
+</div></section>
+<div class="wire"></div>
+<section class="latest spad" id="documentaries"><div class="container"><div class="row"><div class="col-lg-12"><div class="section-title center-title"><span>On YouTube</span><h2>The documentaries</h2></div></div></div>
+{video_slider(list(V), '')}</div></section>
+<div class="wire"></div>
+<section class="team spad" id="books" style="background:#0b001c"><div class="container">
+<div class="row"><div class="col-lg-12"><div class="section-title team__title"><span>True stories of Auschwitz prisoners</span><h2>The Before the Number books</h2></div></div></div>
+<div class="row justify-content-center">{books}</div>
+<p class="text-center" style="color:#adadad">On Amazon: {amz}</p></div></section>
+<section class="spad faq"><div class="container"><div class="row d-flex justify-content-center"><div class="col-lg-9">
+<div class="section-title center-title"><span>Questions</span><h2>Frequently asked questions</h2></div>
+{''.join(f'<details><summary>{E(q)}</summary><p>{E(a)}</p></details>' for q, a in FAQ)}
+</div></div></div></section>"""
 ld = [ORG, {"@type": "WebSite", "@id": U + "/#site", "name": S['name'], "url": U + "/", "description": S['tagline'], "publisher": {"@id": U + "/#org"}, "inLanguage": "en"},
       {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ]},
       {"@type": "BookSeries", "name": "Before the Number", "author": {"@type": "Person", "name": S['author']}, "url": S['amazon_series']['English (amazon.com)'],
        "hasPart": [{"@type": "Book", "name": f"{b['number']} – {b['person']}", "position": b['n'], "about": b['about']} for b in B]},
       *[video_ld(v) for v in V]]
-write('index.html', shell(f"WW2 in Color: {len(P)} Real Holocaust Photos Colorized | {S['brand']}", S['tagline'], '', body, ld))
+write('index.html', shell(f"WW2 in Color: {len(P)} Real Holocaust Photos Colorized | {S['brand']}", S['tagline'], '', body, ld, None, 0, 'home'))
 
 # ---------------------------------------------------------------- rights page
 rights_md = f"""# Credits and rights
@@ -221,6 +334,9 @@ You may share the colorized images for education, journalism and remembrance wit
 ## Accuracy
 Colorization is an interpretation made with AI assistance. Colors and some small details may not be historically exact. For research, cite the original photograph.
 
+## Website template
+Design based on the Videograph template by Colorlib (colorlib.com), licensed under CC BY 3.0.
+
 Corrections are welcome: open an issue on [GitHub]({S['repo_url']}/issues).
 """
 write('RIGHTS.md', rights_md)
@@ -229,14 +345,16 @@ def md2html(md):
     for blk in md.strip().split('\n\n'):
         blk = E(blk)
         blk = re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', blk); blk = re.sub(r'\[(.+?)\]\((.+?)\)', r'<a href="\2">\1</a>', blk)
-        if blk.startswith('# '): out.append(f'<h1>{blk[2:]}</h1>')
+        if blk.startswith('# '): continue
         elif blk.startswith('## '): out.append(f'<h2>{blk[3:]}</h2>')
         elif blk.startswith('- '): out.append('<ul>' + ''.join(f'<li>{l[2:]}</li>' for l in blk.split('\n')) + '</ul>')
         elif blk.startswith('&gt; '): out.append(f'<blockquote>{blk[5:]}</blockquote>')
         else: out.append(f'<p>{blk.replace(chr(10), "<br>")}</p>')
     return '\n'.join(out)
 write('rights.html', shell(f"Credits and rights | {S['name']}", "How to credit and reuse the colorized photographs of the Before the Number archive.", 'rights.html',
-                           f'<article class="text">{md2html(rights_md)}</article>', [ORG]))
+                           breadcrumb('Credits and rights', '', [('Home', 'index.html'), ('Credits', '')], PID.get('AC-16', P[0]), '') +
+                           f'<section class="spad"><div class="container"><div class="row d-flex justify-content-center"><div class="col-lg-9 text-page">{md2html(rights_md)}</div></div></div></section>',
+                           [ORG], None, 0, 'rights'))
 
 # ---------------------------------------------------------------- README (GitHub)
 def gallery_md(ps, cols=4):
