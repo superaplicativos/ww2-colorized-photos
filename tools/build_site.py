@@ -44,6 +44,7 @@ def shell(title, desc, path, body, ld, image=None, depth=0):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-site-verification" content="Ti_ocqoKkhviHMyl84iGh_a7lhfOhPaRMrYRpkjdWzI" />
 <title>{E(title)}</title>
 <meta name="description" content="{E(desc)}">
 <link rel="canonical" href="{canon}">
