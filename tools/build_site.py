@@ -271,16 +271,23 @@ slides = ''.join(f"""<div class="hero__item set-bg" data-setbg="{img(PID[k])}"><
 WORK = ['HA-011', 'HA-041', 'AC-06', 'HA-130', 'AC-09', 'HA-089', 'HA-098']
 SIZE = ['wide__item', 'small__item', 'small__item', 'large__item', 'small__item', 'small__item', 'wide__item']
 work = ''.join(f"""<div class="work__item {sz}">{bg_img(PID[k], '')}{play(PID[k])}<div class="work__item__hover"><h4><a href="{page_url(PID[k])}">{E(PID[k]['title'][:60])}</a></h4><ul><li>{E(PID[k]['date'])}</li><li>{E(COLL[PID[k]['collection']]['short'])}</li></ul></div></div>""" for k, sz in zip(WORK, SIZE))
-books = ''.join(f"""<div class="col-lg-3 col-md-4 col-sm-6"><a class="book-item d-block" href="{S['amazon_series']['English (amazon.com)']}" rel="noopener">
-{f'<img src="assets/books/{b["number"]}.jpg" alt="Before the Number #{b["n"]}: {E(b["number"])}, {E(b["person"])}" loading="lazy">' if os.path.exists(os.path.join(R, 'assets', 'books', b['number'] + '.jpg')) else f'<div class="book-noimg">{E(b["number"])}</div>'}
-<h5>#{b['n']} · {E(b['number'])}</h5><p>{E(b['person'])}: {E(b['about'])}</p></a></div>""" for b in B)
+REL = [b for b in B if not b.get('status')]
+def book_card(b):
+    soon = b.get('status')
+    cover = os.path.exists(os.path.join(R, 'assets', 'books', b['number'] + '.jpg')) and not soon
+    pic = (f'<img src="assets/books/{b["number"]}.jpg" alt="Before the Number #{b["n"]}: {E(b["number"])}, {E(b["person"])}" loading="lazy">' if cover
+           else f'<div class="book-noimg">{E(b["number"])}{"<small>Coming soon</small>" if soon else ""}</div>')
+    href = S['youtube_subscribe'] if soon else S['amazon_series']['English (amazon.com)']
+    return f"""<div class="col-lg-3 col-md-4 col-sm-6"><a class="book-item d-block" href="{href}" rel="noopener">{pic}
+<h5>#{b['n']} · {E(b['number'])}{' · coming soon' if soon else ''}</h5><p>{E(b['person'])}: {E(b['about'])}</p></a></div>"""
+books = ''.join(book_card(b) for b in B)
 amz = ' · '.join(f'<a href="{v}" rel="noopener">{E(k)}</a>' for k, v in S['amazon_series'].items())
 SERV = [('fa-camera-retro', 'Real photographs', 'Every image starts from an archival photograph: the Auschwitz Album, the Höcker Album, Soviet liberation photos and Allied aerial reconnaissance.'),
         ('fa-paint-brush', 'Colorized with care', 'Color is added with AI-assisted tools and checked against the caption, the date and the place. It is an interpretation, never a replacement for the original.'),
         ('fa-film', 'The story behind each one', 'Each photo links to the exact minute of the Before the Number documentary where its story is told.'),
         ('fa-archive', 'Open and citable', 'Dates, places, people and original sources for every image, in pages, JSON and CSV, ready to cite.')]
 serv = ''.join(f'<div class="col-lg-6 col-md-6 col-sm-6"><div class="services__item"><i class="fa {i}"></i><h4>{E(t)}</h4><p>{E(d)}</p></div></div>' for i, t, d in SERV)
-counts = [('fa-camera', len(P), 'Colorized photos'), ('fa-folder-open', len(C), 'Collections'), ('fa-youtube-play', len(V), 'Documentaries'), ('fa-book', len(B), 'Books')]
+counts = [('fa-camera', len(P), 'Colorized photos'), ('fa-folder-open', len(C), 'Collections'), ('fa-youtube-play', len(V), 'Documentaries'), ('fa-book', len(REL), 'Books')]
 counter = ''.join(f'<div class="col-lg-3 col-md-6 col-sm-6"><div class="counter__item{cls}"><div class="counter__item__text"><i class="fa {i}"></i><h2 class="counter_num">{n}</h2><p>{E(t)}</p></div></div></div>'
                   for (i, n, t), cls in zip(counts, ['', ' second__item', ' third__item', ' four__item']))
 body = f"""<section class="hero"><div class="hero__slider owl-carousel">{slides}</div></section>
@@ -311,7 +318,7 @@ body = f"""<section class="hero"><div class="hero__slider owl-carousel">{slides}
 ld = [ORG, {"@type": "WebSite", "@id": U + "/#site", "name": S['name'], "url": U + "/", "description": S['tagline'], "publisher": {"@id": U + "/#org"}, "inLanguage": "en"},
       {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ]},
       {"@type": "BookSeries", "name": "Before the Number", "author": {"@type": "Person", "name": S['author']}, "url": S['amazon_series']['English (amazon.com)'],
-       "hasPart": [{"@type": "Book", "name": f"{b['number']} – {b['person']}", "position": b['n'], "about": b['about']} for b in B]},
+       "hasPart": [{"@type": "Book", "name": f"{b['number']} – {b['person']}", "position": b['n'], "about": b['about']} for b in REL]},
       *[video_ld(v) for v in V]]
 write('index.html', shell(f"WW2 in Color: {len(P)} Real Holocaust Photos Colorized | {S['brand']}", S['tagline'], '', body, ld, None, 0, 'home'))
 
@@ -373,7 +380,7 @@ Created by **[{S['brand']}]({S['youtube']})** — the history channel about the 
 [![Books on Amazon](https://img.shields.io/badge/Amazon-Before%20the%20Number%20books-orange?style=for-the-badge&logo=amazon)]({S['amazon_series']['English (amazon.com)']})
 [![Website](https://img.shields.io/badge/Browse-the%20archive%20website-black?style=for-the-badge)]({U}/)
 
-| {len(P)} colorized photos | {len(C)} collections | {len(V)} documentaries | {len(B)} books |
+| {len(P)} colorized photos | {len(C)} collections | {len(V)} documentaries | {len(REL)} books |
 |:---:|:---:|:---:|:---:|
 
 ## Watch the documentaries
@@ -396,7 +403,7 @@ Created by **[{S['brand']}]({S['youtube']})** — the history channel about the 
 
 True stories of Auschwitz prisoners, told in the first person, each named after a prisoner number:
 
-""" + '\n'.join(f"{b['n']}. **{b['number']}** — {b['person']}: {b['about']}" for b in B) + f"""
+""" + '\n'.join(f"{b['n']}. **{b['number']}** — {b['person']}: {b['about']}" + (' *(coming soon)*' if b.get('status') else '') for b in B) + f"""
 
 Available on Amazon: """ + ' · '.join(f'[{k}]({v})' for k, v in S['amazon_series'].items()) + """
 
@@ -459,7 +466,7 @@ Author: {S['author']} ({S['brand']}). Books: the Before the Number series on Ama
 """ + '\n'.join(f"- [{V[v]['title']}]({yt(v)}): {V[v]['description']}" for v in V) + """
 
 ## Books
-""" + '\n'.join(f"- Before the Number #{b['n']}, {b['number']}: {b['person']}, {b['about']}." for b in B) + f"""
+""" + '\n'.join(f"- Before the Number #{b['n']}, {b['number']}: {b['person']}, {b['about']}." + (' (coming soon)' if b.get('status') else '') for b in B) + f"""
 
 ## Data
 - [Full text of every photo]({U}/llms-full.txt)

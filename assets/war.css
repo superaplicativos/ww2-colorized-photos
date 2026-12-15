@@ -78,3 +78,5 @@ body::after { content: ""; position: fixed; inset: 0; pointer-events: none; z-in
 .disclaimer { color: #8f8a9e; font-size: 13px; line-height: 21px; max-width: 900px; margin: 0 auto 14px; }
 @media (max-width: 991px) { .hero__text h1 { font-size: 36px; line-height: 44px; } .work__item, .work__item.wide__item { width: calc(50% - 10px); } .work__item.large__item { width: calc(100% - 10px); height: 400px !important; } }
 @media (max-width: 575px) { .work__item, .work__item.wide__item { width: calc(100% - 10px); } }
+.book-noimg { flex-direction: column; }
+.book-noimg small { font-size: 13px; letter-spacing: 3px; text-transform: uppercase; color: #adadad; margin-top: 10px; }

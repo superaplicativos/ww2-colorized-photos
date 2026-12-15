@@ -10,7 +10,7 @@ Created by **[Before the Number](https://www.youtube.com/@beforethenumber)** —
 [![Books on Amazon](https://img.shields.io/badge/Amazon-Before%20the%20Number%20books-orange?style=for-the-badge&logo=amazon)](https://www.amazon.com/dp/B0HQ2Q64ZP)
 [![Website](https://img.shields.io/badge/Browse-the%20archive%20website-black?style=for-the-badge)](https://superaplicativos.github.io/ww2-colorized-photos/)
 
-| 85 colorized photos | 2 collections | 5 documentaries | 7 books |
+| 85 colorized photos | 2 collections | 5 documentaries | 6 books |
 |:---:|:---:|:---:|:---:|
 
 ## Watch the documentaries
@@ -66,7 +66,7 @@ True stories of Auschwitz prisoners, told in the first person, each named after 
 4. **4859** — Witold Pilecki: the Polish officer who volunteered to be imprisoned in Auschwitz to report on it
 5. **918** — Kazimierz Piechowski: the prisoner who escaped Auschwitz dressed as an SS officer in a stolen car
 6. **243** — Jerzy Bielecki and Cyla Cybulska: a love story and an escape from Auschwitz in 1944
-7. **3444** — Wilhelm Brasse: the prisoner forced to photograph Auschwitz, who refused to burn the photos
+7. **3444** — Wilhelm Brasse: the prisoner forced to photograph Auschwitz, who refused to burn the photos *(coming soon)*
 
 Available on Amazon: [English (amazon.com)](https://www.amazon.com/dp/B0HQ2Q64ZP) · [Português (amazon.com.br)](https://www.amazon.com.br/dp/B0HQ4ZWLNY) · [Español (amazon.es)](https://www.amazon.es/dp/B0HQ5XZBMZ) · [Deutsch (amazon.de)](https://www.amazon.de/dp/B0HQ5VNH1W) · [Italiano (amazon.it)](https://www.amazon.it/dp/B0HQ5RQN54) · [Français (amazon.fr)](https://www.amazon.fr/dp/B0HQ64CT2H)
 

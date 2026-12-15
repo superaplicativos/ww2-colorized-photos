@@ -23,7 +23,7 @@ Author: Guilherme Miranda (Before the Number). Books: the Before the Number seri
 - Before the Number #4, 4859: Witold Pilecki, the Polish officer who volunteered to be imprisoned in Auschwitz to report on it.
 - Before the Number #5, 918: Kazimierz Piechowski, the prisoner who escaped Auschwitz dressed as an SS officer in a stolen car.
 - Before the Number #6, 243: Jerzy Bielecki and Cyla Cybulska, a love story and an escape from Auschwitz in 1944.
-- Before the Number #7, 3444: Wilhelm Brasse, the prisoner forced to photograph Auschwitz, who refused to burn the photos.
+- Before the Number #7, 3444: Wilhelm Brasse, the prisoner forced to photograph Auschwitz, who refused to burn the photos. (coming soon)
 
 ## Data
 - [Full text of every photo](https://superaplicativos.github.io/ww2-colorized-photos/llms-full.txt)
