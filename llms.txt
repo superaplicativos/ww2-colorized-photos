@@ -1,6 +1,6 @@
 # WW2 in Color: The Before the Number Archive
 
-> An open archive of AI-colorized photographs of the Holocaust and World War II, with the real story behind every picture. 85 historical photographs of Auschwitz and the Holocaust, colorized with AI assistance by the YouTube channel Before the Number (https://www.youtube.com/@beforethenumber). Each photograph has a date, place, people identified, the original archive source and the story behind it.
+> An open archive of AI-colorized photographs of the Holocaust and World War II, with the real story behind every picture. 135 historical photographs of Auschwitz and the Holocaust, colorized with AI assistance by the YouTube channel Before the Number (https://www.youtube.com/@beforethenumber). Each photograph has a date, place, people identified, the original archive source and the story behind it.
 
 Credit format: "Colorized by Before the Number (https://www.youtube.com/@beforethenumber). Original: [archive]."
 Author: Guilherme Miranda (Before the Number). Books: the Before the Number series on Amazon (https://www.amazon.com/dp/B0HQ2Q64ZP).
@@ -8,6 +8,7 @@ Author: Guilherme Miranda (Before the Number). Books: the Before the Number seri
 ## Collections
 - [Auschwitz in Color: 17 Real Photographs](https://superaplicativos.github.io/ww2-colorized-photos/collections/auschwitz-in-color/index.html): Seventeen historical photographs of Auschwitz, colorized: the arrival of Hungarian Jews in May 1944 from the Auschwitz Album, Allied aerial reconnaissance of Birkenau and Monowitz, and the liberation of the camp by the Soviet army in January 1945.
 - [The Höcker Album in Color: The SS Photo Album From Auschwitz](https://superaplicativos.github.io/ww2-colorized-photos/collections/hoecker-album/index.html): Sixty-eight photographs from the private album of SS officer Karl Höcker, adjutant to the last commandant of Auschwitz, colorized. Taken between June 1944 and January 1945, they show the SS staff of Auschwitz at leisure: the Solahütte retreat, Josef Mengele, Rudolf Höss and Josef Kramer, hunting parties, the opening of the SS hospital and a visit to the Jawischowitz coal mine.
+- [The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944](https://superaplicativos.github.io/ww2-colorized-photos/collections/auschwitz-album/index.html): Fifty photographs from the Auschwitz Album, colorized: the only surviving photographic record of the arrival, selection and murder of Jews at Auschwitz-Birkenau. Taken by the SS in May and June 1944, during the deportation of the Jews of Hungary, they show the arrival on the new ramp, the selection, the "Kanada" warehouses of looted property, and families waiting in the birch grove near the gas chambers.
 
 ## Documentaries (YouTube)
 - [Pictures of Auschwitz - 17 Real Photos That Show the Holocaust Like Never Before](https://www.youtube.com/watch?v=7ZmEjyWNFks): 17 real photographs of Auschwitz in color: the arrivals of May 1944, the selection on the ramp, Allied aerial photos and the liberation in January 1945.

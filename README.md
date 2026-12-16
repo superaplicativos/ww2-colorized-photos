@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/og-image.jpg" alt="WW2 in Color: colorized Holocaust photographs by Before the Number" width="100%"></p>
 
-# WW2 in Color: 85 Real Holocaust and World War II Photographs, Colorized
+# WW2 in Color: 135 Real Holocaust and World War II Photographs, Colorized
 
 **An open archive of AI-colorized photographs of the Holocaust and World War II, with the real story behind every picture.**
 
@@ -10,7 +10,7 @@ Created by **[Before the Number](https://www.youtube.com/@beforethenumber)** —
 [![Books on Amazon](https://img.shields.io/badge/Amazon-Before%20the%20Number%20books-orange?style=for-the-badge&logo=amazon)](https://www.amazon.com/dp/B0HQ2Q64ZP)
 [![Website](https://img.shields.io/badge/Browse-the%20archive%20website-black?style=for-the-badge)](https://superaplicativos.github.io/ww2-colorized-photos/)
 
-| 85 colorized photos | 2 collections | 5 documentaries | 6 books |
+| 135 colorized photos | 3 collections | 5 documentaries | 6 books |
 |:---:|:---:|:---:|:---:|
 
 ## Watch the documentaries
@@ -56,6 +56,23 @@ Sixty-eight photographs from the private album of SS officer Karl Höcker, adjut
 
 **[See all 68 photos →](collections/hoecker-album/README.md)** · [Website version](https://superaplicativos.github.io/ww2-colorized-photos/collections/hoecker-album/index.html)
 
+### [The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944](collections/auschwitz-album/README.md)
+
+Fifty photographs from the Auschwitz Album, colorized: the only surviving photographic record of the arrival, selection and murder of Jews at Auschwitz-Birkenau. Taken by the SS in May and June 1944, during the deportation of the Jews of Hungary, they show the arrival on the new ramp, the selection, the "Kanada" warehouses of looted property, and families waiting in the birch grove near the gas chambers.
+
+- The Auschwitz Album contains about 190 photographs taken by SS men Bernhard Walter and Ernst Hofmann of the Auschwitz identification service in May-June 1944.
+- Between May and July 1944, about 430,000 Jews were deported from Hungary to Auschwitz. Most were murdered on arrival.
+- Survivor Lili Jacob found the album in an SS barracks at Dora-Mittelbau after liberation in 1945 and recognized her rabbi, neighbors and her two younger brothers in it.
+- Lili Jacob donated the album to Yad Vashem in Jerusalem in 1980. It was used as evidence at the Frankfurt Auschwitz trial.
+
+|   |   |   |   |
+|---|---|---|---|
+| [![Three Jewish men support an elderly woman, Birkenau](thumbs/auschwitz-album/auschwitz-album-001-002-birkenau-three-jewish-men-holding-an-elderly-woman-looki.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-001-002-birkenau-three-jewish-men-holding-an-elderly-woman-looki.html)<br><sub>Three Jewish men support an elderly woman, Birkenau</sub> | [![Women selected for labor walk through Birkenau after head shaving](thumbs/auschwitz-album/auschwitz-album-002-003-female-prisoners-at-birkenau.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-002-003-female-prisoners-at-birkenau.html)<br><sub>Women selected for labor walk through Birkenau after head shaving</sub> | [![Hungarian Jews on the arrival platform at Birkenau](thumbs/auschwitz-album/auschwitz-album-003-004-hungarian-jews-on-the-birkenau-arrival-platform-auschwit.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-003-004-hungarian-jews-on-the-birkenau-arrival-platform-auschwit.html)<br><sub>Hungarian Jews on the arrival platform at Birkenau</sub> | [![Women from Subcarpathian Rus selected for forced labor](thumbs/auschwitz-album/auschwitz-album-004-005-jewish-women-from-subcarpathian-rus-who-have-been-select.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-004-005-jewish-women-from-subcarpathian-rus-who-have-been-select.html)<br><sub>Women from Subcarpathian Rus selected for forced labor</sub> |
+| [![Women selected for labor march to their barracks after disinfection](thumbs/auschwitz-album/auschwitz-album-005-006-jewish-women-selected-for-labor-at-auschwitz.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-005-006-jewish-women-selected-for-labor-at-auschwitz.html)<br><sub>Women selected for labor march to their barracks after disinfection</sub> | [![Roll call of women prisoners in front of the kitchen building](thumbs/auschwitz-album/auschwitz-album-006-007-roll-call-at-birkenau.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-006-007-roll-call-at-birkenau.html)<br><sub>Roll call of women prisoners in front of the kitchen building</sub> | [![Sorting belongings next to the "Kanada" barracks](thumbs/auschwitz-album/auschwitz-album-007-008-birkenau-sorting-personal-belongings-next-to-the-canada.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-007-008-birkenau-sorting-personal-belongings-next-to-the-canada.html)<br><sub>Sorting belongings next to the "Kanada" barracks</sub> | [![Confiscated clothing in the "Kanada" section](thumbs/auschwitz-album/auschwitz-album-008-009-confiscated-clothing-in-the-canada-section-of-auschwitz.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-008-009-confiscated-clothing-in-the-canada-section-of-auschwitz.html)<br><sub>Confiscated clothing in the "Kanada" section</sub> |
+| [![Confiscated property from Carpathian Ruthenian Jews](thumbs/auschwitz-album/auschwitz-album-009-010-confiscated-property-from-carpathian-ruthenian-jews-depo.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-009-010-confiscated-property-from-carpathian-ruthenian-jews-depo.html)<br><sub>Confiscated property from Carpathian Ruthenian Jews</sub> | [![Prisoners sort mountains of shoes in "Kanada"](thumbs/auschwitz-album/auschwitz-album-010-011-kanada-auschwitz-album-ushmm-77394.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-010-011-kanada-auschwitz-album-ushmm-77394.html)<br><sub>Prisoners sort mountains of shoes in "Kanada"</sub> | [![The "Kanada" warehouses full of looted belongings](thumbs/auschwitz-album/auschwitz-album-011-012-kanada-auschwitz-album-ushmm-779933.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-011-012-kanada-auschwitz-album-ushmm-779933.html)<br><sub>The "Kanada" warehouses full of looted belongings</sub> | [![Prisoners and an SS man among confiscated luggage in "Kanada"](thumbs/auschwitz-album/auschwitz-album-012-013-kanada-auschwitz-album-yad-vashem-268-174.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-012-013-kanada-auschwitz-album-yad-vashem-268-174.html)<br><sub>Prisoners and an SS man among confiscated luggage in "Kanada"</sub> |
+
+**[See all 50 photos →](collections/auschwitz-album/README.md)** · [Website version](https://superaplicativos.github.io/ww2-colorized-photos/collections/auschwitz-album/index.html)
+
 ## The Before the Number books
 
 True stories of Auschwitz prisoners, told in the first person, each named after a prisoner number:
@@ -73,7 +90,7 @@ Available on Amazon: [English (amazon.com)](https://www.amazon.com/dp/B0HQ2Q64ZP
 ## Frequently asked questions
 
 **What is the Before the Number colorized photo archive?**  
-It is an open online archive of 85 historical photographs of the Holocaust and World War II, colorized with AI assistance by the YouTube channel Before the Number. Every photograph has its date, place, people identified, original archive source and the story behind it.
+It is an open online archive of 135 historical photographs of the Holocaust and World War II, colorized with AI assistance by the YouTube channel Before the Number. Every photograph has its date, place, people identified, original archive source and the story behind it.
 
 **Are these photographs real?**  
 Yes. Every image starts from a real historical photograph held by an archive such as the United States Holocaust Memorial Museum or Yad Vashem. Only the color was added. Because colorization is an interpretation, colors and some small details may not be exact; the original record is linked on each page.

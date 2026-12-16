@@ -1,6 +1,6 @@
 # WW2 in Color: The Before the Number Archive
 
-> An open archive of AI-colorized photographs of the Holocaust and World War II, with the real story behind every picture. 85 historical photographs of Auschwitz and the Holocaust, colorized with AI assistance by the YouTube channel Before the Number (https://www.youtube.com/@beforethenumber). Each photograph has a date, place, people identified, the original archive source and the story behind it.
+> An open archive of AI-colorized photographs of the Holocaust and World War II, with the real story behind every picture. 135 historical photographs of Auschwitz and the Holocaust, colorized with AI assistance by the YouTube channel Before the Number (https://www.youtube.com/@beforethenumber). Each photograph has a date, place, people identified, the original archive source and the story behind it.
 
 Credit format: "Colorized by Before the Number (https://www.youtube.com/@beforethenumber). Original: [archive]."
 Author: Guilherme Miranda (Before the Number). Books: the Before the Number series on Amazon (https://www.amazon.com/dp/B0HQ2Q64ZP).
@@ -8,6 +8,7 @@ Author: Guilherme Miranda (Before the Number). Books: the Before the Number seri
 ## Collections
 - [Auschwitz in Color: 17 Real Photographs](https://superaplicativos.github.io/ww2-colorized-photos/collections/auschwitz-in-color/index.html): Seventeen historical photographs of Auschwitz, colorized: the arrival of Hungarian Jews in May 1944 from the Auschwitz Album, Allied aerial reconnaissance of Birkenau and Monowitz, and the liberation of the camp by the Soviet army in January 1945.
 - [The Höcker Album in Color: The SS Photo Album From Auschwitz](https://superaplicativos.github.io/ww2-colorized-photos/collections/hoecker-album/index.html): Sixty-eight photographs from the private album of SS officer Karl Höcker, adjutant to the last commandant of Auschwitz, colorized. Taken between June 1944 and January 1945, they show the SS staff of Auschwitz at leisure: the Solahütte retreat, Josef Mengele, Rudolf Höss and Josef Kramer, hunting parties, the opening of the SS hospital and a visit to the Jawischowitz coal mine.
+- [The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944](https://superaplicativos.github.io/ww2-colorized-photos/collections/auschwitz-album/index.html): Fifty photographs from the Auschwitz Album, colorized: the only surviving photographic record of the arrival, selection and murder of Jews at Auschwitz-Birkenau. Taken by the SS in May and June 1944, during the deportation of the Jews of Hungary, they show the arrival on the new ramp, the selection, the "Kanada" warehouses of looted property, and families waiting in the birch grove near the gas chambers.
 
 ## Documentaries (YouTube)
 - [Pictures of Auschwitz - 17 Real Photos That Show the Holocaust Like Never Before](https://www.youtube.com/watch?v=7ZmEjyWNFks): 17 real photographs of Auschwitz in color: the arrivals of May 1944, the selection on the ramp, Allied aerial photos and the liberation in January 1945.
@@ -1189,4 +1190,632 @@ The electrified double fence of the camp and the brick barracks behind it, photo
 - Video: Pictures of Auschwitz - 17 Real Photos That Show the Holocaust Like Never Before https://www.youtube.com/watch?v=7ZmEjyWNFks
 
 A view across Birkenau under a layer of snow, shortly after the liberation. Of the roughly 1.3 million people deported to Auschwitz, about 1.1 million were murdered.
+
+### AA-001: Three Jewish men support an elderly woman, Birkenau
+- Date: May 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: not identified
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-001-002-birkenau-three-jewish-men-holding-an-elderly-woman-looki.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-001-002-birkenau-three-jewish-men-holding-an-elderly-woman-looki.jpg
+- Original: Auschwitz Album, Yad Vashem Birkenau Three Jewish men holding an elderly woman looking behind her.jpg https://commons.wikimedia.org/wiki/File:Birkenau_Three_Jewish_men_holding_an_elderly_woman_looking_behind_her.jpg
+
+Birkenau, Poland, Three Jewish men holding an elderly woman looking behind her, 05/1944 "In the backgound is the north side of Krematorium IV, on which it is possible to identify, despite the trees, the following openings (left to right): the double door and two of the windows of the furnace room with its 8 muffles; the four small, high window
+
+### AA-002: Women selected for labor walk through Birkenau after head shaving
+- Date: May 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: not identified
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-002-003-female-prisoners-at-birkenau.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-002-003-female-prisoners-at-birkenau.jpg
+- Original: Auschwitz Album, Yad Vashem Female prisoners at Birkenau.jpg https://commons.wikimedia.org/wiki/File:Female_prisoners_at_Birkenau.jpg
+
+Note the SS man in the background
+
+### AA-003: Hungarian Jews on the arrival platform at Birkenau
+- Date: May-June 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: not identified
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-003-004-hungarian-jews-on-the-birkenau-arrival-platform-auschwit.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-003-004-hungarian-jews-on-the-birkenau-arrival-platform-auschwit.jpg
+- Original: Nationaal Archief, from the Auschwitz Album Hungarian jews on the Birkenau arrival platform - Auschwitz.png https://commons.wikimedia.org/wiki/File:Hungarian_jews_on_the_Birkenau_arrival_platform_-_Auschwitz.png
+
+Joden wachtend op selectie na deportatie naar Auschwitz-Birkenau, Tweede Wereldoorlog, WOII. Jodenvervolging. 1944.
+
+### AA-004: Women from Subcarpathian Rus selected for forced labor
+- Date: May 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: not identified
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-004-005-jewish-women-from-subcarpathian-rus-who-have-been-select.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-004-005-jewish-women-from-subcarpathian-rus-who-have-been-select.jpg
+- Original: Auschwitz Album, Yad Vashem Jewish women from Subcarpathian Rus who have been selected for forced labor at Auschwitz-Birkenau.jpg https://commons.wikimedia.org/wiki/File:Jewish_women_from_Subcarpathian_Rus_who_have_been_selected_for_forced_labor_at_Auschwitz-Birkenau.jpg
+
+Jewish women from Subcarpathian Rus who have been selected for forced labor at Auschwitz-Birkenau, wait to be taken to another section of the camp.
+
+Women chosen to work, waiting to be taken into the camp. Some of them are still smiling, holding their things. In a few hours, everything they carry will be taken from them.
+
+### AA-005: Women selected for labor march to their barracks after disinfection
+- Date: May-June 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: not identified
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-005-006-jewish-women-selected-for-labor-at-auschwitz.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-005-006-jewish-women-selected-for-labor-at-auschwitz.jpg
+- Original: Auschwitz Album, Yad Vashem Jewish women selected for labor at Auschwitz.jpg https://commons.wikimedia.org/wiki/File:Jewish_women_selected_for_labor_at_Auschwitz.jpg
+
+Jewish women from Subcarpathian Rus who have been selected for forced labor at Auschwitz-Birkenau, march toward their barracks after disinfection and headshaving.
+
+The same women, after disinfection. Shaved heads, prison dresses, wooden clogs. In this photo, it is almost impossible to tell them apart. That was the point.
+
+### AA-006: Roll call of women prisoners in front of the kitchen building
+- Date: May 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: not identified
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-006-007-roll-call-at-birkenau.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-006-007-roll-call-at-birkenau.jpg
+- Original: Auschwitz Album, Yad Vashem Roll call at Birkenau.jpg https://commons.wikimedia.org/wiki/File:Roll_call_at_Birkenau.jpg
+
+An image from the Auschwitz Album. Female prisoners in the Auschwitz concentration camp in German-occupied Poland. "Roll call in front of the kitchen building." — Yad Vashem.
+
+In an abandoned SS barracks, looking for something warm to wear, she found an album. She opened it. And she saw the ramp of Auschwitz.
+
+### AA-007: Sorting belongings next to the "Kanada" barracks
+- Date: May 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: not identified
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-007-008-birkenau-sorting-personal-belongings-next-to-the-canada.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-007-008-birkenau-sorting-personal-belongings-next-to-the-canada.jpg
+- Original: Auschwitz Album, Yad Vashem Birkenau Sorting personal belongings next to the Canada barracks.jpg https://commons.wikimedia.org/wiki/File:Birkenau_Sorting_personal_belongings_next_to_the_Canada_barracks.jpg
+
+Birkenau, Poland, Sorting personal belongings next to the "Canada" barracks, 05/1944.
+
+### AA-008: Confiscated clothing in the "Kanada" section
+- Date: May 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: not identified
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-008-009-confiscated-clothing-in-the-canada-section-of-auschwitz.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-008-009-confiscated-clothing-in-the-canada-section-of-auschwitz.jpg
+- Original: Auschwitz Album, Yad Vashem Confiscated clothing in the "Canada" section of Auschwitz.jpg https://commons.wikimedia.org/wiki/File:Confiscated_clothing_in_the_%22Canada%22_section_of_Auschwitz.jpg
+
+Clothing confiscated from new arrivals in the so-called "Canada" section of Auschwitz-Birkenau in German-occupied Poland
+
+Coats, dresses, suits. Prisoners searched every seam for hidden money and jewelry. The SS sent everything of value back to Germany.
+
+### AA-009: Confiscated property from Carpathian Ruthenian Jews
+- Date: May 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: not identified
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-009-010-confiscated-property-from-carpathian-ruthenian-jews-depo.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-009-010-confiscated-property-from-carpathian-ruthenian-jews-depo.jpg
+- Original: Auschwitz Album, Yad Vashem Confiscated property from Carpathian Ruthenian Jews deported to Auschwitz.jpg https://commons.wikimedia.org/wiki/File:Confiscated_property_from_Carpathian_Ruthenian_Jews_deported_to_Auschwitz.jpg
+
+Confiscated property from Carpathian Ruthenian Jews deported to Auschwitz
+
+### AA-010: Prisoners sort mountains of shoes in "Kanada"
+- Date: May 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: not identified
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-010-011-kanada-auschwitz-album-ushmm-77394.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-010-011-kanada-auschwitz-album-ushmm-77394.jpg
+- Original: Auschwitz Album, Yad Vashem Kanada, Auschwitz Album, USHMM, 77394.jpg https://commons.wikimedia.org/wiki/File:Kanada,_Auschwitz_Album,_USHMM,_77394.jpg
+
+The "Kanada" barracks in the Auschwitz concentration camp, German-occupied Poland, during the Holocaust. Prisoners sort through shoes thought to belong to Hungarian Jews who were sent to the gas chamber on arrival. The warehouses were named "Kanada" because they contained the looted belongings of prisoners and were regarded within the camp as the land of plenty. The photographs are thought to depict Kanada II in Auschwitz II.
+
+Shoes. Mountains of shoes. Each pair belonged to someone who had walked up to the gas chamber that same week.
+
+### AA-011: The "Kanada" warehouses full of looted belongings
+- Date: May 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: not identified
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-011-012-kanada-auschwitz-album-ushmm-779933.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-011-012-kanada-auschwitz-album-ushmm-779933.jpg
+- Original: Auschwitz Album, Yad Vashem Kanada, Auschwitz Album, USHMM, 779933.jpg https://commons.wikimedia.org/wiki/File:Kanada,_Auschwitz_Album,_USHMM,_779933.jpg
+
+The "Kanada" barracks in the Auschwitz concentration camp, German-occupied Poland, during the Holocaust. The warehouses were named "Kanada" because they were seen as the land of plenty. They contained the looted belongings of prisoners, including those sent to the gas chamber on arrival.
+
+It went to a group of warehouses that the prisoners called Kanada. In their eyes, Canada was a land of riches. And these barracks were full of riches.
+
+### AA-012: Prisoners and an SS man among confiscated luggage in "Kanada"
+- Date: May 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: not identified
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-012-013-kanada-auschwitz-album-yad-vashem-268-174.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-012-013-kanada-auschwitz-album-yad-vashem-268-174.jpg
+- Original: Auschwitz Album, Yad Vashem Kanada, Auschwitz Album, Yad Vashem, 268 174.jpg https://commons.wikimedia.org/wiki/File:Kanada,_Auschwitz_Album,_Yad_Vashem,_268_174.jpg
+
+The "Kanada" barracks in the Auschwitz concentration camp, German-occupied Poland, during the Holocaust. The warehouses were named "Kanada" because they were seen as the land of plenty. They contained the looted belongings of prisoners, including those sent to the gas chamber on arrival.
+
+### AA-013: Linda Reich, prisoner 1173, sorting belongings in "Kanada"
+- Date: May-June 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: Linda Reich
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-013-014-linda-reich-auschwitz-album.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-013-014-linda-reich-auschwitz-album.jpg
+- Original: Auschwitz Album, Yad Vashem Linda Reich Auschwitz Album.jpg https://commons.wikimedia.org/wiki/File:Linda_Reich_Auschwitz_Album.jpg
+
+Linda Reich, prisoner #1173 (center)—who was deported in March 1942 on the first transport to Auschwitz from Slovakia—and other prisoners sort belongings confiscated from Carpathian Ruthenian Jews. These women work for the Aufräumungskommando. The source for the name Linda Reich is the Times of Israel and Heather Dune Macadam, 999: The Extraordinary Young Women of the First Official Jewish Transport to Auschwitz, Citadel, 2019.
+
+Look at the woman in the center. Her name was Linda Reich, prisoner number one thousand one hundred and seventy three. She came to Auschwitz in March nineteen forty two, on the very first transport of Jewish women from Slovakia.
+
+### AA-014: A mound of belongings next to the train, with Chaim Rephael from Salonika
+- Date: May-June 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: Chaim Rephael
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-014-015-prisoners-sorting-confiscated-property-at-auschwitz-ii-b.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-014-015-prisoners-sorting-confiscated-property-at-auschwitz-ii-b.jpg
+- Original: Auschwitz Album, Yad Vashem Prisoners sorting confiscated property at Auschwitz II-Birkenau.jpg https://commons.wikimedia.org/wiki/File:Prisoners_sorting_confiscated_property_at_Auschwitz_II-Birkenau.jpg
+
+Prisoners in the Aufräumungskommando (order commandos) sort through a mound of personal belongings confiscated from the arriving transport of Jews from Subcarpathian Rus. Among those working near the train is Chaim Rephael from Salonika.
+
+Next to the train, more prisoners sort through a mountain of belongings. One of them was Chaim Rephael, a Jew from Salonika, in Greece.
+
+### AA-015: Unloading confiscated property at a warehouse in Birkenau
+- Date: May 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: not identified
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-015-016-unloading-confiscated-property-of-carpathian-ruthenian-j.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-015-016-unloading-confiscated-property-of-carpathian-ruthenian-j.jpg
+- Original: Auschwitz Album, Yad Vashem Unloading confiscated property of Carpathian Ruthenian Jews at a warehouse in Auschwitz-Birkenau.jpg https://commons.wikimedia.org/wiki/File:Unloading_confiscated_property_of_Carpathian_Ruthenian_Jews_at_a_warehouse_in_Auschwitz-Birkenau.jpg
+
+Prisoners in the Aufräumungskommando (order commandos) unload the confiscated property of a transport of Jews from Subcarpathian Rus at a warehouse in Auschwitz-Birkenau.
+
+Suitcases with names painted on them. People wrote their names so they would find their luggage again.
+
+### AA-016: Jewish mothers and children walking to the gas chambers
+- Date: May 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: not identified
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-016-017-birkenau-jewish-mothers-and-their-children-walking-to-th.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-016-017-birkenau-jewish-mothers-and-their-children-walking-to-th.jpg
+- Original: Auschwitz Album, Yad Vashem Birkenau Jewish mothers and their children walking to the gas chambers.jpg https://commons.wikimedia.org/wiki/File:Birkenau_Jewish_mothers_and_their_children_walking_to_the_gas_chambers.jpg
+
+Birkenau, Poland, Jewish mothers and their children walking to the gas chambers, 05/1944.
+
+These mothers and children were sent to the wrong side. They are walking toward the gas chambers. They do not know it yet.
+
+### AA-017: Women and children in front of Crematorium III
+- Date: May 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: not identified
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-017-018-birkenau-jewish-women-and-children-in-front-of-crematori.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-017-018-birkenau-jewish-women-and-children-in-front-of-crematori.jpg
+- Original: Auschwitz Album, Yad Vashem Birkenau Jewish women and children in front of Crematorium III on their way to Crematorium II.jpg https://commons.wikimedia.org/wiki/File:Birkenau_Jewish_women_and_children_in_front_of_Crematorium_III_on_their_way_to_Crematorium_II.jpg
+
+Birkenau, Poland, Jewish women and children in front of Crematorium III on their way to Crematorium II, 05/1944. Those pictured include Iboja Hoffman of Bodrogkeresztur, her aunt Lena Egri, Ruth Hoffman (Iboja's sister), Malwin Hoffman (Iboja and Ruth's mother), Piroska Szaz of Tokaj (Lena and Malwin's sister), Piroska's daughter and Karcsi Sz
+
+Mothers and children pass in front of crematorium three. The building behind them looks like a factory. In a way, it was.
+
+### AA-018: Women and children waiting in the birch grove near gas chamber 4
+- Date: May 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: not identified
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-018-019-birkenau-jewish-women-and-children-waiting-in-a-grove-ne.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-018-019-birkenau-jewish-women-and-children-waiting-in-a-grove-ne.jpg
+- Original: Auschwitz Album, Yad Vashem Birkenau Jewish women and children waiting in a grove near gas chamber no 4 prior to their extermination.jpg https://commons.wikimedia.org/wiki/File:Birkenau_Jewish_women_and_children_waiting_in_a_grove_near_gas_chamber_no_4_prior_to_their_extermination.jpg
+
+Birkenau, Poland, May 1944, Jewish women and children waiting in a grove near gas chamber no. 4 prior to their extermination.
+
+When the gas chambers were full, the next group had to wait. They waited here, in a small grove of birch trees. Birkenau means birch meadow.
+
+### AA-019: Families deemed unfit for work waiting in the birch grove
+- Date: May 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: not identified
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-019-020-birkenau-jews-deemed-unfit-for-work-waiting-in-a-grove-n.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-019-020-birkenau-jews-deemed-unfit-for-work-waiting-in-a-grove-n.jpg
+- Original: Auschwitz Album, Yad Vashem Birkenau Jews deemed unfit for work waiting in a grove near gas chamber no 4 prior to their extermination.jpg https://commons.wikimedia.org/wiki/File:Birkenau_Jews_deemed_unfit_for_work_waiting_in_a_grove_near_gas_chamber_no_4_prior_to_their_extermination.jpg
+
+Birkenau, Poland, May 1944, Jews deemed unfit for work waiting in a grove near gas chamber no. 4 prior to their extermination. A copy of this photograph was given to Esther Pinkas by Lili Jacob. Pictured are members of the Pinkas and Gutmann families. Golda Pinkas Berkovics Gutmann is pictured at the bottom right, Moshe is the child in the for
+
+Families sit on the grass. A child stands up and looks at the camera. People eat the last of the food they brought from home.
+
+### AA-020: Old men waiting in the grove near gas chamber 4
+- Date: May 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: not identified
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-020-021-birkenau-men-waiting-in-the-grove-close-to-gas-chamber-n.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-020-021-birkenau-men-waiting-in-the-grove-close-to-gas-chamber-n.jpg
+- Original: Auschwitz Album, Yad Vashem Birkenau Men waiting in the grove close to gas chamber no 4 to be exterminated.jpg https://commons.wikimedia.org/wiki/File:Birkenau_Men_waiting_in_the_grove_close_to_gas_chamber_no_4_to_be_exterminated.jpg
+
+Birkenau, Poland, Men waiting in the grove, close to gas chamber no. 4, to be exterminated, 05/1944.
+
+The old men wait too. Some of them pray.
+
+### AA-021: Women and children waiting after the selection
+- Date: May 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: not identified
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-021-022-birkenau-women-and-children-after-the-selection-waiting.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-021-022-birkenau-women-and-children-after-the-selection-waiting.jpg
+- Original: Auschwitz Album, Yad Vashem Birkenau Women and children after the selection waiting to be exterminated.jpg https://commons.wikimedia.org/wiki/File:Birkenau_Women_and_children_after_the_selection_waiting_to_be_exterminated.jpg
+
+Birkenau, Poland, Women and children after the selection waiting to be exterminated, 05/1944.
+
+A few minutes after these photographs were taken, they were told to undress for a shower. None of them came back.
+
+### AA-022: A column of Jews walking toward Crematoria II and III
+- Date: May 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: not identified
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-022-023-birkenau-a-group-of-jews-walking-towards-the-gas-chamber.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-022-023-birkenau-a-group-of-jews-walking-towards-the-gas-chamber.jpg
+- Original: Auschwitz Album, Yad Vashem Birkenau a group of Jews walking towards the gas chambers and crematoria.jpg https://commons.wikimedia.org/wiki/File:Birkenau_a_group_of_Jews_walking_towards_the_gas_chambers_and_crematoria.jpg
+
+Camp in Birkenau, Poland under German occupation, a group of Jews walking towards the gas chambers and crematoria 2 and 3, 27/05/1944.
+
+The people who were not selected walked down the road between the barracks. Toward the end of the camp, where the trees begin.
+
+### AA-023: An old woman with two children walking along the rails
+- Date: May 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: not identified
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-023-024-bundesarchiv-bild-183-74237-004-kz-auschwitz-birkenau-al.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-023-024-bundesarchiv-bild-183-74237-004-kz-auschwitz-birkenau-al.jpg
+- Original: Bundesarchiv (German Federal Archives), from the Auschwitz Album Bundesarchiv Bild 183-74237-004, KZ Auschwitz-Birkenau, alte Frau und Kinder.jpg https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-74237-004,_KZ_Auschwitz-Birkenau,_alte_Frau_und_Kinder.jpg
+
+KZ Auschwitz-Birkenau, alte Frau und Kinder Zentralbild/Repro, 28.6.1960 "Dokumentarfotos zu den Verbrechen des Judenmörders Eichmann. Für das Zusammenziehen der jüdischen Bevölkerung in Ghettos auf dem Gebiet der Tschechoslowakei und für den Transport zahlloser jüdischer Männer, Frauen und Kinder verschiedener Nationalitäten in die Vern
+
+An old woman holds the hands of two small children. They walk along the rails.
+
+### AA-024: Children from Carpathian Ruthenia walking toward the gas chambers
+- Date: May 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: not identified
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-024-025-children-from-carpathian-ruthenia-walking-towards-the-ga.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-024-025-children-from-carpathian-ruthenia-walking-towards-the-ga.jpg
+- Original: Auschwitz Album, Yad Vashem Children from Carpathian Ruthenia walking towards the gas chambers.jpg https://commons.wikimedia.org/wiki/File:Children_from_Carpathian_Ruthenia_walking_towards_the_gas_chambers.jpg
+
+Children from Carpathian Ruthenia walking toward the gas chambers.
+
+Boys walking in the sun, hands in their pockets. A woman carries a baby wrapped in a white blanket.
+
+### AA-025: Hungarian Jews waiting on the grass after the selection
+- Date: May-June 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: not identified
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-025-026-hungarian-jews-in-auschwtz-after-selection.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-025-026-hungarian-jews-in-auschwtz-after-selection.jpg
+- Original: Auschwitz Album, Yad Vashem Hungarian Jews in Auschwtz after selection.jpg https://commons.wikimedia.org/wiki/File:Hungarian_Jews_in_Auschwtz_after_selection.jpg
+
+Magyar zsidók Auschwitz-Birkenauban szelektálás után.
+
+### AA-026: Jolan Wollstein and her children walk toward the gas chambers
+- Date: May 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: Jolan Wollstein, Erwin Wollstein, Judith Wollstein, Dori Wollstein, Naomi Wollstein, Edith (nanny)
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-026-027-jewish-women-and-children-from-subcarpathian-rus-who-hav.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-026-027-jewish-women-and-children-from-subcarpathian-rus-who-hav.jpg
+- Original: Auschwitz Album, Yad Vashem Jewish women and children from Subcarpathian Rus who have been selected for death at Auschwitz-Birkenau walk toward the gas chambers.jpg https://commons.wikimedia.org/wiki/File:Jewish_women_and_children_from_Subcarpathian_Rus_who_have_been_selected_for_death_at_Auschwitz-Birkenau_walk_toward_the_gas_chambers.jpg
+
+Jewish women and children from Subcarpathian Rus who have been selected for death at Auschwitz-Birkenau, walk toward the gas chambers. Appearing in the photograph: 1) Jolan Wollstein, from Szombathely, aged 36. Her children: 2) Erwin, son, 8 3) Judith, 5 or 6 4) Dori, son, 11 5) Naomi, 2 6) Edith, the nanny of Jolan's children, Edith was 22, a non-Jew from Czechoslovakia. She had no identity papers and was deported along with the family. 7) Henchu Falkovitch nee moeller, daughter of Avraham and
+
+Some of these people have names. This is Jolan Wollstein, thirty six years old, from Szombathely, with her children. Erwin, eight. Judith, five. Dori, eleven. Naomi, two years old.
+
+### AA-027: The Fogel and Mermelstein families waiting in the grove
+- Date: May 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: Reuven Fogel, Gershon Fogel, Laja Mermelstein Fogel, Tauba Mermelstein, Gerti
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-027-028-jews-from-subcarpathian-rus-who-have-been-selected-for-d.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-027-028-jews-from-subcarpathian-rus-who-have-been-selected-for-d.jpg
+- Original: Auschwitz Album, Yad Vashem Jews from Subcarpathian Rus who have been selected for death at Auschwitz-Birkenau.jpg https://commons.wikimedia.org/wiki/File:Jews_from_Subcarpathian_Rus_who_have_been_selected_for_death_at_Auschwitz-Birkenau.jpg
+
+Jews from Subcarpathian Rus who have been selected for death at Auschwitz-Birkenau, wait in a clearing near a grove of trees before being led to the gas chambers. Pictured on the bottom row from left to right: Reuven and Gershon Fogel, their mother Laja Mermelstein Fogel, Tauba Mermelstein, Tauba's daughter and her granddaughters one of whom was named Gerti. The Mermelsteins were from Mukacevo.
+
+These pictures were taken by the SS. They were never meant to be seen by the world. And they were found by a young woman who had stood on this same ramp, and who found her own family inside them.
+
+### AA-028: The new arrival ramp of Birkenau, May 1944
+- Date: May 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: not identified
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-028-029-arrival-platform-at-birkenau.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-028-029-arrival-platform-at-birkenau.jpg
+- Original: Auschwitz Album, Yad Vashem Arrival platform at Birkenau.jpg https://commons.wikimedia.org/wiki/File:Arrival_platform_at_Birkenau.jpg
+
+The main platform in May 1944, prior to the arrival of mass transports from Hungary
+
+The ramp itself was new. That spring, the SS extended the railway line right into Birkenau, almost to the doors of the crematoria. It was built for one operation.
+
+### AA-029: Arrivals and prisoners in striped uniforms on the ramp
+- Date: May 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: not identified
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-029-030-arrivals-and-inmates-on-the-ramp-at-auschwitz-birkenau-s.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-029-030-arrivals-and-inmates-on-the-ramp-at-auschwitz-birkenau-s.jpg
+- Original: Auschwitz Album, Yad Vashem Arrivals and inmates on the ramp at Auschwitz-Birkenau, summer 1944 (Auschwitz Album).jpg https://commons.wikimedia.org/wiki/File:Arrivals_and_inmates_on_the_ramp_at_Auschwitz-Birkenau,_summer_1944_(Auschwitz_Album).jpg
+
+People arriving on the ramp at Auschwitz II-Birkenau, summer 1944. The image is part of the Auschwitz Album.
+
+The doors open after days in a closed freight car. No water, no air, no toilet. Prisoners in striped uniforms climb in and pull out the luggage.
+
+### AA-030: Loading belongings on trucks next to the platform
+- Date: May 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: not identified
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-030-031-birkenau-loading-personal-possessions-on-trucks-standing.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-030-031-birkenau-loading-personal-possessions-on-trucks-standing.jpg
+- Original: Auschwitz Album, Yad Vashem Birkenau Loading personal possessions on trucks standing next to the platform.jpg https://commons.wikimedia.org/wiki/File:Birkenau_Loading_personal_possessions_on_trucks_standing_next_to_the_platform.jpg
+
+Birkenau, Poland, Loading personal possessions on trucks standing next to the platform, 27/05/1944.
+
+While the people walked away, their luggage stayed on the ramp. Trucks came to take it.
+
+### AA-031: Men on the platform after arrival
+- Date: May 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: not identified
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-031-032-birkenau-men-on-the-platform.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-031-032-birkenau-men-on-the-platform.jpg
+- Original: Auschwitz Album, Yad Vashem Birkenau Men on the platform.jpg https://commons.wikimedia.org/wiki/File:Birkenau_Men_on_the_platform.jpg
+
+Birkenau, Poland, Men on the platform
+
+Younger men, holding their bundles. Some of them would be chosen for work. They would never see their wives and children again.
+
+### AA-032: Two young women selected for forced labor
+- Date: May 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: not identified
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-032-033-birkenau-two-young-women-selected-for-forced-labor.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-032-033-birkenau-two-young-women-selected-for-forced-labor.jpg
+- Original: Auschwitz Album, Yad Vashem Birkenau Two young women selected for forced labor.jpg https://commons.wikimedia.org/wiki/File:Birkenau_Two_young_women_selected_for_forced_labor.jpg
+
+Birkenau, Poland, The two young women in the front of the photograph were selected for forced labor during the selection on the platform, 27/05/1944.
+
+These two young women at the front were also selected for labor. Their heads would be shaved within the hour. Their names would be replaced by numbers.
+
+### AA-033: Women and children from the ghetto on the platform
+- Date: May 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: not identified
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-033-034-birkenau-women-and-children-from-the-ghetto-on-the-platf.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-033-034-birkenau-women-and-children-from-the-ghetto-on-the-platf.jpg
+- Original: Auschwitz Album, Yad Vashem Birkenau Women and children from the ghetto on the platform.jpg https://commons.wikimedia.org/wiki/File:Birkenau_Women_and_children_from_the_ghetto_on_the_platform.jpg
+
+Birkenau, Poland, Women and children from the ghetto on the platform, 05/1944.
+
+Families step down onto the gravel. Look at the children. Coats buttoned to the neck, caps, little bags. Their parents dressed them for a long journey.
+
+### AA-034: Women and children on the selection platform
+- Date: May 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: not identified
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-034-035-birkenau-women-and-children-on-the-selection-platform.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-034-035-birkenau-women-and-children-on-the-selection-platform.jpg
+- Original: Auschwitz Album, Yad Vashem Birkenau Women and children on the selection platform.jpg https://commons.wikimedia.org/wiki/File:Birkenau_Women_and_children_on_the_selection_platform.jpg
+
+Birkenau, Poland, Women and children standing on the selection platform, 05/1944.
+
+On every coat, a yellow star. They were told they were being resettled, sent to work in the east. Many of them believed it. They carried pots, blankets, food for the trip.
+
+### AA-035: Families standing on the selection platform
+- Date: May 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: not identified
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-035-036-birkenau-women-and-children-standing-on-the-selection-pl.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-035-036-birkenau-women-and-children-standing-on-the-selection-pl.jpg
+- Original: Auschwitz Album, Yad Vashem Birkenau Women and children standing on the selection platform.jpg https://commons.wikimedia.org/wiki/File:Birkenau_Women_and_children_standing_on_the_selection_platform.jpg
+
+Birkenau, Poland, Women and children standing on the selection platform, 05/1944.
+
+### AA-036: The selection on the platform
+- Date: May 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: not identified
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-036-039-birkenau-selection-on-the-platform.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-036-039-birkenau-selection-on-the-platform.jpg
+- Original: Auschwitz Album, Yad Vashem Birkenau selection on the platform.jpg https://commons.wikimedia.org/wiki/File:Birkenau_selection_on_the_platform.jpg
+
+Birkenau, Poland, A selection on the platform, 27/05/1944.
+
+Then the order. Men to one side. Women and children to the other. Five in a row.
+
+### AA-037: Jewish men waiting for the selection
+- Date: May 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: not identified
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-037-040-bundesarchiv-bild-146-1984-020-17-kz-auschwitz-selektion.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-037-040-bundesarchiv-bild-146-1984-020-17-kz-auschwitz-selektion.jpg
+- Original: Bundesarchiv (German Federal Archives), from the Auschwitz Album Bundesarchiv Bild 146-1984-020-17, KZ Auschwitz, Selektion von Juden.jpg https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1984-020-17,_KZ_Auschwitz,_Selektion_von_Juden.jpg
+
+Jewish men waiting for the selection.
+
+### AA-038: Jews from Berehovo step down from the freight cars
+- Date: May 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: not identified
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-038-042-carpathian-ruthenian-jews-disembark-from-a-train-at-birk.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-038-042-carpathian-ruthenian-jews-disembark-from-a-train-at-birk.jpg
+- Original: Auschwitz Album, Yad Vashem Carpathian Ruthenian Jews disembark from a train at Birkenau.jpg https://commons.wikimedia.org/wiki/File:Carpathian_Ruthenian_Jews_disembark_from_a_train_at_Birkenau.jpg
+
+These Jews are from Berehovo, Bilke, and surrounding areas. Railcars are opened by the SS.
+
+The deportation of the Jews of Hungary. Between May and July of nineteen forty four, about four hundred and thirty thousand Hungarian Jews were sent to Auschwitz. In less than two months.
+
+### AA-039: Geza Lajtos from Budapest in front of an SS doctor
+- Date: May 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: Geza Lajtos
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-039-043-geza-lajtos-from-budapest-during-a-selection-on-the-ramp.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-039-043-geza-lajtos-from-budapest-during-a-selection-on-the-ramp.jpg
+- Original: Auschwitz Album, Yad Vashem Geza Lajtos from Budapest during a selection on the ramp in front of an SS physician.jpg https://commons.wikimedia.org/wiki/File:Geza_Lajtos_from_Budapest_during_a_selection_on_the_ramp_in_front_of_an_SS_physician.jpg
+
+Birkenau, Poland, Geza Lajtos from Budapest during a selection on the ramp in front of an SS physician. Lajtos died in Mühldorf of myocarditis on 29 Mar 1945.
+
+In a few seconds, an SS doctor will look at each of them, and make one small gesture with his hand. To one side, forced labor. To the other side, death, that same afternoon.
+
+### AA-040: Men from Subcarpathian Rus await the selection
+- Date: May 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: not identified
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-040-044-jews-from-carpathian-ruthenia-in-auschwitz.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-040-044-jews-from-carpathian-ruthenia-in-auschwitz.jpg
+- Original: Auschwitz Album, Yad Vashem Jews from Carpathian Ruthenia in Auschwitz.jpg https://commons.wikimedia.org/wiki/File:Jews_from_Carpathian_Ruthenia_in_Auschwitz.jpg
+
+Jews from Subcarpathian Rus await selection on the ramp at Auschwitz-Birkenau
+
+These men look straight into the camera. Tired faces, a few hours away from the end of their world.
+
+### AA-041: The selection on the ramp at Birkenau
+- Date: May 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: not identified
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-041-045-jews-from-subcarpathian-rus-undergo-a-selection-on-the-r.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-041-045-jews-from-subcarpathian-rus-undergo-a-selection-on-the-r.jpg
+- Original: Auschwitz Album, Yad Vashem Jews from Subcarpathian Rus undergo a selection on the ramp at Auschwitz-Birkenau.jpg https://commons.wikimedia.org/wiki/File:Jews_from_Subcarpathian_Rus_undergo_a_selection_on_the_ramp_at_Auschwitz-Birkenau.jpg
+
+Jews from Subcarpathian Rus undergo a selection on the ramp at Auschwitz-Birkenau.
+
+The SS doctor looked at each person for a few seconds. Age, strength, health. Old people, children, mothers with small children, the sick. All of them went to the gas chambers.
+
+### AA-042: Arrival on the ramp, with the chimneys of Crematoria II and III
+- Date: May 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: not identified
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-042-046-may-1944-jews-from-carpathian-ruthenia-arrive-at-auschwi.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-042-046-may-1944-jews-from-carpathian-ruthenia-arrive-at-auschwi.jpg
+- Original: Auschwitz Album, Yad Vashem May 1944 - Jews from Carpathian Ruthenia arrive at Auschwitz-Birkenau.jpg https://commons.wikimedia.org/wiki/File:May_1944_-_Jews_from_Carpathian_Ruthenia_arrive_at_Auschwitz-Birkenau.jpg
+
+Jews from Carpathian Ruthenia arrive at Auschwitz, offloaded onto the ramp at Birkenau in close proximity to the gas chambers. The chimneys in the background belong to Crematoria II and III on the left and right respectively, whose structures house subterranean undressing and gassing rooms.
+
+They photographed one transport from the moment the doors opened, to the moment the people disappeared. About one hundred and ninety photographs, glued into an album with neat captions. It is the only photographic record of this process at Auschwitz that has ever been found.
+
+### AA-043: Old men in their best hats await the selection
+- Date: May 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: not identified
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-043-047-russian-jews-await-selection-in-auschwitz.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-043-047-russian-jews-await-selection-in-auschwitz.jpg
+- Original: Auschwitz Album, Yad Vashem Russian Jews await selection in Auschwitz.jpeg https://commons.wikimedia.org/wiki/File:Russian_Jews_await_selection_in_Auschwitz.jpeg
+
+Jewish men from Subcarpathian Rus await selection on the ramp at Auschwitz-Birkenau
+
+Old men in their best hats. One of them has just taken his off.
+
+### AA-044: Two lines facing the SS, with the gate of Birkenau behind
+- Date: May 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: not identified
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-044-049-selection-on-the-ramp-at-auschwitz-ii-birkenau-1944-ausc.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-044-049-selection-on-the-ramp-at-auschwitz-ii-birkenau-1944-ausc.jpg
+- Original: Auschwitz Album, Yad Vashem Selection on the ramp at Auschwitz II-Birkenau, 1944 (Auschwitz Album) 3a.jpg https://commons.wikimedia.org/wiki/File:Selection_on_the_ramp_at_Auschwitz_II-Birkenau,_1944_(Auschwitz_Album)_3a.jpg
+
+Jews from Subcarpathian Rus, then part of Hungary, await selection on the ramp at Auschwitz II-Birkenau. The photograph is part of the collection known as the Auschwitz Album, which was donated to Yad Vashem by Lili Jacob, a survivor. Jacob found it in the Mittelbau-Dora concentration camp in 1945.
+
+This is the moment that decided everything. Two long lines facing a small group of SS men. Behind them, the gate tower of Birkenau.
+
+### AA-045: The selection on the platform, wide view
+- Date: May 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: not identified
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-045-050-selection-on-the-ramp-at-auschwitz-ii-birkenau-1944-ausc.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-045-050-selection-on-the-ramp-at-auschwitz-ii-birkenau-1944-ausc.jpg
+- Original: Auschwitz Album, Yad Vashem Selection on the ramp at Auschwitz II-Birkenau, 1944 (Auschwitz Album) 3b.jpg https://commons.wikimedia.org/wiki/File:Selection_on_the_ramp_at_Auschwitz_II-Birkenau,_1944_(Auschwitz_Album)_3b.jpg
+
+Auschwitz II-Birkenau, occupied Poland, selection on the platform. Appearing in the photograph: 1. Rozi Bittman nee Mueller from Tacova, survived, the daughter of Moshe Zvi and Fassil (nee Herschkovicz), wife of David Josef Bittman. (as per Gershoni) 2. Rita Magdelena Rivka Abraham The archway of the main watchtower can be seen on the l
+
+### AA-046: Selection of Hungarian Jews on the ramp, the gate tower behind
+- Date: May 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: not identified
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-046-051-selection-on-the-ramp-at-auschwitz-birkenau-1944-auschwi.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-046-051-selection-on-the-ramp-at-auschwitz-birkenau-1944-auschwi.jpg
+- Original: Auschwitz Album, Yad Vashem Selection on the ramp at Auschwitz-Birkenau, 1944 (Auschwitz Album) 1a.jpg https://commons.wikimedia.org/wiki/File:Selection_on_the_ramp_at_Auschwitz-Birkenau,_1944_(Auschwitz_Album)_1a.jpg
+
+Selection" of Hungarian Jews on the ramp at Auschwitz II-Birkenau in German-occupied Poland, around May 1944. Jews were sent either to work or to the gas chamber.
+
+Look at this photograph. A train has just stopped inside Auschwitz-Birkenau. Thousands of people stand on the ramp. Behind them, the gate of the camp.
+
+### AA-047: Selection on the ramp, May 1944
+- Date: May 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: not identified
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-047-052-selection-on-the-ramp-at-auschwitz-birkenau-1944-auschwi.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-047-052-selection-on-the-ramp-at-auschwitz-birkenau-1944-auschwi.jpg
+- Original: Auschwitz Album, Yad Vashem Selection on the ramp at Auschwitz-Birkenau, 1944 (Auschwitz Album) 1b.jpg https://commons.wikimedia.org/wiki/File:Selection_on_the_ramp_at_Auschwitz-Birkenau,_1944_(Auschwitz_Album)_1b.jpg
+
+Selection" of Hungarian Jews on the ramp at Auschwitz-II-Birkenau in German-occupied Poland, May/June 1944, during the final phase of the Holocaust. Jews were sent either to work or to the gas chamber. The photograph is part of the collection known as the Auschwitz Album, which was donated to Yad Vashem by Lili Jacob, a survivor, who found it in the Mittelbau-Dora concentration camp in 1945.
+
+In May and June of nineteen forty four, two SS men walked along the ramp of Birkenau with a camera. Their names were Bernhard Walter and Ernst Hofmann.
+
+### AA-048: Selection on the ramp, with Sonderkommando prisoner Eddy Wynschenk
+- Date: May 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: Eddy Wynschenk
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-048-054-selection-on-the-ramp-at-auschwitz-birkenau-1944-auschwi.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-048-054-selection-on-the-ramp-at-auschwitz-birkenau-1944-auschwi.jpg
+- Original: Auschwitz Album, Yad Vashem Selection on the ramp at Auschwitz-Birkenau, 1944 (Auschwitz Album) 2.jpg https://commons.wikimedia.org/wiki/File:Selection_on_the_ramp_at_Auschwitz-Birkenau,_1944_(Auschwitz_Album)_2.jpg
+
+Selection" of Hungarian Jews on the ramp at Auschwitz II-Birkenau in German-occupied Poland, around May 1944. Jews were sent either to work or to the gas chamber. According to the United States Holocaust Memorial Museum, the Sonderkommando prisoner second left (striped uniform) is Eddy Wynschenk.
+
+### AA-049: SS guard Stefan Baretzki with his stick on the ramp
+- Date: Summer 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: Stefan Baretzki
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-049-056-stefan-baretzki-at-the-judenrampe-auschwitz-album.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-049-056-stefan-baretzki-at-the-judenrampe-auschwitz-album.jpg
+- Original: Auschwitz Album, Yad Vashem Stefan Baretzki at the Judenrampe (Auschwitz Album).jpg https://commons.wikimedia.org/wiki/File:Stefan_Baretzki_at_the_Judenrampe_(Auschwitz_Album).jpg
+
+Stefan Baretzki is the SS guard carrying a stick. He often used it to beat prisoners.
+
+And this man with the stick is SS guard Stefan Baretzki. Survivors remembered him well. He used that stick to beat prisoners on the ramp.
+
+### AA-050: SS guard Stefan Baretzki, portrait
+- Date: Summer 1944
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: Stefan Baretzki
+- Collection: The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-050-057-stefan-baretzki-head-and-shoulders.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-album/auschwitz-album-050-057-stefan-baretzki-head-and-shoulders.jpg
+- Original: Auschwitz Album, Yad Vashem Stefan Baretzki head and shoulders.jpg https://commons.wikimedia.org/wiki/File:Stefan_Baretzki_head_and_shoulders.jpg
+
+Stefan Baretzki is the SS guard carrying a stick. He often used it to beat prisoners.
+
+Twenty years later, Baretzki stood trial in Frankfurt. In nineteen sixty five, he was sentenced to life in prison. He died there in nineteen eighty eight.
 
