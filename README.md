@@ -1,8 +1,8 @@
 <p align="center"><img src="assets/og-image.jpg" alt="WW2 in Color: colorized Holocaust photographs by Before the Number" width="100%"></p>
 
-# WW2 in Color: 135 Real Holocaust and World War II Photographs, Colorized
+# WW2 in Color: 192 Real Holocaust and World War II Photographs, Colorized
 
-**An open archive of AI-colorized photographs of the Holocaust and World War II, with the real story behind every picture.**
+**An open archive of colorized photographs and restored films of the Holocaust and World War II, with the real story behind every picture.**
 
 Created by **[Before the Number](https://www.youtube.com/@beforethenumber)** — the history channel about the people behind the prisoner numbers of Auschwitz.
 
@@ -10,7 +10,7 @@ Created by **[Before the Number](https://www.youtube.com/@beforethenumber)** —
 [![Books on Amazon](https://img.shields.io/badge/Amazon-Before%20the%20Number%20books-orange?style=for-the-badge&logo=amazon)](https://www.amazon.com/dp/B0HQ2Q64ZP)
 [![Website](https://img.shields.io/badge/Browse-the%20archive%20website-black?style=for-the-badge)](https://superaplicativos.github.io/ww2-colorized-photos/)
 
-| 135 colorized photos | 3 collections | 5 documentaries | 6 books |
+| 192 colorized photos | 5 collections | 7 documentaries | 6 books |
 |:---:|:---:|:---:|:---:|
 
 ## Watch the documentaries
@@ -20,6 +20,8 @@ Created by **[Before the Number](https://www.youtube.com/@beforethenumber)** —
 - ▶ **[The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2)](https://www.youtube.com/watch?v=TAFBzIv7pFc)** — Part 2 of the Höcker Album series: shooting practice, a hunting lodge, winter hunts and an SS funeral in the last winter of Auschwitz, in color.
 - ▶ **[The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine](https://www.youtube.com/watch?v=FRiUiwj_unI)** — Part 3 of the Höcker Album series: the new SS hospital, the doctors of Auschwitz and the Jawischowitz coal mine where prisoners were forced to work, in color.
 - ▶ **[Pictures of Auschwitz Taken by a Prisoner: The Story of Wilhelm Brasse (Prisoner 3444)](https://www.youtube.com/watch?v=UM0HfWSLtgU)** — The true story of Wilhelm Brasse, the prisoner forced to photograph Auschwitz, who refused to burn the photos and saved about 38,000 faces.
+- ▶ **[Pictures of Auschwitz - The Only Album of the Arrivals (1944) in Color](https://www.youtube.com/watch?v=wuhDmUXllWY)** — The Auschwitz Album in color: the only photographs of the arrival and selection of Hungarian Jews at Birkenau, May 1944.
+- ▶ **[Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color](https://www.youtube.com/watch?v=smgrIJKPPWY)** — The original 1945 U.S. Army film of the liberation of Buchenwald and Ohrdruf, restored and colorized frame by frame, with colorized photographs.
 
 ## Collections
 
@@ -73,6 +75,40 @@ Fifty photographs from the Auschwitz Album, colorized: the only surviving photog
 
 **[See all 50 photos →](collections/auschwitz-album/README.md)** · [Website version](https://superaplicativos.github.io/ww2-colorized-photos/collections/auschwitz-album/index.html)
 
+### [The Liberation of Auschwitz in Color: January 1945](collections/auschwitz-liberation/README.md)
+
+Thirty photographs of the liberation of Auschwitz, colorized: stills from the Soviet film of January and February 1945, the survivors behind the barbed wire, the children showing their number tattoos, the storehouses of glasses, shoes and suitcases, and Allied aerial photographs of the camp taken days before.
+
+- Soviet soldiers of the 60th Army of the 1st Ukrainian Front liberated Auschwitz on 27 January 1945, in the afternoon.
+- About 7,000 prisoners were still alive. Around 58,000 had been forced onto the death marches between 17 and 21 January.
+- The Soviet film of the liberation, shot by cameramen including Alexander Vorontsov, was shown as evidence at the Nuremberg trials.
+- 27 January is International Holocaust Remembrance Day, chosen by the United Nations as the date of the liberation of Auschwitz.
+
+|   |   |   |   |
+|---|---|---|---|
+| [![Prisoners of Auschwitz at the liberation, January 1945](thumbs/auschwitz-liberation/auschwitz-liberation-001-photograph-of-prisoners-in-the-german-concentration-camp-aus.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-liberation-001-photograph-of-prisoners-in-the-german-concentration-camp-aus.html)<br><sub>Prisoners of Auschwitz at the liberation, January 1945</sub> | [![A pile of glasses found at Auschwitz](thumbs/auschwitz-liberation/auschwitz-liberation-002-kz-auschwitz-brillen-vernichtung-der-juden-in-polen-durch-di.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-liberation-002-kz-auschwitz-brillen-vernichtung-der-juden-in-polen-durch-di.html)<br><sub>A pile of glasses found at Auschwitz</sub> | [![Gas chamber of Auschwitz I after the liberation](thumbs/auschwitz-liberation/auschwitz-liberation-003-gas-chamber-in-auschwitz-i-the-german-concentration-camp-imm.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-liberation-003-gas-chamber-in-auschwitz-i-the-german-concentration-camp-imm.html)<br><sub>Gas chamber of Auschwitz I after the liberation</sub> | [![Aerial photograph of Auschwitz I, 14 January 1945](thumbs/auschwitz-liberation/auschwitz-liberation-004-auschwitz-i-oswiecim-poland-nara-305914.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-liberation-004-auschwitz-i-oswiecim-poland-nara-305914.html)<br><sub>Aerial photograph of Auschwitz I, 14 January 1945</sub> |
+| [![Aerial photograph of Birkenau, 14 January 1945](thumbs/auschwitz-liberation/auschwitz-liberation-005-birkenau-extermination-complex-oswiecim-poland-nara-305912.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-liberation-005-birkenau-extermination-complex-oswiecim-poland-nara-305912.html)<br><sub>Aerial photograph of Birkenau, 14 January 1945</sub> | [![Aerial photograph of Birkenau after the liberation](thumbs/auschwitz-liberation/auschwitz-liberation-006-birkenau-extermination-camp-nara-306059.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-liberation-006-birkenau-extermination-camp-nara-306059.html)<br><sub>Aerial photograph of Birkenau after the liberation</sub> | [![The gatehouse of Auschwitz II-Birkenau](thumbs/auschwitz-liberation/auschwitz-liberation-007-gatehouse-auschwitz-ii-birkenau.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-liberation-007-gatehouse-auschwitz-ii-birkenau.html)<br><sub>The gatehouse of Auschwitz II-Birkenau</sub> | [![Gatehouse of Auschwitz II-Birkenau from within](thumbs/auschwitz-liberation/auschwitz-liberation-008-gatehouse-of-auschwitz-ii-birkenau-from-within.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-liberation-008-gatehouse-of-auschwitz-ii-birkenau-from-within.html)<br><sub>Gatehouse of Auschwitz II-Birkenau from within</sub> |
+| [![The main gate of Birkenau](thumbs/auschwitz-liberation/auschwitz-liberation-009-birkenau-extermination-camp-poland-the-camps-main-gate.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-liberation-009-birkenau-extermination-camp-poland-the-camps-main-gate.html)<br><sub>The main gate of Birkenau</sub> | [![The railway gate of Auschwitz-Birkenau, 1945](thumbs/auschwitz-liberation/auschwitz-liberation-010-kz-auschwitz-lagertor-konzentrationslager-auschwitz-polen-19.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-liberation-010-kz-auschwitz-lagertor-konzentrationslager-auschwitz-polen-19.html)<br><sub>The railway gate of Auschwitz-Birkenau, 1945</sub> | [![Survivors at the liberation of Auschwitz](thumbs/auschwitz-liberation/auschwitz-liberation-011-this-is-presented-as-an-image-of-the-liberation-of-the-ausch.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-liberation-011-this-is-presented-as-an-image-of-the-liberation-of-the-ausch.html)<br><sub>Survivors at the liberation of Auschwitz</sub> | [![Still from the Soviet film of the liberation of Auschwitz](thumbs/auschwitz-liberation/auschwitz-liberation-012-still-photograph-from-the-soviet-film-of-the-liberation-of-a.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-liberation-012-still-photograph-from-the-soviet-film-of-the-liberation-of-a.html)<br><sub>Still from the Soviet film of the liberation of Auschwitz</sub> |
+
+**[See all 30 photos →](collections/auschwitz-liberation/README.md)** · [Website version](https://superaplicativos.github.io/ww2-colorized-photos/collections/auschwitz-liberation/index.html)
+
+### [Buchenwald in Color: The Liberation, April 1945 (Photos and Restored Film)](collections/buchenwald-liberation/README.md)
+
+Twenty-seven photographs and nineteen clips of the original 1945 U.S. Army film of Buchenwald and Ohrdruf, restored and colorized frame by frame: the survivors in the barracks, the gate with the words "Jedem das Seine", Eisenhower, Patton and Bradley at Ohrdruf, the children of Buchenwald and the citizens of Weimar.
+
+- The U.S. 6th Armored Division reached Buchenwald on 11 April 1945. The prisoners' resistance had taken control of the camp at 3:15 p.m.; the clock over the gate still shows that time.
+- About 21,000 prisoners were alive at the liberation, including more than 900 children and teenagers, among them Israel Meir Lau and Elie Wiesel.
+- About 56,000 people died in Buchenwald and its subcamps between 1937 and 1945.
+- Ohrdruf, a subcamp of Buchenwald, was the first Nazi camp liberated by the U.S. Army (4 April 1945). Eisenhower visited it on 12 April.
+
+|   |   |   |   |
+|---|---|---|---|
+| [![Eisenhower and General Middleton tour the newly liberated Ohrdruf](thumbs/buchenwald-liberation/buchenwald-liberation-001-general-dwight-eisenhower-and-general-troy-middleton-tour-th.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-001-general-dwight-eisenhower-and-general-troy-middleton-tour-th.html)<br><sub>Eisenhower and General Middleton tour the newly liberated Ohrdruf</sub> | [![An effigy of Hitler hanging in front of a barracks at Buchenwald](thumbs/buchenwald-liberation/buchenwald-liberation-002-an-american-soldier-poses-next-to-an-effigy-of-hitler-hangin.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-002-an-american-soldier-poses-next-to-an-effigy-of-hitler-hangin.html)<br><sub>An effigy of Hitler hanging in front of a barracks at Buchenwald</sub> | [![Survivors behind the barbed wire fence of Buchenwald](thumbs/buchenwald-liberation/buchenwald-liberation-003-view-through-the-barbed-wire-fence-of-survivors-gathered-out.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-003-view-through-the-barbed-wire-fence-of-survivors-gathered-out.html)<br><sub>Survivors behind the barbed wire fence of Buchenwald</sub> | [![Patients in the hospital of Buchenwald after the liberation](thumbs/buchenwald-liberation/buchenwald-liberation-004-patients-in-a-hospital-at-the-buchenwald-concentration-camp.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-004-patients-in-a-hospital-at-the-buchenwald-concentration-camp.html)<br><sub>Patients in the hospital of Buchenwald after the liberation</sub> |
+| [![Margaret Bourke-White at Buchenwald](thumbs/buchenwald-liberation/buchenwald-liberation-005-margaret-bourke-white-shortly-after-the-liberation-of-buchen.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-005-margaret-bourke-white-shortly-after-the-liberation-of-buchen.html)<br><sub>Margaret Bourke-White at Buchenwald</sub> | [![American soldiers with German arms at the gate of Buchenwald](thumbs/buchenwald-liberation/buchenwald-liberation-006-american-soldiers-with-a-stockpile-of-german-arms-and-ammuni.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-006-american-soldiers-with-a-stockpile-of-german-arms-and-ammuni.html)<br><sub>American soldiers with German arms at the gate of Buchenwald</sub> | [![Five disabled Jewish prisoners photographed for Nazi propaganda, Buchenwald 1938](thumbs/buchenwald-liberation/buchenwald-liberation-007-five-handicapped-jewish-prisoners-photographed-for-propagand.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-007-five-handicapped-jewish-prisoners-photographed-for-propagand.html)<br><sub>Five disabled Jewish prisoners photographed for Nazi propaganda, Buche</sub> | [![Survivors at the window of the hospital barracks](thumbs/buchenwald-liberation/buchenwald-liberation-008-survivors-look-out-the-window-of-the-hospital-barracks-of-th.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-008-survivors-look-out-the-window-of-the-hospital-barracks-of-th.html)<br><sub>Survivors at the window of the hospital barracks</sub> |
+| [![The prisoners' orchestra of Buchenwald](thumbs/buchenwald-liberation/buchenwald-liberation-009-the-prisoners-orchestra-in-buchenwald-concentration-camp.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-009-the-prisoners-orchestra-in-buchenwald-concentration-camp.html)<br><sub>The prisoners' orchestra of Buchenwald</sub> | [![Polish prisoners lined up for registration at Buchenwald](thumbs/buchenwald-liberation/buchenwald-liberation-010-newly-arrived-polish-prisoners-lined-up-for-registration-in.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-010-newly-arrived-polish-prisoners-lined-up-for-registration-in.html)<br><sub>Polish prisoners lined up for registration at Buchenwald</sub> | [![Israel Meir Lau, 8 years old, leaving Buchenwald](thumbs/buchenwald-liberation/buchenwald-liberation-011-8-year-old-israel-meir-lau-leaving-the-buchenwald-nazi-conce.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-011-8-year-old-israel-meir-lau-leaving-the-buchenwald-nazi-conce.html)<br><sub>Israel Meir Lau, 8 years old, leaving Buchenwald</sub> | [![The American flag at half mast over Buchenwald](thumbs/buchenwald-liberation/buchenwald-liberation-012-the-american-flag-flying-at-half-mast-in-buchenwald-thuringi.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-012-the-american-flag-flying-at-half-mast-in-buchenwald-thuringi.html)<br><sub>The American flag at half mast over Buchenwald</sub> |
+
+**[See all 27 photos →](collections/buchenwald-liberation/README.md)** · [Website version](https://superaplicativos.github.io/ww2-colorized-photos/collections/buchenwald-liberation/index.html)
+
 ## The Before the Number books
 
 True stories of Auschwitz prisoners, told in the first person, each named after a prisoner number:
@@ -90,7 +126,7 @@ Available on Amazon: [English (amazon.com)](https://www.amazon.com/dp/B0HQ2Q64ZP
 ## Frequently asked questions
 
 **What is the Before the Number colorized photo archive?**  
-It is an open online archive of 135 historical photographs of the Holocaust and World War II, colorized with AI assistance by the YouTube channel Before the Number. Every photograph has its date, place, people identified, original archive source and the story behind it.
+It is an open online archive of 192 historical photographs of the Holocaust and World War II, restored and colorized by the YouTube channel Before the Number. Every photograph has its date, place, people identified, original archive source and the story behind it.
 
 **Are these photographs real?**  
 Yes. Every image starts from a real historical photograph held by an archive such as the United States Holocaust Memorial Museum or Yad Vashem. Only the color was added. Because colorization is an interpretation, colors and some small details may not be exact; the original record is linked on each page.
@@ -107,12 +143,15 @@ You may share them for education and remembrance with the credit "Colorized by B
 **Where can I watch the documentaries?**  
 On the YouTube channel Before the Number: https://www.youtube.com/@beforethenumber. Each photo page links to the exact minute where its story is told.
 
+**Is there color film of the Holocaust?**  
+Very little. A few U.S. Army cameramen shot Kodachrome color film in 1945. Almost all the film of the camps is black and white; this archive includes 19 clips of the 1945 U.S. Army film of Buchenwald and Ohrdruf, restored and colorized frame by frame, each linked to the original film in the U.S. National Archives.
+
 **What are the Before the Number books?**  
 A series of true stories of Auschwitz prisoners, each named after a prisoner number, available on Amazon in several languages.
 
 ## How the photographs are colorized
 
-Each picture starts from a scan of a historical photograph held by an archive. Color is added with AI-assisted tools and reviewed against the original caption, date and place. Colorization is an interpretation, not a measurement: for research, always cite the original photograph linked on each photo page.
+Each picture starts from a scan of a historical photograph held by an archive. Color is added with digital restoration tools and reviewed against the original caption, date and place. Colorization is an interpretation, not a measurement: for research, always cite the original photograph linked on each photo page.
 
 ## Use, credit and citation
 

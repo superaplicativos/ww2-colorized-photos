@@ -80,3 +80,7 @@ body::after { content: ""; position: fixed; inset: 0; pointer-events: none; z-in
 @media (max-width: 575px) { .work__item, .work__item.wide__item { width: calc(100% - 10px); } }
 .book-noimg { flex-direction: column; }
 .book-noimg small { font-size: 13px; letter-spacing: 3px; text-transform: uppercase; color: #adadad; margin-top: 10px; }
+
+/* restored film clips */
+.film-item { position: relative; background: #000; border: 1px solid rgba(0,191,231,.25); }
+.film-item video { width: 100%; height: 250px; object-fit: cover; display: block; background: #000; }

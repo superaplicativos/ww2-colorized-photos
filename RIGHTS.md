@@ -1,6 +1,6 @@
 # Credits and rights
 
-**Colorized versions:** created by Before the Number (Guilherme Miranda) with AI-assisted colorization, 2026.
+**Colorized versions:** created by Before the Number (Guilherme Miranda) with digital restoration and colorization, 2026.
 **Original photographs:** belong to the archives credited on each photo page:
 
 - **Höcker Album** — United States Holocaust Memorial Museum (USHMM), courtesy of Anonymous Donor. The museum states copyright over these photographs; see each original record linked on the photo pages.
@@ -14,7 +14,7 @@
 You may share the colorized images for education, journalism and remembrance with this credit and a link to the photo page. Do not present them as unaltered originals. For commercial use, check the terms of the original archive first.
 
 ## Accuracy
-Colorization is an interpretation made with AI assistance. Colors and some small details may not be historically exact. For research, cite the original photograph.
+Colorization is an interpretation. Colors and some small details may not be historically exact. For research, cite the original photograph.
 
 ## Website template
 Design based on the Videograph template by Colorlib (colorlib.com), licensed under CC BY 3.0.

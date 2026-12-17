@@ -17,6 +17,18 @@ def write(path, text):
     open(path, 'w', encoding='utf-8', newline='\n').write(text)
 COLL = {c['slug']: c for c in C}
 for c in C: c['photos'] = [p for p in P if p['collection'] == c['slug']]
+CL = load('clips.json') if os.path.exists(os.path.join(R, 'catalog', 'clips.json')) else []
+for c in C: c['clips'] = [k for k in CL if k['collection'] == c['slug']]
+def clip_ld(k):
+    return {"@type": "VideoObject", "name": f"{k['title']} ({k['date']}), restored film in color", "description": (k['story'] or k['title']) + f" Original: {k['original']['film']}.",
+            "uploadDate": "2026-12-17", "duration": f"PT{int(round(k['duration']))}S", "thumbnailUrl": f"{U}/{k['poster']}", "contentUrl": f"{U}/{k['file']}",
+            "publisher": {"@id": U + "/#org"}, "isBasedOn": k['original']['url']}
+def clip_card(k, up):
+    w = ''.join(f' · <a href="{yt(v["id"], v["t"])}" rel="noopener">see it in the documentary at {ts(v["t"])}</a>' for v in k['videos'][:1])
+    return f"""<div class="col-lg-4 col-md-6 col-sm-6" id="{k['slug']}"><div class="portfolio__item">
+<div class="film-item"><video controls preload="none" playsinline muted poster="{up}{k['poster']}" aria-label="{E(k['title'])}"><source src="{up}{k['file']}" type="video/mp4"></video></div>
+<div class="portfolio__item__text"><h4>{E(k['title'])}</h4><ul><li>{E(k['date'])}</li><li>{E(k['place'].split(',')[0])}</li><li>{k['duration']:.0f} s</li></ul>
+<p style="color:#adadad;font-size:14px">Original: <a href="{E(k['original']['url'])}" rel="noopener">{E(k['original']['film'])}</a>, public domain{w}</p></div></div></div>"""
 def img(p): return f"images/{p['collection']}/{p['slug']}.jpg"
 def thumb(p): return f"thumbs/{p['collection']}/{p['slug']}.webp"
 def page_url(p): return f"photos/{p['slug']}.html"
@@ -107,7 +119,7 @@ def shell(title, desc, path, body, ld, image=None, depth=0, active=''):
 <div class="col-lg-3 col-md-12"><div class="footer__option__item"><h5>The books</h5><ul>{amz}</ul></div></div>
 </div></div>
 <div class="footer__copyright"><div class="row"><div class="col-lg-12 text-center">
-<p class="disclaimer">Colorizations by {E(S['brand'])} ({E(S['author'])}); original photographs belong to the archives credited on each page. Colorization is an interpretation made with AI assistance and may not be historically exact.</p>
+<p class="disclaimer">Colorizations by {E(S['brand'])} ({E(S['author'])}); original photographs belong to the archives credited on each page. Colorization is an interpretation and may not be historically exact.</p>
 <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
 <p class="footer__copyright__text">Copyright &copy; {datetime.date.today().year} {E(S['brand'])}. All rights reserved | This template is made with <i class="fa fa-heart-o" aria-hidden="true"></i> by <a href="https://colorlib.com" target="_blank" rel="noopener">Colorlib</a></p>
 <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
@@ -170,7 +182,7 @@ for c in C:
 <div>{vids}<a class="watch-btn" href="{S['youtube_subscribe']}" rel="noopener" style="background:#00bfe7"><i class="fa fa-youtube-play"></i> Subscribe</a></div>
 <dl class="details-list"><dt>Archive ID</dt><dd>{E(p['id'])}</dd><dt>Date</dt><dd>{E(p['date'])}</dd><dt>Place</dt><dd>{E(p['place'])}</dd>
 <dt>People identified</dt><dd>{', '.join(E(x) for x in p['people']) or 'Not identified'}</dd><dt>Original photograph</dt><dd>{orig}</dd>
-<dt>Colorization</dt><dd>AI-assisted colorization by {E(S['brand'])}, 2026</dd><dt>Full resolution</dt><dd><a href="../{img(p)}">{p['width']} × {p['height']} px JPEG</a></dd>
+<dt>Colorization</dt><dd>Digital restoration and colorization by {E(S['brand'])}, 2026</dd><dt>Full resolution</dt><dd><a href="../{img(p)}">{p['width']} × {p['height']} px JPEG</a></dd>
 <dt>How to credit</dt><dd>"{E(CREDIT_LINE)}. Original: {E(o['credit'])}."</dd></dl>
 {f'<div class="blog__details__tags"><span><i class="fa fa-tag"></i> People:</span>{tags}</div>' if tags else ''}
 <div class="blog__details__option"><div class="row">
@@ -212,7 +224,9 @@ for c in C:
 <div class="wire"></div>
 <section class="latest spad"><div class="container"><div class="row"><div class="col-lg-12"><div class="section-title center-title"><span>Watch</span><h2>The documentaries</h2></div></div></div>
 {video_slider(c['videos'], up)}</div></section>
-<div class="wire"></div>
+<div class="wire"></div>{(f'''<section class="portfolio spad" id="film"><div class="container"><div class="row"><div class="col-lg-12"><div class="section-title center-title"><span>Restored film</span><h2>The 1945 film, in color</h2>
+<p style="color:#adadad;max-width:760px;margin:12px auto 0">{len(c['clips'])} clips of the original black and white film, restored and colorized frame by frame. Each clip links to the original archive film and to the minute of the documentary where it appears.</p></div></div></div>
+<div class="row">{''.join(clip_card(k, up) for k in c['clips'])}</div></div></section><div class="wire"></div>''' if c['clips'] else '')}
 <section class="portfolio spad"><div class="container">
 <div class="row"><div class="col-lg-12"><ul class="portfolio__filter">{filters}</ul></div></div>
 <div class="row portfolio__gallery">{''.join(portfolio_item(p, up) for p in c['photos'])}</div>
@@ -221,7 +235,7 @@ for c in C:
                 "isPartOf": {"@type": "WebSite", "name": S['name'], "url": U + "/"},
                 "mainEntity": {"@type": "ImageGallery", "name": c['title'], "numberOfItems": len(c['photos']),
                                "associatedMedia": [{"@type": "ImageObject", "contentUrl": f"{U}/{img(p)}", "name": p['title'], "url": f"{U}/{page_url(p)}"} for p in c['photos']]}},
-          *[video_ld(v) for v in c['videos']]]
+          *[video_ld(v) for v in c['videos']], *[clip_ld(k) for k in c['clips']]]
     write(f"collections/{c['slug']}/index.html", shell(f"{c['title']} | {S['brand']}", c['description'][:160],
                                                        f"collections/{c['slug']}/index.html", body, ld, f"{U}/{img(c['photos'][0])}", 2, 'coll'))
     rows = '\n'.join(f"| [![{p['title']}](../../{thumb(p)})]({U}/{page_url(p)}) | **{p['title']}**<br>{p['date']} · {p['place']}<br>{p['caption'][:220]}{'…' if len(p['caption']) > 220 else ''}<br>[Photo page]({U}/{page_url(p)}) · [Full resolution](../../{img(p)})"
@@ -239,18 +253,18 @@ for c in C:
 ## Documentaries
 """ + '\n'.join(f"- [{V[v]['title']}]({yt(v)})" for v in c['videos']) + f"""
 
-## Photographs ({len(c['photos'])})
+{chr(10).join(['## Restored film in color (' + str(len(c['clips'])) + ' clips)', '', '| Clip | Details |', '|---|---|'] + [f"| [![{k['title']}](../../{k['poster']})](../../{k['file']}) | **{k['title']}**<br>{k['date']} · {k['place']}<br>Original: [{k['original']['film']}]({k['original']['url']}), public domain<br>[MP4](../../{k['file']})" + ''.join(f" · [▶ Documentary {ts(v['t'])}]({yt(v['id'], v['t'])})" for v in k['videos'][:1]) + ' |' for k in c['clips']] + ['', '']) if c['clips'] else ''}## Photographs ({len(c['photos'])})
 
 | Photo | Details |
 |---|---|
 {rows}
 
-Colorization is an interpretation made with AI assistance and may not be historically exact. Credits and rights: [rights](../../RIGHTS.md).
+Colorization is an interpretation and may not be historically exact. Credits and rights: [rights](../../RIGHTS.md).
 """)
 
 # ---------------------------------------------------------------- home page
 FAQ = [("What is the Before the Number colorized photo archive?",
-        f"It is an open online archive of {len(P)} historical photographs of the Holocaust and World War II, colorized with AI assistance by the YouTube channel {S['brand']}. Every photograph has its date, place, people identified, original archive source and the story behind it."),
+        f"It is an open online archive of {len(P)} historical photographs of the Holocaust and World War II, restored and colorized by the YouTube channel {S['brand']}. Every photograph has its date, place, people identified, original archive source and the story behind it."),
        ("Are these photographs real?",
         "Yes. Every image starts from a real historical photograph held by an archive such as the United States Holocaust Memorial Museum or Yad Vashem. Only the color was added. Because colorization is an interpretation, colors and some small details may not be exact; the original record is linked on each page."),
        ("What is the Höcker Album?",
@@ -261,9 +275,12 @@ FAQ = [("What is the Before the Number colorized photo archive?",
         f"You may share them for education and remembrance with the credit \"{CREDIT_LINE}\" and the original source shown on each page. The original photographs belong to the archives credited; check their terms before any commercial use."),
        ("Where can I watch the documentaries?",
         f"On the YouTube channel {S['brand']}: {S['youtube']}. Each photo page links to the exact minute where its story is told."),
+       ("Is there color film of the Holocaust?",
+        f"Very little. A few U.S. Army cameramen shot Kodachrome color film in 1945. Almost all the film of the camps is black and white; this archive includes {len(CL)} clips of the 1945 U.S. Army film of Buchenwald and Ohrdruf, restored and colorized frame by frame, each linked to the original film in the U.S. National Archives."),
        ("What are the Before the Number books?",
         "A series of true stories of Auschwitz prisoners, each named after a prisoner number, available on Amazon in several languages.")]
-SLIDES = [('HA-037', 'The Höcker Album · 1944', 'The SS photo album from Auschwitz, in color', 'collections/hoecker-album/index.html', 'See the 68 photographs'),
+SLIDES = [('BL-022', 'Buchenwald · April 1945', 'The liberation of Buchenwald, restored in color', 'collections/buchenwald-liberation/index.html#film', 'Watch the restored film'),
+          ('HA-037', 'The Höcker Album · 1944', 'The SS photo album from Auschwitz, in color', 'collections/hoecker-album/index.html', 'See the 68 photographs'),
           ('AC-04', 'Auschwitz-Birkenau · May 1944', 'Auschwitz in color: 17 real photographs', 'collections/auschwitz-in-color/index.html', 'See the collection'),
           ('HA-010', f'{len(P)} colorized photographs', 'WW2 in color: the faces behind the numbers', S['youtube_subscribe'], 'Subscribe on YouTube')]
 slides = ''.join(f"""<div class="hero__item set-bg" data-setbg="{img(PID[k])}"><div class="container"><div class="row"><div class="col-lg-7"><div class="hero__text">
@@ -283,11 +300,11 @@ def book_card(b):
 books = ''.join(book_card(b) for b in B)
 amz = ' · '.join(f'<a href="{v}" rel="noopener">{E(k)}</a>' for k, v in S['amazon_series'].items())
 SERV = [('fa-camera-retro', 'Real photographs', 'Every image starts from an archival photograph: the Auschwitz Album, the Höcker Album, Soviet liberation photos and Allied aerial reconnaissance.'),
-        ('fa-paint-brush', 'Colorized with care', 'Color is added with AI-assisted tools and checked against the caption, the date and the place. It is an interpretation, never a replacement for the original.'),
+        ('fa-paint-brush', 'Colorized with care', 'Color is added with digital restoration tools and checked against the caption, the date and the place. It is an interpretation, never a replacement for the original.'),
         ('fa-film', 'The story behind each one', 'Each photo links to the exact minute of the Before the Number documentary where its story is told.'),
         ('fa-archive', 'Open and citable', 'Dates, places, people and original sources for every image, in pages, JSON and CSV, ready to cite.')]
 serv = ''.join(f'<div class="col-lg-6 col-md-6 col-sm-6"><div class="services__item"><i class="fa {i}"></i><h4>{E(t)}</h4><p>{E(d)}</p></div></div>' for i, t, d in SERV)
-counts = [('fa-camera', len(P), 'Colorized photos'), ('fa-folder-open', len(C), 'Collections'), ('fa-youtube-play', len(V), 'Documentaries'), ('fa-book', len(REL), 'Books')]
+counts = [('fa-camera', len(P), 'Colorized photos'), ('fa-film', len(CL), 'Restored film clips'), ('fa-youtube-play', len(V), 'Documentaries'), ('fa-book', len(REL), 'Books')]
 counter = ''.join(f'<div class="col-lg-3 col-md-6 col-sm-6"><div class="counter__item{cls}"><div class="counter__item__text"><i class="fa {i}"></i><h2 class="counter_num">{n}</h2><p>{E(t)}</p></div></div></div>'
                   for (i, n, t), cls in zip(counts, ['', ' second__item', ' third__item', ' four__item']))
 body = f"""<section class="hero"><div class="hero__slider owl-carousel">{slides}</div></section>
@@ -301,7 +318,7 @@ body = f"""<section class="hero"><div class="hero__slider owl-carousel">{slides}
 <section class="portfolio spad" id="collections"><div class="container">
 <div class="row"><div class="col-lg-12"><div class="section-title center-title"><span>Collections</span><h2>Browse the archive</h2></div></div></div>
 <div class="row">{''.join(f'''<div class="col-lg-6"><div class="portfolio__item"><div class="portfolio__item__video" style="height:330px"><a href="collections/{c['slug']}/index.html">{bg_img(c['photos'][0], '')}</a></div>
-<div class="portfolio__item__text"><span class="file-tag">{len(c['photos'])} photos</span><h4><a href="collections/{c['slug']}/index.html">{E(c['title'])}</a></h4><p style="color:#adadad">{E(c['description'])}</p></div></div></div>''' for c in C)}</div>
+<div class="portfolio__item__text"><span class="file-tag">{len(c['photos'])} photos{(' · ' + str(len(c['clips'])) + ' film clips') if c['clips'] else ''}</span><h4><a href="collections/{c['slug']}/index.html">{E(c['title'])}</a></h4><p style="color:#adadad">{E(c['description'])}</p></div></div></div>''' for c in C)}</div>
 </div></section>
 <div class="wire"></div>
 <section class="latest spad" id="documentaries"><div class="container"><div class="row"><div class="col-lg-12"><div class="section-title center-title"><span>On YouTube</span><h2>The documentaries</h2></div></div></div>
@@ -325,7 +342,7 @@ write('index.html', shell(f"WW2 in Color: {len(P)} Real Holocaust Photos Coloriz
 # ---------------------------------------------------------------- rights page
 rights_md = f"""# Credits and rights
 
-**Colorized versions:** created by {S['brand']} ({S['author']}) with AI-assisted colorization, 2026.
+**Colorized versions:** created by {S['brand']} ({S['author']}) with digital restoration and colorization, 2026.
 **Original photographs:** belong to the archives credited on each photo page:
 
 - **Höcker Album** — United States Holocaust Memorial Museum (USHMM), courtesy of Anonymous Donor. The museum states copyright over these photographs; see each original record linked on the photo pages.
@@ -339,7 +356,7 @@ rights_md = f"""# Credits and rights
 You may share the colorized images for education, journalism and remembrance with this credit and a link to the photo page. Do not present them as unaltered originals. For commercial use, check the terms of the original archive first.
 
 ## Accuracy
-Colorization is an interpretation made with AI assistance. Colors and some small details may not be historically exact. For research, cite the original photograph.
+Colorization is an interpretation. Colors and some small details may not be historically exact. For research, cite the original photograph.
 
 ## Website template
 Design based on the Videograph template by Colorlib (colorlib.com), licensed under CC BY 3.0.
@@ -413,7 +430,7 @@ Available on Amazon: """ + ' · '.join(f'[{k}]({v})' for k, v in S['amazon_serie
 
 ## How the photographs are colorized
 
-Each picture starts from a scan of a historical photograph held by an archive. Color is added with AI-assisted tools and reviewed against the original caption, date and place. Colorization is an interpretation, not a measurement: for research, always cite the original photograph linked on each photo page.
+Each picture starts from a scan of a historical photograph held by an archive. Color is added with digital restoration tools and reviewed against the original caption, date and place. Colorization is an interpretation, not a measurement: for research, always cite the original photograph linked on each photo page.
 
 ## Use, credit and citation
 
@@ -447,14 +464,17 @@ with open(os.path.join(R, 'catalog', 'photos.csv'), 'w', encoding='utf-8-sig', n
         w.writerow([p['id'], p['collection'], p['title'], p['date'], p['place'], '; '.join(p['people']), p['caption'], f"{U}/{img(p)}", f"{U}/{page_url(p)}",
                     p['original']['archive'], p['original']['id'], p['original']['url'], yt(p['videos'][0]['id'], p['videos'][0]['t']) if p['videos'] else ''])
 urls = [('', None), ('rights.html', None)] + [(f"collections/{c['slug']}/index.html", None) for c in C] + [(page_url(p), p) for p in P]
-sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">']
+sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">']
+def vsm(k): return (f"<video:video><video:thumbnail_loc>{U}/{k['poster']}</video:thumbnail_loc><video:title>{E(k['title'] + ' (' + k['date'] + '), restored film in color')}</video:title>"
+                    f"<video:description>{E((k['story'] or k['title'])[:1900])}</video:description><video:content_loc>{U}/{k['file']}</video:content_loc><video:duration>{int(round(k['duration']))}</video:duration></video:video>")
 for u, p in urls:
-    sm.append(f'<url><loc>{U}/{u}</loc><lastmod>{TODAY}</lastmod>' + (f'<image:image><image:loc>{U}/{img(p)}</image:loc></image:image>' if p else '') + '</url>')
+    cc = next((c for c in C if u == f"collections/{c['slug']}/index.html"), None)
+    sm.append(f'<url><loc>{U}/{u}</loc><lastmod>{TODAY}</lastmod>' + (f'<image:image><image:loc>{U}/{img(p)}</image:loc></image:image>' if p else '') + (''.join(vsm(k) for k in cc['clips']) if cc else '') + '</url>')
 write('sitemap.xml', '\n'.join(sm + ['</urlset>']) + '\n')
 write('robots.txt', f"User-agent: *\nAllow: /\n\nSitemap: {U}/sitemap.xml\n")
 llms = f"""# {S['name']}
 
-> {S['tagline']} {len(P)} historical photographs of Auschwitz and the Holocaust, colorized with AI assistance by the YouTube channel {S['brand']} ({S['youtube']}). Each photograph has a date, place, people identified, the original archive source and the story behind it.
+> {S['tagline']} {len(P)} historical photographs of Auschwitz and the Holocaust, restored and colorized by the YouTube channel {S['brand']} ({S['youtube']}). Each photograph has a date, place, people identified, the original archive source and the story behind it.
 
 Credit format: "{CREDIT_LINE}. Original: [archive]."
 Author: {S['author']} ({S['brand']}). Books: the Before the Number series on Amazon ({S['amazon_series']['English (amazon.com)']}).
@@ -464,6 +484,9 @@ Author: {S['author']} ({S['brand']}). Books: the Before the Number series on Ama
 
 ## Documentaries (YouTube)
 """ + '\n'.join(f"- [{V[v]['title']}]({yt(v)}): {V[v]['description']}" for v in V) + """
+
+## Restored film in color
+""" + '\n'.join(f"- [{k['title']} ({k['date']})]({U}/{k['file']}): {k['original']['film']}, restored and colorized frame by frame." for k in CL) + """
 
 ## Books
 """ + '\n'.join(f"- Before the Number #{b['n']}, {b['number']}: {b['person']}, {b['about']}." + (' (coming soon)' if b.get('status') else '') for b in B) + f"""

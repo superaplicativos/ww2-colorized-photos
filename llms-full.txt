@@ -1,6 +1,6 @@
 # WW2 in Color: The Before the Number Archive
 
-> An open archive of AI-colorized photographs of the Holocaust and World War II, with the real story behind every picture. 135 historical photographs of Auschwitz and the Holocaust, colorized with AI assistance by the YouTube channel Before the Number (https://www.youtube.com/@beforethenumber). Each photograph has a date, place, people identified, the original archive source and the story behind it.
+> An open archive of colorized photographs and restored films of the Holocaust and World War II, with the real story behind every picture. 192 historical photographs of Auschwitz and the Holocaust, restored and colorized by the YouTube channel Before the Number (https://www.youtube.com/@beforethenumber). Each photograph has a date, place, people identified, the original archive source and the story behind it.
 
 Credit format: "Colorized by Before the Number (https://www.youtube.com/@beforethenumber). Original: [archive]."
 Author: Guilherme Miranda (Before the Number). Books: the Before the Number series on Amazon (https://www.amazon.com/dp/B0HQ2Q64ZP).
@@ -9,6 +9,8 @@ Author: Guilherme Miranda (Before the Number). Books: the Before the Number seri
 - [Auschwitz in Color: 17 Real Photographs](https://superaplicativos.github.io/ww2-colorized-photos/collections/auschwitz-in-color/index.html): Seventeen historical photographs of Auschwitz, colorized: the arrival of Hungarian Jews in May 1944 from the Auschwitz Album, Allied aerial reconnaissance of Birkenau and Monowitz, and the liberation of the camp by the Soviet army in January 1945.
 - [The Höcker Album in Color: The SS Photo Album From Auschwitz](https://superaplicativos.github.io/ww2-colorized-photos/collections/hoecker-album/index.html): Sixty-eight photographs from the private album of SS officer Karl Höcker, adjutant to the last commandant of Auschwitz, colorized. Taken between June 1944 and January 1945, they show the SS staff of Auschwitz at leisure: the Solahütte retreat, Josef Mengele, Rudolf Höss and Josef Kramer, hunting parties, the opening of the SS hospital and a visit to the Jawischowitz coal mine.
 - [The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944](https://superaplicativos.github.io/ww2-colorized-photos/collections/auschwitz-album/index.html): Fifty photographs from the Auschwitz Album, colorized: the only surviving photographic record of the arrival, selection and murder of Jews at Auschwitz-Birkenau. Taken by the SS in May and June 1944, during the deportation of the Jews of Hungary, they show the arrival on the new ramp, the selection, the "Kanada" warehouses of looted property, and families waiting in the birch grove near the gas chambers.
+- [The Liberation of Auschwitz in Color: January 1945](https://superaplicativos.github.io/ww2-colorized-photos/collections/auschwitz-liberation/index.html): Thirty photographs of the liberation of Auschwitz, colorized: stills from the Soviet film of January and February 1945, the survivors behind the barbed wire, the children showing their number tattoos, the storehouses of glasses, shoes and suitcases, and Allied aerial photographs of the camp taken days before.
+- [Buchenwald in Color: The Liberation, April 1945 (Photos and Restored Film)](https://superaplicativos.github.io/ww2-colorized-photos/collections/buchenwald-liberation/index.html): Twenty-seven photographs and nineteen clips of the original 1945 U.S. Army film of Buchenwald and Ohrdruf, restored and colorized frame by frame: the survivors in the barracks, the gate with the words "Jedem das Seine", Eisenhower, Patton and Bradley at Ohrdruf, the children of Buchenwald and the citizens of Weimar.
 
 ## Documentaries (YouTube)
 - [Pictures of Auschwitz - 17 Real Photos That Show the Holocaust Like Never Before](https://www.youtube.com/watch?v=7ZmEjyWNFks): 17 real photographs of Auschwitz in color: the arrivals of May 1944, the selection on the ramp, Allied aerial photos and the liberation in January 1945.
@@ -16,6 +18,29 @@ Author: Guilherme Miranda (Before the Number). Books: the Before the Number seri
 - [The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2)](https://www.youtube.com/watch?v=TAFBzIv7pFc): Part 2 of the Höcker Album series: shooting practice, a hunting lodge, winter hunts and an SS funeral in the last winter of Auschwitz, in color.
 - [The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine](https://www.youtube.com/watch?v=FRiUiwj_unI): Part 3 of the Höcker Album series: the new SS hospital, the doctors of Auschwitz and the Jawischowitz coal mine where prisoners were forced to work, in color.
 - [Pictures of Auschwitz Taken by a Prisoner: The Story of Wilhelm Brasse (Prisoner 3444)](https://www.youtube.com/watch?v=UM0HfWSLtgU): The true story of Wilhelm Brasse, the prisoner forced to photograph Auschwitz, who refused to burn the photos and saved about 38,000 faces.
+- [Pictures of Auschwitz - The Only Album of the Arrivals (1944) in Color](https://www.youtube.com/watch?v=wuhDmUXllWY): The Auschwitz Album in color: the only photographs of the arrival and selection of Hungarian Jews at Birkenau, May 1944.
+- [Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color](https://www.youtube.com/watch?v=smgrIJKPPWY): The original 1945 U.S. Army film of the liberation of Buchenwald and Ohrdruf, restored and colorized frame by frame, with colorized photographs.
+
+## Restored film in color
+- [The gate of Buchenwald (April 1945)](https://superaplicativos.github.io/ww2-colorized-photos/films/buchenwald-liberation/buchenwald-film-v01-the-gate-of-buchenwald.mp4): Universal Newsreel, April 1945 (U.S. National Archives), restored and colorized frame by frame.
+- [The camp road after the liberation (April 1945)](https://superaplicativos.github.io/ww2-colorized-photos/films/buchenwald-liberation/buchenwald-film-v02-the-camp-road-after-the-liberation.mp4): Universal Newsreel, April 1945 (U.S. National Archives), restored and colorized frame by frame.
+- [Red Cross trucks arrive with food and medicine (April 1945)](https://superaplicativos.github.io/ww2-colorized-photos/films/buchenwald-liberation/buchenwald-film-v03-red-cross-trucks-arrive-with-food-and-medicine.mp4): Universal Newsreel, April 1945 (U.S. National Archives), restored and colorized frame by frame.
+- [Survivors at the fence (April 1945)](https://superaplicativos.github.io/ww2-colorized-photos/films/buchenwald-liberation/buchenwald-film-v04-survivors-at-the-fence.mp4): Universal Newsreel, April 1945 (U.S. National Archives), restored and colorized frame by frame.
+- [The crematorium chimney (April 1945)](https://superaplicativos.github.io/ww2-colorized-photos/films/buchenwald-liberation/buchenwald-film-v05-the-crematorium-chimney.mp4): Universal Newsreel, April 1945 (U.S. National Archives), restored and colorized frame by frame.
+- [American soldiers at the gate of Ohrdruf (April 1945)](https://superaplicativos.github.io/ww2-colorized-photos/films/buchenwald-liberation/buchenwald-film-v06-american-soldiers-at-the-gate-of-ohrdruf.mp4): U.S. Army Signal Corps, "Concentration camps in Germany: Ohrdruf", April 1945 (NARA 111-ADC-10259), restored and colorized frame by frame.
+- [Eisenhower listens to the survivors of Ohrdruf (12 April 1945)](https://superaplicativos.github.io/ww2-colorized-photos/films/buchenwald-liberation/buchenwald-film-v07-eisenhower-listens-to-the-survivors-of-ohrdruf.mp4): U.S. Army Signal Corps, "Concentration camps in Germany: Ohrdruf", April 1945 (NARA 111-ADC-10259), restored and colorized frame by frame.
+- [Eisenhower, Patton and Bradley at Ohrdruf (12 April 1945)](https://superaplicativos.github.io/ww2-colorized-photos/films/buchenwald-liberation/buchenwald-film-v08-eisenhower-patton-and-bradley-at-ohrdruf.mp4): U.S. Army Signal Corps, "Concentration camps in Germany: Ohrdruf", April 1945 (NARA 111-ADC-10259), restored and colorized frame by frame.
+- [Eisenhower walks through Ohrdruf (12 April 1945)](https://superaplicativos.github.io/ww2-colorized-photos/films/buchenwald-liberation/buchenwald-film-v09-eisenhower-walks-through-ohrdruf.mp4): U.S. Army Signal Corps, "Concentration camps in Germany: Ohrdruf", April 1945 (NARA 111-ADC-10259), restored and colorized frame by frame.
+- [American officials visit the camps (April 1945)](https://superaplicativos.github.io/ww2-colorized-photos/films/buchenwald-liberation/buchenwald-film-v10-american-officials-visit-the-camps.mp4): U.S. Army Signal Corps, "Concentration camps in Germany: Ohrdruf", April 1945 (NARA 111-ADC-10259), restored and colorized frame by frame.
+- [The orphans of Buchenwald (June 1945)](https://superaplicativos.github.io/ww2-colorized-photos/films/buchenwald-liberation/buchenwald-film-v11-the-orphans-of-buchenwald.mp4): U.S. Army Signal Corps, Buchenwald orphans, June 1945 (NARA 111-ADC-4812), restored and colorized frame by frame.
+- [Young survivors of Buchenwald smile at the camera (1945)](https://superaplicativos.github.io/ww2-colorized-photos/films/buchenwald-liberation/buchenwald-film-v12-young-survivors-of-buchenwald-smile-at-the-camera.mp4): U.S. Army Signal Corps, Buchenwald orphans, June 1945 (NARA 111-ADC-4812), restored and colorized frame by frame.
+- [The boys of Buchenwald walk to the train (June 1945)](https://superaplicativos.github.io/ww2-colorized-photos/films/buchenwald-liberation/buchenwald-film-v13-the-boys-of-buchenwald-walk-to-the-train.mp4): U.S. Army Signal Corps, Buchenwald orphans, June 1945 (NARA 111-ADC-4812), restored and colorized frame by frame.
+- [The boys of Buchenwald board the train (June 1945)](https://superaplicativos.github.io/ww2-colorized-photos/films/buchenwald-liberation/buchenwald-film-v14-the-boys-of-buchenwald-board-the-train.mp4): U.S. Army Signal Corps, Buchenwald orphans, June 1945 (NARA 111-ADC-4812), restored and colorized frame by frame.
+- [Survivors of Buchenwald speak to the camera (26 April 1945)](https://superaplicativos.github.io/ww2-colorized-photos/films/buchenwald-liberation/buchenwald-film-v15-survivors-of-buchenwald-speak-to-the-camera.mp4): U.S. Army Signal Corps, Buchenwald, 26 April 1945 (NARA 111-ADC-4135), restored and colorized frame by frame.
+- [A survivor in a beret (26 April 1945)](https://superaplicativos.github.io/ww2-colorized-photos/films/buchenwald-liberation/buchenwald-film-v16-a-survivor-in-a-beret.mp4): U.S. Army Signal Corps, Buchenwald, 26 April 1945 (NARA 111-ADC-4135), restored and colorized frame by frame.
+- [An elderly survivor of Buchenwald (26 April 1945)](https://superaplicativos.github.io/ww2-colorized-photos/films/buchenwald-liberation/buchenwald-film-v17-an-elderly-survivor-of-buchenwald.mp4): U.S. Army Signal Corps, Buchenwald, 26 April 1945 (NARA 111-ADC-4135), restored and colorized frame by frame.
+- [A warning sign at the camp (May 1945)](https://superaplicativos.github.io/ww2-colorized-photos/films/buchenwald-liberation/buchenwald-film-v18-a-warning-sign-at-the-camp.mp4): U.S. Army Signal Corps, U.S. congressmen at Buchenwald, May 1945 (NARA 111-ADC-4604), restored and colorized frame by frame.
+- ["Jedem das Seine": the words on the gate (April 1945)](https://superaplicativos.github.io/ww2-colorized-photos/films/buchenwald-liberation/buchenwald-film-v19-jedem-das-seine-the-words-on-the-gate.mp4): Universal Newsreel, April 1945 (U.S. National Archives), restored and colorized frame by frame.
 
 ## Books
 - Before the Number #1, 26947: Czesława Kwoka, the 14-year-old Polish girl whose Auschwitz prisoner photos became a symbol of the Holocaust.
@@ -1818,4 +1843,769 @@ And this man with the stick is SS guard Stefan Baretzki. Survivors remembered hi
 Stefan Baretzki is the SS guard carrying a stick. He often used it to beat prisoners.
 
 Twenty years later, Baretzki stood trial in Frankfurt. In nineteen sixty five, he was sentenced to life in prison. He died there in nineteen eighty eight.
+
+### AL-001: Prisoners of Auschwitz at the liberation, January 1945
+- Date: January 1945
+- Place: Auschwitz, German-occupied Poland
+- People: not identified
+- Collection: The Liberation of Auschwitz in Color: January 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-liberation-001-photograph-of-prisoners-in-the-german-concentration-camp-aus.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-liberation/auschwitz-liberation-001-photograph-of-prisoners-in-the-german-concentration-camp-aus.jpg
+- Original: Auschwitz Memorial and Museum (archived at the Wayback Machine) Auschwitz Liberated January 1945.jpg https://commons.wikimedia.org/wiki/File:Auschwitz_Liberated_January_1945.jpg
+
+Photograph of prisoners in the German concentration camp Auschwitz in Poland, during liberation by the Soviet Red Army, January 1945
+
+The Italian chemist Primo Levi was one of them. Years later he wrote about the first four young soldiers on horseback, who looked at the camp in silence, and could not speak.
+
+### AL-002: A pile of glasses found at Auschwitz
+- Date: 1945
+- Place: Auschwitz, German-occupied Poland
+- People: not identified
+- Collection: The Liberation of Auschwitz in Color: January 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-liberation-002-kz-auschwitz-brillen-vernichtung-der-juden-in-polen-durch-di.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-liberation/auschwitz-liberation-002-kz-auschwitz-brillen-vernichtung-der-juden-in-polen-durch-di.jpg
+- Original: German Federal Archives (Bundesarchiv) Bundesarchiv Bild 183-R69919, KZ Auschwitz, Brillen.jpg https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R69919,_KZ_Auschwitz,_Brillen.jpg
+
+Glasses taken from the victims, found in the storehouses of Auschwitz after the liberation.
+
+Inside there were mountains of glasses. Each pair belonged to someone who had read, worked, looked at their children.
+
+### AL-003: Gas chamber of Auschwitz I after the liberation
+- Date: 1945
+- Place: Auschwitz I, German-occupied Poland
+- People: not identified
+- Collection: The Liberation of Auschwitz in Color: January 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-liberation-003-gas-chamber-in-auschwitz-i-the-german-concentration-camp-imm.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-liberation/auschwitz-liberation-003-gas-chamber-in-auschwitz-i-the-german-concentration-camp-imm.jpg
+- Original: Wikimedia Commons Gas chamber in the main camp of Auschwitz immediately after liberation.jpg https://commons.wikimedia.org/wiki/File:Gas_chamber_in_the_main_camp_of_Auschwitz_immediately_after_liberation.jpg
+
+Gas chamber in Auschwitz I, the German concentration camp, immediately after liberation. Poland, January 1945. — Dokumentationsarchiv des Oesterreichischen Widerstandes
+
+They burned documents. They blew up the gas chambers and crematoria of Birkenau. They wanted no evidence left behind.
+
+### AL-004: Aerial photograph of Auschwitz I, 14 January 1945
+- Date: 14 January 1945
+- Place: Auschwitz I, German-occupied Poland
+- People: not identified
+- Collection: The Liberation of Auschwitz in Color: January 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-liberation-004-auschwitz-i-oswiecim-poland-nara-305914.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-liberation/auschwitz-liberation-004-auschwitz-i-oswiecim-poland-nara-305914.jpg
+- Original: U.S. National Archives (NARA) Auschwitz I - Oswiecim, Poland - NARA - 305914.jpg https://commons.wikimedia.org/wiki/File:Auschwitz_I_-_Oswiecim,_Poland_-_NARA_-_305914.jpg
+
+Allied aerial reconnaissance photograph of the Auschwitz I main camp, taken thirteen days before the liberation.
+
+Auschwitz was not one camp. It was three main camps, Auschwitz One, Birkenau and Monowitz, and more than forty smaller subcamps, spread across the Polish countryside. Snow covered the roofs of the barracks. From the air, it looked almost quiet. It was not.
+
+### AL-005: Aerial photograph of Birkenau, 14 January 1945
+- Date: 14 January 1945
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: not identified
+- Collection: The Liberation of Auschwitz in Color: January 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-liberation-005-birkenau-extermination-complex-oswiecim-poland-nara-305912.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-liberation/auschwitz-liberation-005-birkenau-extermination-complex-oswiecim-poland-nara-305912.jpg
+- Original: U.S. National Archives (NARA) Birkenau Extermination Complex - Oswiecim, Poland - NARA - 305912.jpg https://commons.wikimedia.org/wiki/File:Birkenau_Extermination_Complex_-_Oswiecim,_Poland_-_NARA_-_305912.jpg
+
+Allied aerial reconnaissance photograph of the Auschwitz II-Birkenau extermination complex.
+
+On the fourteenth of January nineteen forty-five, an American reconnaissance plane flew over Birkenau and photographed it from above.
+
+### AL-006: Aerial photograph of Birkenau after the liberation
+- Date: February 1945
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: not identified
+- Collection: The Liberation of Auschwitz in Color: January 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-liberation-006-birkenau-extermination-camp-nara-306059.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-liberation/auschwitz-liberation-006-birkenau-extermination-camp-nara-306059.jpg
+- Original: U.S. National Archives (NARA) Birkenau Extermination Camp - NARA - 306059.jpg https://commons.wikimedia.org/wiki/File:Birkenau_Extermination_Camp_-_NARA_-_306059.jpg
+
+Allied aerial photograph of Auschwitz II-Birkenau, early 1945.
+
+The Soviet front was coming closer every day. The SS knew it, and they began to erase what they had done.
+
+### AL-007: The gatehouse of Auschwitz II-Birkenau
+- Date: 1945
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: not identified
+- Collection: The Liberation of Auschwitz in Color: January 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-liberation-007-gatehouse-auschwitz-ii-birkenau.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-liberation/auschwitz-liberation-007-gatehouse-auschwitz-ii-birkenau.jpg
+- Original: Wikimedia Commons Auschwitz II-Birkenau gate, after 1945.jpg https://commons.wikimedia.org/wiki/File:Auschwitz_II-Birkenau_gate,_after_1945.jpg
+
+Gatehouse Auschwitz II (Birkenau)
+
+Behind the gate, the SS left the people they thought would die on their own: the sick, the weak, and the children.
+
+### AL-008: Gatehouse of Auschwitz II-Birkenau from within
+- Date: 1945
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: not identified
+- Collection: The Liberation of Auschwitz in Color: January 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-liberation-008-gatehouse-of-auschwitz-ii-birkenau-from-within.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-liberation/auschwitz-liberation-008-gatehouse-of-auschwitz-ii-birkenau-from-within.jpg
+- Original: Wikimedia Commons Auschwitz swavesey.jpg https://commons.wikimedia.org/wiki/File:Auschwitz_swavesey.jpg
+
+Gatehouse of Auschwitz II-Birkenau from within.
+
+Survivors would call them the death marches. Those who could not keep walking were shot by the road. Thousands never arrived anywhere.
+
+### AL-009: The main gate of Birkenau
+- Date: January 1945
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: not identified
+- Collection: The Liberation of Auschwitz in Color: January 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-liberation-009-birkenau-extermination-camp-poland-the-camps-main-gate.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-liberation/auschwitz-liberation-009-birkenau-extermination-camp-poland-the-camps-main-gate.jpg
+- Original: Wikimedia Commons Birkenau, Poland, The camps main gate.jpg https://commons.wikimedia.org/wiki/File:Birkenau,_Poland,_The_camps_main_gate.jpg
+
+Birkenau, Extermination Camp, Poland, The camps main gate.
+
+On Saturday, the twenty-seventh of January nineteen forty-five, in the afternoon, soldiers of the Soviet Sixtieth Army reached the camps of Auschwitz.
+
+### AL-010: The railway gate of Auschwitz-Birkenau, 1945
+- Date: 1945
+- Place: Auschwitz, German-occupied Poland
+- People: not identified
+- Collection: The Liberation of Auschwitz in Color: January 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-liberation-010-kz-auschwitz-lagertor-konzentrationslager-auschwitz-polen-19.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-liberation/auschwitz-liberation-010-kz-auschwitz-lagertor-konzentrationslager-auschwitz-polen-19.jpg
+- Original: German Federal Archives (Bundesarchiv) Bundesarchiv B 285 Bild-04413, KZ Auschwitz, Einfahrt.jpg https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_285_Bild-04413,_KZ_Auschwitz,_Einfahrt.jpg
+
+The gatehouse of Birkenau and the railway line that entered the camp, photographed in 1945.
+
+Between the seventeenth and the twenty-first of January, about fifty-eight thousand prisoners were forced out of the camp, on foot, in the snow.
+
+### AL-011: Survivors at the liberation of Auschwitz
+- Date: January 1945
+- Place: Auschwitz, German-occupied Poland
+- People: not identified
+- Collection: The Liberation of Auschwitz in Color: January 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-liberation-011-this-is-presented-as-an-image-of-the-liberation-of-the-ausch.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-liberation/auschwitz-liberation-011-this-is-presented-as-an-image-of-the-liberation-of-the-ausch.jpg
+- Original: Wikimedia Commons Освобожденных оставшихся в живых узников концлагеря Освенцим выводят из лагеря.jpeg https://commons.wikimedia.org/wiki/File:Освобожденных_оставшихся_в_живых_узников_концлагеря_Освенцим_выводят_из_лагеря.jpeg
+
+Presented as an image of the liberation of the Auschwitz concentration camp by the Soviet army, January 1945.
+
+Inside, about seven thousand prisoners were still alive. Many were too weak to stand. The Soviet film of the liberation was later shown at the Nuremberg trials, as evidence of what had been done here.
+
+### AL-012: Still from the Soviet film of the liberation of Auschwitz
+- Date: 1945
+- Place: Auschwitz, German-occupied Poland
+- People: not identified
+- Collection: The Liberation of Auschwitz in Color: January 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-liberation-012-still-photograph-from-the-soviet-film-of-the-liberation-of-a.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-liberation/auschwitz-liberation-012-still-photograph-from-the-soviet-film-of-the-liberation-of-a.jpg
+- Original: Wikimedia Commons Child survivors of Auschwitz.jpeg https://commons.wikimedia.org/wiki/File:Child_survivors_of_Auschwitz.jpeg
+
+Still photograph from the Soviet Film of the liberation of Auschwitz, taken by the film unit of the First Ukrainian Front, shot over a period of several months beginning on January 27, 1945 by Alexander Voronzow and others in his group. Child survivors of Auschwitz, wearing adult-size prisoner jackets, stand behind a barbed wire fence. Among those pictured are Tomasz Szwarz; Alicja Gruenbaum; Solo
+
+These are those pictures, in color. And every face in them was once a name. In the Soviet film, two ten-year-old girls walk at the front, holding hands. They were twins: Eva and Miriam Mozes, from Romania. That is why we look at these faces. Every number in Auschwitz was once a name.
+
+### AL-013: Child survivors of the Holocaust filmed few days after the liberation of Auschwitz
+- Date: 1945
+- Place: Auschwitz, German-occupied Poland
+- People: not identified
+- Collection: The Liberation of Auschwitz in Color: January 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-liberation-013-child-survivors-of-the-holocaust-filmed-few-days-after-the-l.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-liberation/auschwitz-liberation-013-child-survivors-of-the-holocaust-filmed-few-days-after-the-l.jpg
+- Original: Wikimedia Commons Children in the Holocaust concentration camp liberated by Red Army.jpg https://commons.wikimedia.org/wiki/File:Children_in_the_Holocaust_concentration_camp_liberated_by_Red_Army.jpg
+
+Child survivors of the Holocaust filmed few days after the liberation of Auschwitz concentration camp by the Red Army, January, 1945. Still photograph from footage shot by the Alexander Voroncov from the film unit of the First Ukrainian Front. Some of the tiny percentage of children not immediately killed upon arrival at the camp, this group includes Jewish twins who had been kept alive to be used
+
+Among the survivors there were a few hundred children. Many of them had been used for medical experiments by the SS doctor Josef Mengele. Miriam died in nineteen ninety-three. Eva died in twenty nineteen, in Poland, on one of her many trips back to Auschwitz with students.
+
+### AL-014: Liberated inmates of Auschwitz behind barbed wire
+- Date: January 1945
+- Place: Auschwitz, German-occupied Poland
+- People: not identified
+- Collection: The Liberation of Auschwitz in Color: January 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-liberation-014-liberated-inmates-of-auschwitz-behind-barbed-wire.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-liberation/auschwitz-liberation-014-liberated-inmates-of-auschwitz-behind-barbed-wire.jpg
+- Original: Wikimedia Commons Liberated inmates of Auschwitz behind barbed wire (15675169423).jpg https://commons.wikimedia.org/wiki/File:Liberated_inmates_of_Auschwitz_behind_barbed_wire_(15675169423).jpg
+
+Liberated inmates of Auschwitz behind barbed wire. STILL PHOTOGRAPH FROM THE SOVIET FILM of the liberation of Auschwitz, taken by the film unit of the First Ukrainian Front. The Soviet film about the liberation of Auschwitz was shot over a period of several months beginning on January 27, 1945, the day of liberation. It consists of both staged and unrehearsed footage of Auschwitz survivors (adults
+
+Look at their faces. These men are looking at the first free people they have seen in years. One of them was Alexander Vorontsov. His footage became one of the most important visual records of the Holocaust. Today, the twenty-seventh of January is International Holocaust Remembrance Day, chosen because of what happened at this gate.
+
+### AL-015: Camp inmates standing at the barbed wire
+- Date: 1945
+- Place: Auschwitz, German-occupied Poland
+- People: not identified
+- Collection: The Liberation of Auschwitz in Color: January 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-liberation-015-oswiecim-liberation-1945-camp-inmates-standing-at-the-barbed.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-liberation/auschwitz-liberation-015-oswiecim-liberation-1945-camp-inmates-standing-at-the-barbed.jpg
+- Original: Wikimedia Commons Oświęcim 1.jpg https://commons.wikimedia.org/wiki/File:Oświęcim_1.jpg
+
+camp inmates standing at the barbed wire
+
+In the days after the liberation, the Soviet cameramen came back to film the survivors. The people in these photographs survived. Most of the people who came to Auschwitz did not. They left no photographs, only the things in those warehouses.
+
+### AL-016: Two male camp inmates standing at the barbed wire fence
+- Date: 1945
+- Place: Auschwitz, German-occupied Poland
+- People: not identified
+- Collection: The Liberation of Auschwitz in Color: January 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-liberation-016-oswiecim-liberation-1945-two-male-camp-inmates-standing-at-t.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-liberation/auschwitz-liberation-016-oswiecim-liberation-1945-two-male-camp-inmates-standing-at-t.jpg
+- Original: Wikimedia Commons Oświęcim 2.jpg https://commons.wikimedia.org/wiki/File:Oświęcim_2.jpg
+
+two male camp inmates standing at the barbed wire fence
+
+Some of these scenes were filmed days or weeks later, when the prisoners had been given clothes and blankets. But the faces are real. One of the sick men left behind in the camp hospital was Otto Frank, the father of Anne Frank. He was alive. He did not yet know that his wife had died in Birkenau only weeks before, or that he would never see his daughters again. The camp had been built to make people disappear without a trace. Now, for the first time, the outside world was looking at it with its own eyes.
+
+### AL-017: Iconic aerial shot of the barracks in Auschwitz-Birkenau
+- Date: 1945
+- Place: Auschwitz II-Birkenau, German-occupied Poland
+- People: not identified
+- Collection: The Liberation of Auschwitz in Color: January 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-liberation-017-oswiecim-liberation-1945-iconic-aerial-shot-of-the-barracks.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-liberation/auschwitz-liberation-017-oswiecim-liberation-1945-iconic-aerial-shot-of-the-barracks.jpg
+- Original: Wikimedia Commons Oświęcim 3.jpg https://commons.wikimedia.org/wiki/File:Oświęcim_3.jpg
+
+iconic aerial shot of the barracks in Auschwitz-Birkenau
+
+Then the soldiers opened the storehouses. The prisoners had called them Kanada, the land of plenty.
+
+### AL-018: The camp gate of Auschwitz I
+- Date: 1945
+- Place: Auschwitz I, German-occupied Poland
+- People: not identified
+- Collection: The Liberation of Auschwitz in Color: January 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-liberation-018-oswiecim-liberation-1945-camp-gate-of-auschwitz-1.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-liberation/auschwitz-liberation-018-oswiecim-liberation-1945-camp-gate-of-auschwitz-1.jpg
+- Original: Wikimedia Commons Oświęcim 4.jpg https://commons.wikimedia.org/wiki/File:Oświęcim_4.jpg
+
+camp gate of Auschwitz 1
+
+More than two hundred of them were killed in the fighting around the town. They did not know what they were about to find. One of the first units through the gate was led by Anatoly Shapiro, a Jewish major of the Red Army, born in Ukraine.
+
+### AL-019: Concentration camp inmates standing at the barbed wire fence
+- Date: 1945
+- Place: Auschwitz, German-occupied Poland
+- People: not identified
+- Collection: The Liberation of Auschwitz in Color: January 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-liberation-019-oswiecim-liberation-1945-concentration-camp-inmates-standing.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-liberation/auschwitz-liberation-019-oswiecim-liberation-1945-concentration-camp-inmates-standing.jpg
+- Original: Wikimedia Commons Oświęcim 5.jpg https://commons.wikimedia.org/wiki/File:Oświęcim_5.jpg
+
+concentration camp inmates standing at the barbed wire fence
+
+Men and women from Poland, Hungary, Italy, France, the Netherlands. Jews, Poles, Roma, Soviet prisoners of war.
+
+### AL-020: Emaciated male Auschwitz survivor
+- Date: 1945
+- Place: Auschwitz, German-occupied Poland
+- People: not identified
+- Collection: The Liberation of Auschwitz in Color: January 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-liberation-020-oswiecim-liberation-1945-emaciated-male-auschwitz-survivor.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-liberation/auschwitz-liberation-020-oswiecim-liberation-1945-emaciated-male-auschwitz-survivor.jpg
+- Original: Wikimedia Commons Oświęcim 6.jpg https://commons.wikimedia.org/wiki/File:Oświęcim_6.jpg
+
+emaciated male Auschwitz survivor
+
+In January nineteen forty-five, the Red Army opened the gates of Auschwitz. Soviet cameramen filmed what they found. Many weighed less than forty kilograms. Doctors said some of them were so starved that eating too fast could kill them.
+
+### AL-021: Child survivors of Auschwitz showing their number tattoo
+- Date: 1945
+- Place: Auschwitz, German-occupied Poland
+- People: not identified
+- Collection: The Liberation of Auschwitz in Color: January 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-liberation-021-oswiecim-liberation-1945-child-survivors-of-auschwitz-showin.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-liberation/auschwitz-liberation-021-oswiecim-liberation-1945-child-survivors-of-auschwitz-showin.jpg
+- Original: Wikimedia Commons Oświęcim 7.jpg https://commons.wikimedia.org/wiki/File:Oświęcim_7.jpg
+
+child survivors of Auschwitz showing their number tattoo
+
+These children are rolling up their sleeves. Not to show a wound. To show a number. Eva Mozes later became a teacher in America, and spent her life telling this story so it would never happen again.
+
+### AL-022: Child survivor shows her number tattoo, close up
+- Date: 1945
+- Place: Auschwitz, German-occupied Poland
+- People: not identified
+- Collection: The Liberation of Auschwitz in Color: January 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-liberation-022-oswiecim-liberation-1945-child-survivor-shows-her-number-tat.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-liberation/auschwitz-liberation-022-oswiecim-liberation-1945-child-survivor-shows-her-number-tat.jpg
+- Original: Wikimedia Commons Oświęcim 8.jpg https://commons.wikimedia.org/wiki/File:Oświęcim_8.jpg
+
+child survivor shows her number tattoo, close up
+
+Some of them had been born in the camp, and had never seen the world outside the barbed wire. This girl shows the number tattooed on her arm. In Auschwitz, a child had a number before she had a future.
+
+### AL-023: Cans of Zyklon B found at Auschwitz
+- Date: 1945
+- Place: Auschwitz, German-occupied Poland
+- People: not identified
+- Collection: The Liberation of Auschwitz in Color: January 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-liberation-023-oswiecim-liberation-1945-four-cans-of-cyclon-b-the-agent-tha.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-liberation/auschwitz-liberation-023-oswiecim-liberation-1945-four-cans-of-cyclon-b-the-agent-tha.jpg
+- Original: Wikimedia Commons Oświęcim 9.jpg https://commons.wikimedia.org/wiki/File:Oświęcim_9.jpg
+
+four cans of Cyclon B, the agent that was used for gassing Jews in Auschwitz
+
+And cans of Zyklon B, the poison used in the gas chambers. About one million one hundred thousand people were murdered in Auschwitz. Almost one million of them were Jews.
+
+### AL-024: Pile of glasses taken from Jews before they were murdered
+- Date: 1945
+- Place: Auschwitz, German-occupied Poland
+- People: not identified
+- Collection: The Liberation of Auschwitz in Color: January 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-liberation-024-oswiecim-liberation-1945-pile-of-glasses-taken-from-jews-bef.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-liberation/auschwitz-liberation-024-oswiecim-liberation-1945-pile-of-glasses-taken-from-jews-bef.jpg
+- Original: Wikimedia Commons Oświęcim screenhots 10.jpg https://commons.wikimedia.org/wiki/File:Oświęcim_screenhots_10.jpg
+
+pile of glasses taken from Jews before they were murdered
+
+Before fleeing, the SS set most of the warehouses on fire. Six of them survived. Investigators later counted more than one million pieces of clothing, and about seven tonnes of human hair, packed and ready to be shipped to Germany.
+
+### AL-025: Pile of shoes taken from Jews before they were murdered
+- Date: 1945
+- Place: Auschwitz, German-occupied Poland
+- People: not identified
+- Collection: The Liberation of Auschwitz in Color: January 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-liberation-025-oswiecim-liberation-1945-pile-of-shoes-taken-from-jews-befor.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-liberation/auschwitz-liberation-025-oswiecim-liberation-1945-pile-of-shoes-taken-from-jews-befor.jpg
+- Original: Wikimedia Commons Oświęcim screenhots 11.jpg https://commons.wikimedia.org/wiki/File:Oświęcim_screenhots_11.jpg
+
+pile of shoes taken from Jews before they were murdered
+
+Tens of thousands of shoes. Small shoes. Shoes of women, of old men, of children.
+
+### AL-026: Pile of suitcases taken from Jews before they were murdered
+- Date: 1945
+- Place: Auschwitz, German-occupied Poland
+- People: not identified
+- Collection: The Liberation of Auschwitz in Color: January 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-liberation-026-oswiecim-liberation-1945-pile-of-suitcases-taken-from-jews-b.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-liberation/auschwitz-liberation-026-oswiecim-liberation-1945-pile-of-suitcases-taken-from-jews-b.jpg
+- Original: Wikimedia Commons Oświęcim screenhots 12.jpg https://commons.wikimedia.org/wiki/File:Oświęcim_screenhots_12.jpg
+
+pile of suitcases taken from Jews before they were murdered
+
+Every object had once been packed by someone at home, in a kitchen, the night before a journey, carefully, as if they would need it again. Suitcases with names and addresses painted on them, because the owners had been told they would need them again.
+
+### AL-027: Woman in prisoner clothes in the infirmary shows her number tattoo
+- Date: 1945
+- Place: Auschwitz, German-occupied Poland
+- People: not identified
+- Collection: The Liberation of Auschwitz in Color: January 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-liberation-027-oswiecim-liberation-1945-woman-in-prisoner-clothes-in-the-in.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-liberation/auschwitz-liberation-027-oswiecim-liberation-1945-woman-in-prisoner-clothes-in-the-in.jpg
+- Original: Wikimedia Commons Oświęcim screenhots 13.jpg https://commons.wikimedia.org/wiki/File:Oświęcim_screenhots_13.jpg
+
+woman in prisoner clothes in the infirmary shows her number tattoo (medical experiments)
+
+The Polish Red Cross hospital was led by a doctor from Kraków, Józef Bellert. With a few dozen volunteers, they cared for more than four thousand former prisoners in the months that followed. Volunteers came from the town of Oświęcim to help. Even after the liberation, hundreds of survivors died in the weeks that followed.
+
+### AL-028: Women in the barracks of the newly liberated Auschwitz concentration camp
+- Date: 1945
+- Place: Auschwitz, German-occupied Poland
+- People: not identified
+- Collection: The Liberation of Auschwitz in Color: January 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-liberation-028-women-in-the-barracks-of-the-newly-liberated-auschwitz-conce.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-liberation/auschwitz-liberation-028-women-in-the-barracks-of-the-newly-liberated-auschwitz-conce.jpg
+- Original: Wikimedia Commons Women in the barracks of Auschwitz.jpg https://commons.wikimedia.org/wiki/File:Women_in_the_barracks_of_Auschwitz.jpg
+
+Women in the barracks of the newly liberated Auschwitz concentration camp. Pictured on the far left, wearing a scarf, is Rivka Ruchle Chencinska (nee Krause). STILL PHOTOGRAPH FROM THE SOVIET FILM of the liberation of Auschwitz, taken by the film unit of the First Ukrainian Front.National Archives and Records Administration, College Park Copyright: Public Domain
+
+In the barracks, women lay three to a bunk, too sick to move. The Soviet army and the Polish Red Cross turned the camp into a hospital.
+
+### AL-029: Children liberated in the Auschwitz concentration camp
+- Date: 1945
+- Place: Auschwitz, German-occupied Poland
+- People: not identified
+- Collection: The Liberation of Auschwitz in Color: January 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-liberation-029-children-liberated-in-the-auschwitz-concentration-camp.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-liberation/auschwitz-liberation-029-children-liberated-in-the-auschwitz-concentration-camp.jpg
+- Original: Wikimedia Commons Освобожденные дети Освенцима.jpeg https://commons.wikimedia.org/wiki/File:Освобожденные_дети_Освенцима.jpeg
+
+Children liberated in the Auschwitz concentration camp
+
+Their parents and their two older sisters had been murdered on the day they arrived. The twins were kept alive only because they were twins.
+
+### AL-030: Soviet soldiers talk with the children liberated at Auschwitz
+- Date: January 1945
+- Place: Auschwitz, German-occupied Poland
+- People: not identified
+- Collection: The Liberation of Auschwitz in Color: January 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-liberation-030-soviet-army-soldiers-chatting-to-the-children-just-liberated.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-liberation/auschwitz-liberation-030-soviet-army-soldiers-chatting-to-the-children-just-liberated.jpg
+- Original: Wikimedia Commons Советские солдаты общаются с детьми, освобожденными из Освенцима.jpeg https://commons.wikimedia.org/wiki/File:Советские_солдаты_общаются_с_детьми,_освобожденными_из_Освенцима.jpeg
+
+Soviet Army soldiers chatting to the children just liberated from the Auschwitz concentration camp
+
+One of the young officers was Ivan Martynushkin, a twenty-year-old lieutenant. Decades later he said what he remembered most were the eyes of the prisoners, and the joy in them, because they understood they were free. Here, Soviet soldiers talk with the children. For some of them, it was the first kind word from an adult in years.
+
+### BL-001: Eisenhower and General Middleton tour the newly liberated Ohrdruf
+- Date: April 1945
+- Place: Ohrdruf, Germany (subcamp of Buchenwald)
+- People: not identified
+- Collection: Buchenwald in Color: The Liberation, April 1945 (Photos and Restored Film)
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-001-general-dwight-eisenhower-and-general-troy-middleton-tour-th.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-001-general-dwight-eisenhower-and-general-troy-middleton-tour-th.jpg
+- Original: United States Holocaust Memorial Museum, Photograph 73714 Buchenwald Eisenhower 73714.jpg https://commons.wikimedia.org/wiki/File:Buchenwald_Eisenhower_73714.jpg
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=202s
+
+General Dwight Eisenhower and General Troy Middleton tour the newly liberated Ohrdruf concentration camp. General Troy Middleton is commanding general of the VIII Corps, Third U.S. Army.
+
+He walked through every part of the camp. He wanted to see everything, so that no one could ever say it was only propaganda.
+
+### BL-002: An effigy of Hitler hanging in front of a barracks at Buchenwald
+- Date: April 1945
+- Place: Buchenwald, near Weimar, Germany
+- People: not identified
+- Collection: Buchenwald in Color: The Liberation, April 1945 (Photos and Restored Film)
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-002-an-american-soldier-poses-next-to-an-effigy-of-hitler-hangin.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-002-an-american-soldier-poses-next-to-an-effigy-of-hitler-hangin.jpg
+- Original: United States Holocaust Memorial Museum, Photograph 74975 Buchenwald Hitler Effigy 74975.jpg https://commons.wikimedia.org/wiki/File:Buchenwald_Hitler_Effigy_74975.jpg
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=312s
+
+An American soldier poses next to an effigy of Hitler hanging in front of a barracks in the Buchenwald concentration camp. Grafitti on the side of a barracks reads "Hitler must die for Germany to live".
+
+Someone hung an effigy of Hitler in front of a barracks. On the wall, the prisoners wrote: Hitler must die, for Germany to live.
+
+### BL-003: Survivors behind the barbed wire fence of Buchenwald
+- Date: April 1945
+- Place: Buchenwald, near Weimar, Germany
+- People: not identified
+- Collection: Buchenwald in Color: The Liberation, April 1945 (Photos and Restored Film)
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-003-view-through-the-barbed-wire-fence-of-survivors-gathered-out.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-003-view-through-the-barbed-wire-fence-of-survivors-gathered-out.jpg
+- Original: United States Holocaust Memorial Museum, Photograph 60627 Buchenwald Survivors 60627.jpg https://commons.wikimedia.org/wiki/File:Buchenwald_Survivors_60627.jpg
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=34s
+
+View through the barbed wire fence of survivors gathered outside a row of barracks in the newly liberated Buchenwald concentration camp.
+
+These are the real pictures of Buchenwald, and the original film of its liberation, restored in color.
+
+### BL-004: Patients in the hospital of Buchenwald after the liberation
+- Date: 16 April 1945
+- Place: Buchenwald, near Weimar, Germany
+- People: not identified
+- Collection: Buchenwald in Color: The Liberation, April 1945 (Photos and Restored Film)
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-004-patients-in-a-hospital-at-the-buchenwald-concentration-camp.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-004-patients-in-a-hospital-at-the-buchenwald-concentration-camp.jpg
+- Original: Wikimedia Commons Hospital at Buchenwald concentration camp 2.png https://commons.wikimedia.org/wiki/File:Hospital_at_Buchenwald_concentration_camp_2.png
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=323s
+
+Patients in a hospital at the Buchenwald concentration camp near Weimar, Germany, after the camp was liberated by the Allies.
+
+The sick were taken to the camp hospital. Even after liberation, many were too weak to survive.
+
+### BL-005: Margaret Bourke-White at Buchenwald
+- Date: 1945
+- Place: Buchenwald, near Weimar, Germany
+- People: not identified
+- Collection: Buchenwald in Color: The Liberation, April 1945 (Photos and Restored Film)
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-005-margaret-bourke-white-shortly-after-the-liberation-of-buchen.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-005-margaret-bourke-white-shortly-after-the-liberation-of-buchen.jpg
+- Original: Wikimedia Commons Margaret Bourke-White 2.png https://commons.wikimedia.org/wiki/File:Margaret_Bourke-White_2.png
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=449s
+
+Margaret Bourke-White shortly after the liberation of Buchenwald concentration camp.
+
+Photographers and reporters came. Margaret Bourke-White of Life magazine photographed the survivors.
+
+### BL-006: American soldiers with German arms at the gate of Buchenwald
+- Date: 1945
+- Place: Buchenwald, near Weimar, Germany
+- People: not identified
+- Collection: Buchenwald in Color: The Liberation, April 1945 (Photos and Restored Film)
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-006-american-soldiers-with-a-stockpile-of-german-arms-and-ammuni.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-006-american-soldiers-with-a-stockpile-of-german-arms-and-ammuni.jpg
+- Original: United States Holocaust Memorial Museum, Photograph 62133 Buchenwald Ammunition 62133.jpg https://commons.wikimedia.org/wiki/File:Buchenwald_Ammunition_62133.jpg
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=499s
+
+American soldiers with a stockpile of German arms and ammunition at the gate to Buchenwald. The ammunition was part of a cache of arms taken from SS guards. Survivors in the background are being transported to a DP camp, where they will be segregated according to nationality, and await repatriation.
+
+By June, the survivors were being taken to camps for displaced persons, to wait for a way home.
+
+### BL-007: Five disabled Jewish prisoners photographed for Nazi propaganda, Buchenwald 1938
+- Date: 1938
+- Place: Buchenwald, near Weimar, Germany
+- People: not identified
+- Collection: Buchenwald in Color: The Liberation, April 1945 (Photos and Restored Film)
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-007-five-handicapped-jewish-prisoners-photographed-for-propagand.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-007-five-handicapped-jewish-prisoners-photographed-for-propagand.jpg
+- Original: United States Holocaust Memorial Museum, Photograph 13132 Buchenwald Disabled Jews 13132.jpg https://commons.wikimedia.org/wiki/File:Buchenwald_Disabled_Jews_13132.jpg
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=122s
+
+Five handicapped Jewish prisoners, photographed for propaganda purposes, who arrived in Buchenwald after Kristallnacht.
+
+After Kristallnacht, in November nineteen thirty-eight, nearly ten thousand Jewish men were sent here. The SS photographed some of them for propaganda.
+
+### BL-008: Survivors at the window of the hospital barracks
+- Date: April 1945
+- Place: Buchenwald, near Weimar, Germany
+- People: not identified
+- Collection: Buchenwald in Color: The Liberation, April 1945 (Photos and Restored Film)
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-008-survivors-look-out-the-window-of-the-hospital-barracks-of-th.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-008-survivors-look-out-the-window-of-the-hospital-barracks-of-th.jpg
+- Original: United States Holocaust Memorial Museum, Photograph 75026 Buchenwald Hospital 75026.jpg https://commons.wikimedia.org/wiki/File:Buchenwald_Hospital_75026.jpg
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=331s
+
+Survivors look out the window of the hospital barracks of the Buchenwald concentration camp. William B. Duff served in the 117th Infantry Medical Detachment as a surgical technician. He participated in the invasion of Normandy and the fighting in Northern France, the Rhineland, Central Europe, and
+
+From the hospital windows, the survivors watched the soldiers who had set them free.
+
+### BL-009: The prisoners' orchestra of Buchenwald
+- Date: 1941-1945
+- Place: Buchenwald, near Weimar, Germany
+- People: not identified
+- Collection: Buchenwald in Color: The Liberation, April 1945 (Photos and Restored Film)
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-009-the-prisoners-orchestra-in-buchenwald-concentration-camp.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-009-the-prisoners-orchestra-in-buchenwald-concentration-camp.jpg
+- Original: United States Holocaust Memorial Museum, Photograph 85881 Buchenwald Orchestra 85881.jpg https://commons.wikimedia.org/wiki/File:Buchenwald_Orchestra_85881.jpg
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=134s
+
+The prisoners' orchestra in Buchenwald concentration camp.
+
+The camp had a prisoners' orchestra. It played while the work columns marched out in the morning, and while they marched back in.
+
+### BL-010: Polish prisoners lined up for registration at Buchenwald
+- Date: 1939
+- Place: Buchenwald, near Weimar, Germany
+- People: not identified
+- Collection: Buchenwald in Color: The Liberation, April 1945 (Photos and Restored Film)
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-010-newly-arrived-polish-prisoners-lined-up-for-registration-in.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-010-newly-arrived-polish-prisoners-lined-up-for-registration-in.jpg
+- Original: United States Holocaust Memorial Museum, Photograph 13127 Buchenwald Prisoners Arrival 13127.jpg https://commons.wikimedia.org/wiki/File:Buchenwald_Prisoners_Arrival_13127.jpg
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=112s
+
+Newly arrived Polish prisoners lined up for registration in Buchenwald concentration camp.
+
+These Polish prisoners were photographed on arrival, lined up for registration, soon after the war began.
+
+### BL-011: Israel Meir Lau, 8 years old, leaving Buchenwald
+- Date: 1945
+- Place: Buchenwald, near Weimar, Germany
+- People: not identified
+- Collection: Buchenwald in Color: The Liberation, April 1945 (Photos and Restored Film)
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-011-8-year-old-israel-meir-lau-leaving-the-buchenwald-nazi-conce.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-011-8-year-old-israel-meir-lau-leaving-the-buchenwald-nazi-conce.jpg
+- Original: Wikimedia Commons 8 YEAR OLD ISRAEL MEIR LAU LEAVING THE "BUCHENWALD" NAZI CONCENTRATION CAMP, AFTER ITS LIBERATION. IN THE BACKGROUND, HIS BROTHER, NAFTALI LAVIE. ישראD608-037.jpg https://commons.wikimedia.org/wiki/File:8_YEAR_OLD_ISRAEL_MEIR_LAU_LEAVING_THE_"BUCHENWALD"_NAZI_CONCENTRATION_CAMP,_AFTER_ITS_LIBERATION._IN_THE_BACKGROUND,_HIS_BROTHER,_NAFTALI_LAVIE._ישראD608-037.jpg
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=357s
+
+Eight-year-old Israel Meir Lau leaving the Buchenwald concentration camp after the liberation. He later became Chief Rabbi of Israel.
+
+This is Israel Meir Lau. He was not yet eight years old, one of the youngest. Years later, he became the Chief Rabbi of Israel.
+
+### BL-012: The American flag at half mast over Buchenwald
+- Date: 19 April 1945
+- Place: Buchenwald, near Weimar, Germany
+- People: not identified
+- Collection: Buchenwald in Color: The Liberation, April 1945 (Photos and Restored Film)
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-012-the-american-flag-flying-at-half-mast-in-buchenwald-thuringi.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-012-the-american-flag-flying-at-half-mast-in-buchenwald-thuringi.jpg
+- Original: United States Holocaust Memorial Museum, Photograph 23060 Buchenwald American Flag 23060.jpg https://commons.wikimedia.org/wiki/File:Buchenwald_American_Flag_23060.jpg
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=467s
+
+The American flag flying at half mast in Buchenwald, Thuringia, Germany.
+
+On the nineteenth of April, the American flag flew at half mast over Buchenwald, for President Roosevelt, who had died a week before.
+
+### BL-013: American soldiers of the 6th Armored Division at Buchenwald
+- Date: May 1945
+- Place: Buchenwald, near Weimar, Germany
+- People: not identified
+- Collection: Buchenwald in Color: The Liberation, April 1945 (Photos and Restored Film)
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-013-three-american-soldiers-from-the-6th-armored-division-pose-i.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-013-three-american-soldiers-from-the-6th-armored-division-pose-i.jpg
+- Original: United States Holocaust Memorial Museum, Photograph 73342 Buchenwald American Soldiers 73342.jpg https://commons.wikimedia.org/wiki/File:Buchenwald_American_Soldiers_73342.jpg
+
+Three American soldiers from the 6th Armored Division pose in front of a building in the Buchenwald concentration camp. Pictured in the center is Sgt. Ezra Underhill. Ezra Underhill was a sergeant with the 6th Armored Division of the United States Army. Correction--Ezra Underhill is standing on the
+
+### BL-014: Rabbi Herschel Schacter leads the Shavuot service at Buchenwald
+- Date: 18 May 1945
+- Place: Buchenwald, near Weimar, Germany
+- People: not identified
+- Collection: Buchenwald in Color: The Liberation, April 1945 (Photos and Restored Film)
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-014-american-chaplain-rabbi-hershel-schaecter-conducts-the-servi.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-014-american-chaplain-rabbi-hershel-schaecter-conducts-the-servi.jpg
+- Original: United States Holocaust Memorial Museum, Photograph 26278 Buchenwald Religious Services 26278.jpg https://commons.wikimedia.org/wiki/File:Buchenwald_Religious_Services_26278.jpg
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=489s
+
+American chaplain Rabbi Hershel Schaecter conducts the service of the first day of Shavuoth,for Buchenwald survivors shortly after liberation. Pictured in the first row wearing shorts is Robert Buechler, while the youth sitting in front of the lecturn, looking back at the camera, is Stefan Jakubowi
+
+In May, an American Army chaplain, Rabbi Herschel Schacter, held a Shavuot service for the Jewish survivors.
+
+### BL-015: "The German political prisoners welcome their American friends"
+- Date: April 1945
+- Place: Buchenwald, near Weimar, Germany
+- People: not identified
+- Collection: Buchenwald in Color: The Liberation, April 1945 (Photos and Restored Film)
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-015-buchenwald-the-sign-says-the-german-political-prisoners-welc.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-015-buchenwald-the-sign-says-the-german-political-prisoners-welc.jpg
+- Original: German Federal Archives (Bundesarchiv) Bundesarchiv Bild 146-1978-134-25A, Buchenwald, Konzentrationslager.jpg https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1978-134-25A,_Buchenwald,_Konzentrationslager.jpg
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=252s
+
+Buchenwald. The sign says "The German political prisoners welcome their American friends
+
+A banner went up. The German political prisoners welcome their American friends.
+
+### BL-016: A view of Buchenwald after the liberation
+- Date: 1945
+- Place: Buchenwald, near Weimar, Germany
+- People: not identified
+- Collection: Buchenwald in Color: The Liberation, April 1945 (Photos and Restored Film)
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-016-buchenwald-a-view-of-the-camp.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-016-buchenwald-a-view-of-the-camp.jpg
+- Original: German Federal Archives (Bundesarchiv) Bundesarchiv Bild 146-1988-001-27, Buchenwald, Konzentrationslager.jpg https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1988-001-27,_Buchenwald,_Konzentrationslager.jpg
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=90s
+
+Buchenwald. A view of the camp.
+
+It became one of the largest concentration camps inside Germany. More than a quarter of a million prisoners passed through its gate.
+
+### BL-017: Ilse Koch at the Buchenwald trial
+- Date: 1947
+- Place: Dachau, Germany
+- People: not identified
+- Collection: Buchenwald in Color: The Liberation, April 1945 (Photos and Restored Film)
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-017-ilse-koch-wife-of-karl-koch-who-was-commandant-of-the-concen.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-017-ilse-koch-wife-of-karl-koch-who-was-commandant-of-the-concen.jpg
+- Original: Stiftung Gedenkstätten Buchenwald und Mittelbau-Dora Ilse Koch.jpg https://commons.wikimedia.org/wiki/File:Ilse_Koch.jpg
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=144s
+
+Ilse Koch, wife of Karl Koch who was commandant of the concentration camp at Buchenwald
+
+Its first commandant, Karl Koch, and his wife Ilse became infamous for their cruelty. After the war, Ilse Koch was sentenced to life in prison.
+
+### BL-018: Liberated inmates talking to American soldiers
+- Date: 18 April 1945
+- Place: Buchenwald, near Weimar, Germany
+- People: not identified
+- Collection: Buchenwald in Color: The Liberation, April 1945 (Photos and Restored Film)
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-018-liberated-inmates-talking-to-american-soldiers.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-018-liberated-inmates-talking-to-american-soldiers.jpg
+- Original: Wikimedia Commons Liberated inmates talking to American soldiers.jpg https://commons.wikimedia.org/wiki/File:Liberated_inmates_talking_to_American_soldiers.jpg
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=547s
+
+Liberated inmates talking to American soldiers
+
+The soldiers who opened the gate never forgot what they saw. And the survivors made sure the world would not forget.
+
+### BL-019: Survivors of Buchenwald
+- Date: 1945
+- Place: Buchenwald, near Weimar, Germany
+- People: not identified
+- Collection: Buchenwald in Color: The Liberation, April 1945 (Photos and Restored Film)
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-019-survivors-of-buchenwald.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-019-survivors-of-buchenwald.jpg
+- Original: U.S. Army Signal Corps P31 SURVIVORS OF BUCHENWALD.jpg https://commons.wikimedia.org/wiki/File:P31_SURVIVORS_OF_BUCHENWALD.jpg
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=556s
+
+SURVIVORS OF BUCHENWALD
+
+These are the pictures of Buchenwald. These were the people. Every number was once a name.
+
+### BL-020: Colonel Hayden Sears with survivors of Ohrdruf
+- Date: April 1945
+- Place: Ohrdruf, Germany (subcamp of Buchenwald)
+- People: not identified
+- Collection: Buchenwald in Color: The Liberation, April 1945 (Photos and Restored Film)
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-020-colonel-hayden-sears-right-poses-with-a-group-of-survivors-i.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-020-colonel-hayden-sears-right-poses-with-a-group-of-survivors-i.jpg
+- Original: United States Holocaust Memorial Museum, Photograph 45049 Buchenwald Ohrdruf Survivors 45049.jpg https://commons.wikimedia.org/wiki/File:Buchenwald_Ohrdruf_Survivors_45049.jpg
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=181s
+
+Colonel Hayden Sears (right) poses with a group of survivors in the newly liberated Ohrdruf concentration camp.
+
+It was the first Nazi camp liberated by the United States Army. Colonel Hayden Sears posed with some of the survivors they found there.
+
+### BL-021: A survivor of Buchenwald shows his tattooed number
+- Date: April 1945
+- Place: Buchenwald, near Weimar, Germany
+- People: not identified
+- Collection: Buchenwald in Color: The Liberation, April 1945 (Photos and Restored Film)
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-021-a-survivor-of-the-buchenwald-concentration-camp-displays-his.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-021-a-survivor-of-the-buchenwald-concentration-camp-displays-his.jpg
+- Original: United States Holocaust Memorial Museum, Photograph 59963 Buchenwald Survivor Tattoo 59963.jpg https://commons.wikimedia.org/wiki/File:Buchenwald_Survivor_Tattoo_59963.jpg
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=286s
+
+A survivor of the Buchenwald concentration camp displays his tattooed arm. "During the Holocaust, concentration camp prisoners received tattoos only at one location, the Auschwitz concentration camp complex," not at Buchenwald or other concentration camps, according to the Holocaust Encyclopedia.
+
+This survivor showed the number on his arm. It came from Auschwitz. In January, thousands of prisoners had been marched from Auschwitz to Buchenwald.
+
+### BL-022: Portrait of four young survivors in Buchenwald concentration camp
+- Date: May 1945
+- Place: Buchenwald, near Weimar, Germany
+- People: not identified
+- Collection: Buchenwald in Color: The Liberation, April 1945 (Photos and Restored Film)
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-022-portrait-of-four-young-survivors-in-buchenwald-concentration.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-022-portrait-of-four-young-survivors-in-buchenwald-concentration.jpg
+- Original: United States Holocaust Memorial Museum, Photograph 04464 Buchenwald Survivors 04464.jpg https://commons.wikimedia.org/wiki/File:Buchenwald_Survivors_04464.jpg
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=369s
+
+Portrait of four young survivors in Buchenwald concentration camp.
+
+Among the older boys was a sixteen-year-old from Romania named Elie Wiesel. His father had died in Buchenwald in January.
+
+### BL-023: Survivors in the multi-tiered bunks of a Buchenwald barracks
+- Date: April 1945
+- Place: Buchenwald, near Weimar, Germany
+- People: not identified
+- Collection: Buchenwald in Color: The Liberation, April 1945 (Photos and Restored Film)
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-023-survivors-sit-in-multi-tiered-bunks-in-a-barracks-in-the-new.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-023-survivors-sit-in-multi-tiered-bunks-in-a-barracks-in-the-new.jpg
+- Original: United States Holocaust Memorial Museum, Photograph 04585 Buchenwald Survivors 04585.jpg https://commons.wikimedia.org/wiki/File:Buchenwald_Survivors_04585.jpg
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=267s
+
+Survivors sit in multi-tiered bunks in a barracks in the newly liberated Buchenwald concentration camp.
+
+In the barracks, the survivors lay on wooden bunks, stacked one above the other.
+
+### BL-024: Newly liberated inmates crowd into a barracks in Buchenwald
+- Date: 14 April 1945
+- Place: Buchenwald, near Weimar, Germany
+- People: not identified
+- Collection: Buchenwald in Color: The Liberation, April 1945 (Photos and Restored Film)
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-024-newly-liberated-inmates-crowd-into-a-barracks-in-buchenwald.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-024-newly-liberated-inmates-crowd-into-a-barracks-in-buchenwald.jpg
+- Original: United States Holocaust Memorial Museum, Photograph 09763 Buchenwald Survivors 09763.jpg https://commons.wikimedia.org/wiki/File:Buchenwald_Survivors_09763.jpg
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=274s
+
+Newly liberated inmates crowd into a barracks in Buchenwald. Original caption reads, "Photograph of a barracks in the German prison camp at Weimar, Germany, shows the crowded living conditions of the prisoners. The building, which would normally house 50 people, was occupied by about 350. The camp
+
+A barracks built for fifty men held about three hundred and fifty.
+
+### BL-025: Survivors eat soup given by the U.S. Army
+- Date: April 1945
+- Place: Buchenwald, near Weimar, Germany
+- People: not identified
+- Collection: Buchenwald in Color: The Liberation, April 1945 (Photos and Restored Film)
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-025-survivors-in-a-barracks-enjoy-bowls-of-soup-given-to-them-by.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-025-survivors-in-a-barracks-enjoy-bowls-of-soup-given-to-them-by.jpg
+- Original: United States Holocaust Memorial Museum, Photograph 12074 Buchenwald Survivors 12074.jpg https://commons.wikimedia.org/wiki/File:Buchenwald_Survivors_12074.jpg
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=279s
+
+Survivors in a barracks enjoy bowls of soup given to them by the U.S. Army after the liberation of the Buchenwald concentration camp.
+
+The soldiers brought soup. For many, it was the first real meal in months.
+
+### BL-026: Jewish children from Buchenwald on their way to Palestine
+- Date: 5 June 1945
+- Place: Buchenwald, near Weimar, Germany
+- People: not identified
+- Collection: Buchenwald in Color: The Liberation, April 1945 (Photos and Restored Film)
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-026-general-notes-use-war-and-conflict-number-1262-when-ordering.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-026-general-notes-use-war-and-conflict-number-1262-when-ordering.jpg
+- Original: U.S. National Archives and Records Administration These Jewish children are on their way to Palestine after having been released from the Buchenwald Concentration... - NARA - 531300.tif https://commons.wikimedia.org/wiki/File:These_Jewish_children_are_on_their_way_to_Palestine_after_having_been_released_from_the_Buchenwald_Concentration..._-_NARA_-_531300.tif
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=406s
+
+Jewish children, survivors of Buchenwald, on their way to Palestine, 5 June 1945.
+
+These Jewish children were on their way to Palestine.
+
+### BL-027: Young Buchenwald survivors on the ship Mataroa
+- Date: 1945
+- Place: The ship Mataroa, Haifa
+- People: not identified
+- Collection: Buchenwald in Color: The Liberation, April 1945 (Photos and Restored Film)
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-027-25133-25245.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-027-25133-25245.jpg
+- Original: Government Press Office (Israel), photograph by Zoltan Kluger על סיפון האונייה "מטארואה" - פליטים מבוכנוואלד משחקים דומינו-ZKlugerPhotos-00132qa-0907170685138bbf.jpg https://commons.wikimedia.org/wiki/File:על_סיפון_האונייה_"מטארואה"_-_פליטים_מבוכנוואלד_משחקים_דומינו-ZKlugerPhotos-00132qa-0907170685138bbf.jpg
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=411s
+
+Young refugees from Buchenwald on the deck of the ship Mataroa, arriving in Haifa in July 1945. Photograph by Zoltan Kluger.
+
+On the deck of the ship Mataroa, young refugees from Buchenwald played checkers. They were children again.
 

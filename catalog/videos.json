@@ -1,7 +1,51 @@
 [
- {"id": "7ZmEjyWNFks", "title": "Pictures of Auschwitz - 17 Real Photos That Show the Holocaust Like Never Before", "date": "2026-11-28", "duration": "PT11M24S", "description": "17 real photographs of Auschwitz in color: the arrivals of May 1944, the selection on the ramp, Allied aerial photos and the liberation in January 1945."},
- {"id": "6RboXS6ld_Q", "title": "Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color", "date": "2026-12-14", "duration": "PT11M16S", "description": "Part 1 of the Höcker Album series: the private photo album of the adjutant of the Auschwitz commandant, with Josef Mengele, Rudolf Höss and the SS at the Solahütte retreat, in color."},
- {"id": "TAFBzIv7pFc", "title": "The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2)", "date": "2026-12-15", "duration": "PT10M15S", "description": "Part 2 of the Höcker Album series: shooting practice, a hunting lodge, winter hunts and an SS funeral in the last winter of Auschwitz, in color."},
- {"id": "FRiUiwj_unI", "title": "The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine", "date": "2026-12-15", "duration": "PT9M19S", "description": "Part 3 of the Höcker Album series: the new SS hospital, the doctors of Auschwitz and the Jawischowitz coal mine where prisoners were forced to work, in color."},
- {"id": "UM0HfWSLtgU", "title": "Pictures of Auschwitz Taken by a Prisoner: The Story of Wilhelm Brasse (Prisoner 3444)", "date": "2026-12-14", "duration": "PT11M3S", "description": "The true story of Wilhelm Brasse, the prisoner forced to photograph Auschwitz, who refused to burn the photos and saved about 38,000 faces."}
+ {
+  "id": "7ZmEjyWNFks",
+  "title": "Pictures of Auschwitz - 17 Real Photos That Show the Holocaust Like Never Before",
+  "date": "2026-11-28",
+  "duration": "PT11M24S",
+  "description": "17 real photographs of Auschwitz in color: the arrivals of May 1944, the selection on the ramp, Allied aerial photos and the liberation in January 1945."
+ },
+ {
+  "id": "6RboXS6ld_Q",
+  "title": "Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color",
+  "date": "2026-12-14",
+  "duration": "PT11M16S",
+  "description": "Part 1 of the Höcker Album series: the private photo album of the adjutant of the Auschwitz commandant, with Josef Mengele, Rudolf Höss and the SS at the Solahütte retreat, in color."
+ },
+ {
+  "id": "TAFBzIv7pFc",
+  "title": "The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2)",
+  "date": "2026-12-15",
+  "duration": "PT10M15S",
+  "description": "Part 2 of the Höcker Album series: shooting practice, a hunting lodge, winter hunts and an SS funeral in the last winter of Auschwitz, in color."
+ },
+ {
+  "id": "FRiUiwj_unI",
+  "title": "The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine",
+  "date": "2026-12-15",
+  "duration": "PT9M19S",
+  "description": "Part 3 of the Höcker Album series: the new SS hospital, the doctors of Auschwitz and the Jawischowitz coal mine where prisoners were forced to work, in color."
+ },
+ {
+  "id": "UM0HfWSLtgU",
+  "title": "Pictures of Auschwitz Taken by a Prisoner: The Story of Wilhelm Brasse (Prisoner 3444)",
+  "date": "2026-12-14",
+  "duration": "PT11M3S",
+  "description": "The true story of Wilhelm Brasse, the prisoner forced to photograph Auschwitz, who refused to burn the photos and saved about 38,000 faces."
+ },
+ {
+  "id": "wuhDmUXllWY",
+  "title": "Pictures of Auschwitz - The Only Album of the Arrivals (1944) in Color",
+  "date": "2026-12-17",
+  "duration": "PT11M24S",
+  "description": "The Auschwitz Album in color: the only photographs of the arrival and selection of Hungarian Jews at Birkenau, May 1944."
+ },
+ {
+  "id": "smgrIJKPPWY",
+  "title": "Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color",
+  "date": "2026-12-17",
+  "duration": "PT9M57S",
+  "description": "The original 1945 U.S. Army film of the liberation of Buchenwald and Ohrdruf, restored and colorized frame by frame, with colorized photographs."
+ }
 ]

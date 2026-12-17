@@ -11,7 +11,7 @@ Fifty photographs from the Auschwitz Album, colorized: the only surviving photog
 - Lili Jacob donated the album to Yad Vashem in Jerusalem in 1980. It was used as evidence at the Frankfurt Auschwitz trial.
 
 ## Documentaries
-
+- [Pictures of Auschwitz - The Only Album of the Arrivals (1944) in Color](https://www.youtube.com/watch?v=wuhDmUXllWY)
 
 ## Photographs (50)
 
@@ -68,4 +68,4 @@ Fifty photographs from the Auschwitz Album, colorized: the only surviving photog
 | [![SS guard Stefan Baretzki with his stick on the ramp](../../thumbs/auschwitz-album/auschwitz-album-049-056-stefan-baretzki-at-the-judenrampe-auschwitz-album.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-049-056-stefan-baretzki-at-the-judenrampe-auschwitz-album.html) | **SS guard Stefan Baretzki with his stick on the ramp**<br>Summer 1944 · Auschwitz II-Birkenau, German-occupied Poland<br>Stefan Baretzki is the SS guard carrying a stick. He often used it to beat prisoners.<br>[Photo page](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-049-056-stefan-baretzki-at-the-judenrampe-auschwitz-album.html) · [Full resolution](../../images/auschwitz-album/auschwitz-album-049-056-stefan-baretzki-at-the-judenrampe-auschwitz-album.jpg) · [Original](https://commons.wikimedia.org/wiki/File:Stefan_Baretzki_at_the_Judenrampe_(Auschwitz_Album).jpg) |
 | [![SS guard Stefan Baretzki, portrait](../../thumbs/auschwitz-album/auschwitz-album-050-057-stefan-baretzki-head-and-shoulders.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-050-057-stefan-baretzki-head-and-shoulders.html) | **SS guard Stefan Baretzki, portrait**<br>Summer 1944 · Auschwitz II-Birkenau, German-occupied Poland<br>Stefan Baretzki is the SS guard carrying a stick. He often used it to beat prisoners.<br>[Photo page](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-album-050-057-stefan-baretzki-head-and-shoulders.html) · [Full resolution](../../images/auschwitz-album/auschwitz-album-050-057-stefan-baretzki-head-and-shoulders.jpg) · [Original](https://commons.wikimedia.org/wiki/File:Stefan_Baretzki_head_and_shoulders.jpg) |
 
-Colorization is an interpretation made with AI assistance and may not be historically exact. Credits and rights: [rights](../../RIGHTS.md).
+Colorization is an interpretation and may not be historically exact. Credits and rights: [rights](../../RIGHTS.md).
