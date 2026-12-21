@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/og-image.jpg" alt="WW2 in Color: colorized Holocaust photographs by Before the Number" width="100%"></p>
 
-# WW2 in Color: 486 Real Holocaust and World War II Photographs, Colorized
+# WW2 in Color: 532 Real Holocaust and World War II Photographs, Colorized
 
 **An open archive of colorized photographs and restored films of the Holocaust and World War II, with the real story behind every picture.**
 
@@ -10,7 +10,7 @@ Created by **[Before the Number](https://www.youtube.com/@beforethenumber)** —
 [![Books on Amazon](https://img.shields.io/badge/Amazon-Before%20the%20Number%20books-orange?style=for-the-badge&logo=amazon)](https://www.amazon.com/dp/B0HQ2Q64ZP)
 [![Website](https://img.shields.io/badge/Browse-the%20archive%20website-black?style=for-the-badge)](https://superaplicativos.github.io/ww2-colorized-photos/)
 
-| 486 colorized photos | 13 collections | 15 documentaries | 6 books |
+| 532 colorized photos | 14 collections | 16 documentaries | 6 books |
 |:---:|:---:|:---:|:---:|
 
 ## Watch the documentaries
@@ -30,6 +30,7 @@ Created by **[Before the Number](https://www.youtube.com/@beforethenumber)** —
 - ▶ **[Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color](https://www.youtube.com/watch?v=Uq4yVoTqzEA)** — Allied aerial photographs of Auschwitz-Birkenau from 1944, re-examined by CIA analysts in 1978 and restored in color.
 - ▶ **[Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color](https://www.youtube.com/watch?v=BsSqbmV3qtc)** — In January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow, told through real photographs restored in color.
 - ▶ **[Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color](https://www.youtube.com/watch?v=lo_CwyZzzrU)** — Seven mysteries of Auschwitz that history still cannot explain, told through real photographs restored in color.
+- ▶ **[Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color](https://www.youtube.com/watch?v=yx3I7TDHpIA)** — On 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum, told through real photographs restored in color.
 
 ## Collections
 
@@ -243,6 +244,23 @@ Seven questions Auschwitz still cannot answer — Heinrich Müller, Raoul Wallen
 
 **[See all 43 photos →](collections/auschwitz-seven-mysteries/README.md)** · [Website version](https://superaplicativos.github.io/ww2-colorized-photos/collections/auschwitz-seven-mysteries/index.html)
 
+### [Auschwitz: The Sonderkommando Revolt in Color](collections/auschwitz-sonderkommando-revolt/README.md)
+
+Forty-six real photographs, colorized and restored, telling the story of the only armed prisoner revolt in the history of Auschwitz: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with explosives smuggled spoonful by spoonful by four young women — Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. The collection shows Roza Robota, the Yad Vashem memorial to the four women, the ruins of Crematoria IV and V, the Kanada warehouses, aerial photographs from August 1944 and modern memorial views. No photograph of the revolt itself is known; modern views are labeled as today.
+
+- On 7 October 1944 the Sonderkommando of Crematorium IV attacked the SS; the crematorium was set on fire and never used again.
+- Ala Gertner, Regina Safirsztajn and Ester Wajcblum stole gunpowder at the Weichsel-Union-Metallwerke munitions factory; Roza Robota delivered it to the Sonderkommando.
+- About 451 Sonderkommando prisoners and three SS men were killed that day.
+- The four women were tortured in Block 11, refused to name the others, and were hanged in early January 1945 — sources differ on 5 or 6 January — three weeks before liberation.
+
+|   |   |   |   |
+|---|---|---|---|
+| [![Roza Robota (1921-1945)](thumbs/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-001-001-roza-robota-1921-1945-jpg.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-001-001-roza-robota-1921-1945-jpg.html)<br><sub>Roza Robota (1921-1945)</sub> | [![Memorial to the four heroines of Auschwitz at Yad Vashem](thumbs/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-002-002-4heroins-auschwitz-sculpture-yv2-jpg.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-002-002-4heroins-auschwitz-sculpture-yv2-jpg.html)<br><sub>Memorial to the four heroines of Auschwitz at Yad Vashem</sub> | [![Memorial to the four heroines of Auschwitz at Yad Vashem](thumbs/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-003-003-4heroins-auschwitz-sculpture-yv3-jpg.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-003-003-4heroins-auschwitz-sculpture-yv3-jpg.html)<br><sub>Memorial to the four heroines of Auschwitz at Yad Vashem</sub> | [![Memorial to the four heroines of Auschwitz at Yad Vashem](thumbs/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-004-004-4heroins-auschwitz-sculpture-yv4-jpg.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-004-004-4heroins-auschwitz-sculpture-yv4-jpg.html)<br><sub>Memorial to the four heroines of Auschwitz at Yad Vashem</sub> |
+| [![Auschwitz Birkenau Krematorium IV - 01](thumbs/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-005-005-auschwitz-birkenau-krematorium-iv-01-jpg.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-005-005-auschwitz-birkenau-krematorium-iv-01-jpg.html)<br><sub>Auschwitz Birkenau Krematorium IV - 01</sub> | [![Auschwitz Birkenau Krematorium IV - 02](thumbs/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-006-006-auschwitz-birkenau-krematorium-iv-02-jpg.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-006-006-auschwitz-birkenau-krematorium-iv-02-jpg.html)<br><sub>Auschwitz Birkenau Krematorium IV - 02</sub> | [![Auschwitz Birkenau Krematorium IV - 04](thumbs/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-007-007-auschwitz-birkenau-krematorium-iv-04-jpg.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-007-007-auschwitz-birkenau-krematorium-iv-04-jpg.html)<br><sub>Auschwitz Birkenau Krematorium IV - 04</sub> | [![Auschwitz Birkenau Krematorium IV - 05](thumbs/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-008-008-auschwitz-birkenau-krematorium-iv-05-jpg.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-008-008-auschwitz-birkenau-krematorium-iv-05-jpg.html)<br><sub>Auschwitz Birkenau Krematorium IV - 05</sub> |
+| [![Auschwitz Birkenau Krematorium IV - 06](thumbs/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-009-009-auschwitz-birkenau-krematorium-iv-06-jpg.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-009-009-auschwitz-birkenau-krematorium-iv-06-jpg.html)<br><sub>Auschwitz Birkenau Krematorium IV - 06</sub> | [![Auschwitz II-Birkenau - Death Camp - Ruins of Crematorium IV Where Sonderkommando Uprising Occurred - Oswiecim - Poland](thumbs/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-010-010-auschwitz-ii-birkenau-death-camp-ruins-of-crematorium-iv.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-010-010-auschwitz-ii-birkenau-death-camp-ruins-of-crematorium-iv.html)<br><sub>Auschwitz II-Birkenau - Death Camp - Ruins of Crematorium IV Where Son</sub> | [![Crematorium IV Auschwitz II (Birkenau) in 2024](thumbs/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-011-011-crematorium-iv-auschwitz-ii-birkenau-in-2024-jpg.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-011-011-crematorium-iv-auschwitz-ii-birkenau-in-2024-jpg.html)<br><sub>Crematorium IV Auschwitz II (Birkenau) in 2024</sub> | [![Crematorium IV](thumbs/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-012-012-crematorium-iv-jpg.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-012-012-crematorium-iv-jpg.html)<br><sub>Crematorium IV</sub> |
+
+**[See all 46 photos →](collections/auschwitz-sonderkommando-revolt/README.md)** · [Website version](https://superaplicativos.github.io/ww2-colorized-photos/collections/auschwitz-sonderkommando-revolt/index.html)
+
 ## The Before the Number books
 
 True stories of Auschwitz prisoners, told in the first person, each named after a prisoner number:
@@ -260,7 +278,7 @@ Available on Amazon: [English (amazon.com)](https://www.amazon.com/dp/B0HQ2Q64ZP
 ## Frequently asked questions
 
 **What is the Before the Number colorized photo archive?**  
-It is an open online archive of 486 historical photographs of the Holocaust and World War II, restored and colorized by the YouTube channel Before the Number. Every photograph has its date, place, people identified, original archive source and the story behind it.
+It is an open online archive of 532 historical photographs of the Holocaust and World War II, restored and colorized by the YouTube channel Before the Number. Every photograph has its date, place, people identified, original archive source and the story behind it.
 
 **Are these photographs real?**  
 Yes. Every image starts from a real historical photograph held by an archive such as the United States Holocaust Memorial Museum or Yad Vashem. Only the color was added. Because colorization is an interpretation, colors and some small details may not be exact; the original record is linked on each page.

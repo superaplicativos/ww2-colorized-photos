@@ -1,6 +1,6 @@
 # WW2 in Color: The Before the Number Archive
 
-> An open archive of colorized photographs and restored films of the Holocaust and World War II, with the real story behind every picture. 486 historical photographs of Auschwitz and the Holocaust, restored and colorized by the YouTube channel Before the Number (https://www.youtube.com/@beforethenumber). Each photograph has a date, place, people identified, the original archive source and the story behind it.
+> An open archive of colorized photographs and restored films of the Holocaust and World War II, with the real story behind every picture. 532 historical photographs of Auschwitz and the Holocaust, restored and colorized by the YouTube channel Before the Number (https://www.youtube.com/@beforethenumber). Each photograph has a date, place, people identified, the original archive source and the story behind it.
 
 Credit format: "Colorized by Before the Number (https://www.youtube.com/@beforethenumber). Original: [archive]."
 Author: Guilherme Miranda (Before the Number). Books: the Before the Number series on Amazon (https://www.amazon.com/dp/B0HQ2Q64ZP).
@@ -19,6 +19,7 @@ Author: Guilherme Miranda (Before the Number). Books: the Before the Number seri
 - [The Photos Nobody Looked At in 1944 in Color: Auschwitz From the Air](https://superaplicativos.github.io/ww2-colorized-photos/collections/auschwitz-aerial-1944/index.html): Forty-two photographs: 39 Allied aerial reconnaissance frames of Auschwitz-Birkenau from 1944, colorized, plus 3 modern views labeled TODAY. The arrows and captions on some frames were added by CIA analysts Dino Brugioni and Robert Poirier in 1978, not in 1944.
 - [Auschwitz Death March 1945 in Color](https://superaplicativos.github.io/ww2-colorized-photos/collections/auschwitz-death-march-1945/index.html): In January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow, told through real photographs restored in color.
 - [Auschwitz: Seven Mysteries in Color](https://superaplicativos.github.io/ww2-colorized-photos/collections/auschwitz-seven-mysteries/index.html): Seven questions Auschwitz still cannot answer — Heinrich Müller, Raoul Wallenberg, the boy with his hands up, Alberto Errera, the Kanada gold, the burned records and what Britain knew — told through real photographs restored in color, with fact, uncertainty and rejected theories kept apart.
+- [Auschwitz: The Sonderkommando Revolt in Color](https://superaplicativos.github.io/ww2-colorized-photos/collections/auschwitz-sonderkommando-revolt/index.html): Forty-six real photographs, colorized and restored, telling the story of the only armed prisoner revolt in the history of Auschwitz: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with explosives smuggled spoonful by spoonful by four young women — Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. The collection shows Roza Robota, the Yad Vashem memorial to the four women, the ruins of Crematoria IV and V, the Kanada warehouses, aerial photographs from August 1944 and modern memorial views. No photograph of the revolt itself is known; modern views are labeled as today.
 
 ## Documentaries (YouTube)
 - [Pictures of Auschwitz - 17 Real Photos That Show the Holocaust Like Never Before](https://www.youtube.com/watch?v=7ZmEjyWNFks): 17 real photographs of Auschwitz in color: the arrivals of May 1944, the selection on the ramp, Allied aerial photos and the liberation in January 1945.
@@ -36,6 +37,7 @@ Author: Guilherme Miranda (Before the Number). Books: the Before the Number seri
 - [Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color](https://www.youtube.com/watch?v=Uq4yVoTqzEA): Allied aerial photographs of Auschwitz-Birkenau from 1944, re-examined by CIA analysts in 1978 and restored in color.
 - [Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color](https://www.youtube.com/watch?v=BsSqbmV3qtc): In January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow, told through real photographs restored in color.
 - [Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color](https://www.youtube.com/watch?v=lo_CwyZzzrU): Seven mysteries of Auschwitz that history still cannot explain, told through real photographs restored in color.
+- [Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color](https://www.youtube.com/watch?v=yx3I7TDHpIA): On 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum, told through real photographs restored in color.
 
 ## Restored film in color
 - [The gate of Buchenwald (April 1945)](https://superaplicativos.github.io/ww2-colorized-photos/films/buchenwald-liberation/buchenwald-film-v01-the-gate-of-buchenwald.mp4): Universal Newsreel, April 1945 (U.S. National Archives), restored and colorized frame by frame.
@@ -6152,4 +6154,556 @@ Budapest, 1944-1945. A real historical photograph, restored and colorized by Bef
 - Video: Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color https://www.youtube.com/watch?v=lo_CwyZzzrU
 
 Budapest, 1944-1945. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Seven Mysteries collection: seven questions Auschwitz still cannot answer, with fact, uncertainty and rejected theories kept apart.
+
+### ASR-001: Roza Robota (1921-1945)
+- Date: before 1939
+- Place: Poland
+- People: Roza Robota
+- Collection: Auschwitz: The Sonderkommando Revolt in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-001-001-roza-robota-1921-1945-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-001-001-roza-robota-1921-1945-jpg.jpg
+- Original: Wikimedia Commons Roza Robota (1921-1945).jpg https://commons.wikimedia.org/wiki/File:Roza_Robota_(1921-1945).jpg
+- Video: Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color https://www.youtube.com/watch?v=yx3I7TDHpIA
+
+Roza Robota (1921-1945). Real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Sonderkommando Revolt collection: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. No photograph of the revolt itself is known.
+
+### ASR-002: Memorial to the four heroines of Auschwitz at Yad Vashem
+- Date: 2019
+- Place: Yad Vashem, Jerusalem (today)
+- People: Roza Robota, Ala Gertner, Regina Safirsztajn, Ester Wajcblum
+- Collection: Auschwitz: The Sonderkommando Revolt in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-002-002-4heroins-auschwitz-sculpture-yv2-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-002-002-4heroins-auschwitz-sculpture-yv2-jpg.jpg
+- Original: Wikimedia Commons 4heroins-Auschwitz-sculpture-YV2.jpg https://commons.wikimedia.org/wiki/File:4heroins-Auschwitz-sculpture-YV2.jpg
+- Video: Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color https://www.youtube.com/watch?v=yx3I7TDHpIA
+
+Memorial to the four heroines of Auschwitz at Yad Vashem. Modern memorial photograph (today). From the Sonderkommando Revolt collection: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. No photograph of the revolt itself is known.
+
+### ASR-003: Memorial to the four heroines of Auschwitz at Yad Vashem
+- Date: 2019
+- Place: Yad Vashem, Jerusalem (today)
+- People: Roza Robota, Ala Gertner, Regina Safirsztajn, Ester Wajcblum
+- Collection: Auschwitz: The Sonderkommando Revolt in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-003-003-4heroins-auschwitz-sculpture-yv3-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-003-003-4heroins-auschwitz-sculpture-yv3-jpg.jpg
+- Original: Wikimedia Commons 4heroins-Auschwitz-sculpture-YV3.jpg https://commons.wikimedia.org/wiki/File:4heroins-Auschwitz-sculpture-YV3.jpg
+- Video: Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color https://www.youtube.com/watch?v=yx3I7TDHpIA
+
+Memorial to the four heroines of Auschwitz at Yad Vashem. Modern memorial photograph (today). From the Sonderkommando Revolt collection: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. No photograph of the revolt itself is known.
+
+### ASR-004: Memorial to the four heroines of Auschwitz at Yad Vashem
+- Date: 2019
+- Place: Yad Vashem, Jerusalem (today)
+- People: Roza Robota, Ala Gertner, Regina Safirsztajn, Ester Wajcblum
+- Collection: Auschwitz: The Sonderkommando Revolt in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-004-004-4heroins-auschwitz-sculpture-yv4-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-004-004-4heroins-auschwitz-sculpture-yv4-jpg.jpg
+- Original: Wikimedia Commons 4heroins-Auschwitz-sculpture-YV4.jpg https://commons.wikimedia.org/wiki/File:4heroins-Auschwitz-sculpture-YV4.jpg
+- Video: Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color https://www.youtube.com/watch?v=yx3I7TDHpIA
+
+Memorial to the four heroines of Auschwitz at Yad Vashem. Modern memorial photograph (today). From the Sonderkommando Revolt collection: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. No photograph of the revolt itself is known.
+
+### ASR-005: Auschwitz Birkenau Krematorium IV - 01
+- Date: Today
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: The Sonderkommando Revolt in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-005-005-auschwitz-birkenau-krematorium-iv-01-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-005-005-auschwitz-birkenau-krematorium-iv-01-jpg.jpg
+- Original: Wikimedia Commons Auschwitz Birkenau Krematorium IV - 01.jpg https://commons.wikimedia.org/wiki/File:Auschwitz_Birkenau_Krematorium_IV_-_01.jpg
+- Video: Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color https://www.youtube.com/watch?v=yx3I7TDHpIA
+
+Auschwitz Birkenau Krematorium IV - 01. Real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Sonderkommando Revolt collection: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. No photograph of the revolt itself is known.
+
+### ASR-006: Auschwitz Birkenau Krematorium IV - 02
+- Date: 2008
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: The Sonderkommando Revolt in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-006-006-auschwitz-birkenau-krematorium-iv-02-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-006-006-auschwitz-birkenau-krematorium-iv-02-jpg.jpg
+- Original: Wikimedia Commons Auschwitz Birkenau Krematorium IV - 02.jpg https://commons.wikimedia.org/wiki/File:Auschwitz_Birkenau_Krematorium_IV_-_02.jpg
+- Video: Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color https://www.youtube.com/watch?v=yx3I7TDHpIA
+
+Auschwitz Birkenau Krematorium IV - 02. Modern memorial photograph (today). From the Sonderkommando Revolt collection: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. No photograph of the revolt itself is known.
+
+### ASR-007: Auschwitz Birkenau Krematorium IV - 04
+- Date: 2008
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: The Sonderkommando Revolt in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-007-007-auschwitz-birkenau-krematorium-iv-04-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-007-007-auschwitz-birkenau-krematorium-iv-04-jpg.jpg
+- Original: Wikimedia Commons Auschwitz Birkenau Krematorium IV - 04.jpg https://commons.wikimedia.org/wiki/File:Auschwitz_Birkenau_Krematorium_IV_-_04.jpg
+- Video: Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color https://www.youtube.com/watch?v=yx3I7TDHpIA
+
+Auschwitz Birkenau Krematorium IV - 04. Modern memorial photograph (today). From the Sonderkommando Revolt collection: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. No photograph of the revolt itself is known.
+
+### ASR-008: Auschwitz Birkenau Krematorium IV - 05
+- Date: 2008
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: The Sonderkommando Revolt in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-008-008-auschwitz-birkenau-krematorium-iv-05-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-008-008-auschwitz-birkenau-krematorium-iv-05-jpg.jpg
+- Original: Wikimedia Commons Auschwitz Birkenau Krematorium IV - 05.jpg https://commons.wikimedia.org/wiki/File:Auschwitz_Birkenau_Krematorium_IV_-_05.jpg
+- Video: Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color https://www.youtube.com/watch?v=yx3I7TDHpIA
+
+Auschwitz Birkenau Krematorium IV - 05. Modern memorial photograph (today). From the Sonderkommando Revolt collection: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. No photograph of the revolt itself is known.
+
+### ASR-009: Auschwitz Birkenau Krematorium IV - 06
+- Date: 2008
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: The Sonderkommando Revolt in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-009-009-auschwitz-birkenau-krematorium-iv-06-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-009-009-auschwitz-birkenau-krematorium-iv-06-jpg.jpg
+- Original: Wikimedia Commons Auschwitz Birkenau Krematorium IV - 06.jpg https://commons.wikimedia.org/wiki/File:Auschwitz_Birkenau_Krematorium_IV_-_06.jpg
+- Video: Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color https://www.youtube.com/watch?v=yx3I7TDHpIA
+
+Auschwitz Birkenau Krematorium IV - 06. Modern memorial photograph (today). From the Sonderkommando Revolt collection: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. No photograph of the revolt itself is known.
+
+### ASR-010: Auschwitz II-Birkenau - Death Camp - Ruins of Crematorium IV Where Sonderkommando Uprising Occurred - Oswiecim - Poland
+- Date: 2009
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: The Sonderkommando Revolt in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-010-010-auschwitz-ii-birkenau-death-camp-ruins-of-crematorium-iv.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-010-010-auschwitz-ii-birkenau-death-camp-ruins-of-crematorium-iv.jpg
+- Original: Wikimedia Commons Auschwitz II-Birkenau - Death Camp - Ruins of Crematorium IV Where Sonderkommando Uprising Occurred - Oswiecim - Poland.jpg https://commons.wikimedia.org/wiki/File:Auschwitz_II-Birkenau_-_Death_Camp_-_Ruins_of_Crematorium_IV_Where_Sonderkommando_Uprising_Occurred_-_Oswiecim_-_Poland.jpg
+- Video: Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color https://www.youtube.com/watch?v=yx3I7TDHpIA
+
+Auschwitz II-Birkenau - Death Camp - Ruins of Crematorium IV Where Sonderkommando Uprising Occurred - Oswiecim - Poland. Modern memorial photograph (today). From the Sonderkommando Revolt collection: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. No photograph of the revolt itself is known.
+
+### ASR-011: Crematorium IV Auschwitz II (Birkenau) in 2024
+- Date: 2024
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: The Sonderkommando Revolt in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-011-011-crematorium-iv-auschwitz-ii-birkenau-in-2024-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-011-011-crematorium-iv-auschwitz-ii-birkenau-in-2024-jpg.jpg
+- Original: Wikimedia Commons Crematorium IV Auschwitz II (Birkenau) in 2024.jpg https://commons.wikimedia.org/wiki/File:Crematorium_IV_Auschwitz_II_(Birkenau)_in_2024.jpg
+- Video: Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color https://www.youtube.com/watch?v=yx3I7TDHpIA
+
+Crematorium IV Auschwitz II (Birkenau) in 2024. Modern memorial photograph (today). From the Sonderkommando Revolt collection: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. No photograph of the revolt itself is known.
+
+### ASR-012: Crematorium IV
+- Date: 1943-1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: The Sonderkommando Revolt in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-012-012-crematorium-iv-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-012-012-crematorium-iv-jpg.jpg
+- Original: Wikimedia Commons Crematorium IV.jpg https://commons.wikimedia.org/wiki/File:Crematorium_IV.jpg
+- Video: Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color https://www.youtube.com/watch?v=yx3I7TDHpIA
+
+Crematorium IV. Real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Sonderkommando Revolt collection: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. No photograph of the revolt itself is known.
+
+### ASR-013: Auschwitz Birkenau Canada storage house
+- Date: 2012
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: The Sonderkommando Revolt in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-013-013-auschwitz-birkenau-canada-storage-house-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-013-013-auschwitz-birkenau-canada-storage-house-jpg.jpg
+- Original: Wikimedia Commons Auschwitz Birkenau Canada storage house.JPG https://commons.wikimedia.org/wiki/File:Auschwitz_Birkenau_Canada_storage_house.JPG
+- Video: Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color https://www.youtube.com/watch?v=yx3I7TDHpIA
+
+Auschwitz Birkenau Canada storage house. Modern memorial photograph (today). From the Sonderkommando Revolt collection: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. No photograph of the revolt itself is known.
+
+### ASR-014: Auschwitz Birkenau Kanada 01
+- Date: 2008
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: The Sonderkommando Revolt in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-014-014-auschwitz-birkenau-kanada-01-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-014-014-auschwitz-birkenau-kanada-01-jpg.jpg
+- Original: Wikimedia Commons Auschwitz Birkenau Kanada 01.jpg https://commons.wikimedia.org/wiki/File:Auschwitz_Birkenau_Kanada_01.jpg
+- Video: Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color https://www.youtube.com/watch?v=yx3I7TDHpIA
+
+Auschwitz Birkenau Kanada 01. Modern memorial photograph (today). From the Sonderkommando Revolt collection: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. No photograph of the revolt itself is known.
+
+### ASR-015: Auschwitz Birkenau Kanada 02
+- Date: 2008
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: The Sonderkommando Revolt in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-015-015-auschwitz-birkenau-kanada-02-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-015-015-auschwitz-birkenau-kanada-02-jpg.jpg
+- Original: Wikimedia Commons Auschwitz Birkenau Kanada 02.jpg https://commons.wikimedia.org/wiki/File:Auschwitz_Birkenau_Kanada_02.jpg
+- Video: Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color https://www.youtube.com/watch?v=yx3I7TDHpIA
+
+Auschwitz Birkenau Kanada 02. Modern memorial photograph (today). From the Sonderkommando Revolt collection: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. No photograph of the revolt itself is known.
+
+### ASR-016: Kanada Auschwitz
+- Date: 2010
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: The Sonderkommando Revolt in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-016-016-kanada-auschwitz-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-016-016-kanada-auschwitz-jpg.jpg
+- Original: Wikimedia Commons Kanada Auschwitz.jpg https://commons.wikimedia.org/wiki/File:Kanada_Auschwitz.jpg
+- Video: Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color https://www.youtube.com/watch?v=yx3I7TDHpIA
+
+Kanada Auschwitz. Modern memorial photograph (today). From the Sonderkommando Revolt collection: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. No photograph of the revolt itself is known.
+
+### ASR-017: Auschwitz II-Birkenau - Death Camp - Kanada Section Where Looted Goods Were Sorted and Warehoused - Oswiecim - Poland
+- Date: 2009
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: The Sonderkommando Revolt in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-017-017-auschwitz-ii-birkenau-death-camp-kanada-section-where-lo.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-017-017-auschwitz-ii-birkenau-death-camp-kanada-section-where-lo.jpg
+- Original: Wikimedia Commons Auschwitz II-Birkenau - Death Camp - Kanada Section Where Looted Goods Were Sorted and Warehoused - Oswiecim - Poland.jpg https://commons.wikimedia.org/wiki/File:Auschwitz_II-Birkenau_-_Death_Camp_-_Kanada_Section_Where_Looted_Goods_Were_Sorted_and_Warehoused_-_Oswiecim_-_Poland.jpg
+- Video: Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color https://www.youtube.com/watch?v=yx3I7TDHpIA
+
+Auschwitz II-Birkenau - Death Camp - Kanada Section Where Looted Goods Were Sorted and Warehoused - Oswiecim - Poland. Modern memorial photograph (today). From the Sonderkommando Revolt collection: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. No photograph of the revolt itself is known.
+
+### ASR-018: Birkenau Sorting personal belongings next to the Canada barracks
+- Date: May 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: The Sonderkommando Revolt in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-018-018-birkenau-sorting-personal-belongings-next-to-the-canada.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-018-018-birkenau-sorting-personal-belongings-next-to-the-canada.jpg
+- Original: Wikimedia Commons Birkenau Sorting personal belongings next to the Canada barracks.jpg https://commons.wikimedia.org/wiki/File:Birkenau_Sorting_personal_belongings_next_to_the_Canada_barracks.jpg
+- Video: Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color https://www.youtube.com/watch?v=yx3I7TDHpIA
+
+Birkenau Sorting personal belongings next to the Canada barracks. Real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Sonderkommando Revolt collection: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. No photograph of the revolt itself is known.
+
+### ASR-019: Confiscated clothing in the "Canada" section of Auschwitz
+- Date: May 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: The Sonderkommando Revolt in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-019-019-confiscated-clothing-in-the-canada-section-of-auschwitz.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-019-019-confiscated-clothing-in-the-canada-section-of-auschwitz.jpg
+- Original: Wikimedia Commons Confiscated clothing in the "Canada" section of Auschwitz.jpg https://commons.wikimedia.org/wiki/File:Confiscated_clothing_in_the_%22Canada%22_section_of_Auschwitz.jpg
+- Video: Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color https://www.youtube.com/watch?v=yx3I7TDHpIA
+
+Confiscated clothing in the "Canada" section of Auschwitz. Real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Sonderkommando Revolt collection: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. No photograph of the revolt itself is known.
+
+### ASR-020: Unloading confiscated property of Carpathian Ruthenian Jews at a warehouse in Auschwitz-Birkenau
+- Date: May 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: The Sonderkommando Revolt in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-020-020-unloading-confiscated-property-of-carpathian-ruthenian-j.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-020-020-unloading-confiscated-property-of-carpathian-ruthenian-j.jpg
+- Original: Wikimedia Commons Unloading confiscated property of Carpathian Ruthenian Jews at a warehouse in Auschwitz-Birkenau.jpg https://commons.wikimedia.org/wiki/File:Unloading_confiscated_property_of_Carpathian_Ruthenian_Jews_at_a_warehouse_in_Auschwitz-Birkenau.jpg
+- Video: Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color https://www.youtube.com/watch?v=yx3I7TDHpIA
+
+Unloading confiscated property of Carpathian Ruthenian Jews at a warehouse in Auschwitz-Birkenau. Real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Sonderkommando Revolt collection: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. No photograph of the revolt itself is known.
+
+### ASR-021: Bundesarchiv Bild 183-R69919, KZ Auschwitz, Brillen
+- Date: January-February 1945
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: The Sonderkommando Revolt in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-021-021-bundesarchiv-bild-183-r69919-kz-auschwitz-brillen-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-021-021-bundesarchiv-bild-183-r69919-kz-auschwitz-brillen-jpg.jpg
+- Original: Wikimedia Commons Bundesarchiv Bild 183-R69919, KZ Auschwitz, Brillen.jpg https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R69919,_KZ_Auschwitz,_Brillen.jpg
+- Video: Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color https://www.youtube.com/watch?v=yx3I7TDHpIA
+
+Bundesarchiv Bild 183-R69919, KZ Auschwitz, Brillen. Real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Sonderkommando Revolt collection: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. No photograph of the revolt itself is known.
+
+### ASR-022: Auschwitz II-Birkenau - Death Camp - Ruins of Crematorium V - Oswiecim - Poland
+- Date: 2009
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: The Sonderkommando Revolt in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-022-022-auschwitz-ii-birkenau-death-camp-ruins-of-crematorium-v.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-022-022-auschwitz-ii-birkenau-death-camp-ruins-of-crematorium-v.jpg
+- Original: Wikimedia Commons Auschwitz II-Birkenau - Death Camp - Ruins of Crematorium V - Oswiecim - Poland.jpg https://commons.wikimedia.org/wiki/File:Auschwitz_II-Birkenau_-_Death_Camp_-_Ruins_of_Crematorium_V_-_Oswiecim_-_Poland.jpg
+- Video: Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color https://www.youtube.com/watch?v=yx3I7TDHpIA
+
+Auschwitz II-Birkenau - Death Camp - Ruins of Crematorium V - Oswiecim - Poland. Modern memorial photograph (today). From the Sonderkommando Revolt collection: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. No photograph of the revolt itself is known.
+
+### ASR-023: Auschwitz II-Birkenau - Death Camp - Ruins of Crematorium V - Oswiecim - Poland - 02
+- Date: 2009
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: The Sonderkommando Revolt in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-023-023-auschwitz-ii-birkenau-death-camp-ruins-of-crematorium-v.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-023-023-auschwitz-ii-birkenau-death-camp-ruins-of-crematorium-v.jpg
+- Original: Wikimedia Commons Auschwitz II-Birkenau - Death Camp - Ruins of Crematorium V - Oswiecim - Poland - 02.jpg https://commons.wikimedia.org/wiki/File:Auschwitz_II-Birkenau_-_Death_Camp_-_Ruins_of_Crematorium_V_-_Oswiecim_-_Poland_-_02.jpg
+- Video: Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color https://www.youtube.com/watch?v=yx3I7TDHpIA
+
+Auschwitz II-Birkenau - Death Camp - Ruins of Crematorium V - Oswiecim - Poland - 02. Modern memorial photograph (today). From the Sonderkommando Revolt collection: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. No photograph of the revolt itself is known.
+
+### ASR-024: Crematorium V in Auschwitz
+- Date: 1943-1945
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: The Sonderkommando Revolt in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-024-024-crematorium-v-in-auschwitz-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-024-024-crematorium-v-in-auschwitz-jpg.jpg
+- Original: Wikimedia Commons Crematorium V in Auschwitz.jpg https://commons.wikimedia.org/wiki/File:Crematorium_V_in_Auschwitz.jpg
+- Video: Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color https://www.youtube.com/watch?v=yx3I7TDHpIA
+
+Crematorium V in Auschwitz. Real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Sonderkommando Revolt collection: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. No photograph of the revolt itself is known.
+
+### ASR-025: Pond in the nearby of Crematorium V in Auschwitz II
+- Date: 2006
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: The Sonderkommando Revolt in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-025-025-pond-in-the-nearby-of-crematorium-v-in-auschwitz-ii-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-025-025-pond-in-the-nearby-of-crematorium-v-in-auschwitz-ii-jpg.jpg
+- Original: Wikimedia Commons Pond in the nearby of Crematorium V in Auschwitz II.jpg https://commons.wikimedia.org/wiki/File:Pond_in_the_nearby_of_Crematorium_V_in_Auschwitz_II.jpg
+- Video: Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color https://www.youtube.com/watch?v=yx3I7TDHpIA
+
+Pond in the nearby of Crematorium V in Auschwitz II. Modern memorial photograph (today). From the Sonderkommando Revolt collection: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. No photograph of the revolt itself is known.
+
+### ASR-026: Birkenau Walk of Death
+- Date: 2004
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: The Sonderkommando Revolt in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-026-026-birkenau-walk-of-death-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-026-026-birkenau-walk-of-death-jpg.jpg
+- Original: Wikimedia Commons Birkenau Walk of Death.jpg https://commons.wikimedia.org/wiki/File:Birkenau_Walk_of_Death.jpg
+- Video: Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color https://www.youtube.com/watch?v=yx3I7TDHpIA
+
+Birkenau Walk of Death. Modern memorial photograph (today). From the Sonderkommando Revolt collection: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. No photograph of the revolt itself is known.
+
+### ASR-027: 04 - Ciechanów Townhall - 01
+- Date: 2016
+- Place: Ciechanów, Poland (today)
+- People: not identified
+- Collection: Auschwitz: The Sonderkommando Revolt in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-027-027-04-ciechan-w-townhall-01-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-027-027-04-ciechan-w-townhall-01-jpg.jpg
+- Original: Wikimedia Commons 04 - Ciechanów Townhall - 01.jpg https://commons.wikimedia.org/wiki/File:04_-_Ciechan%C3%B3w_Townhall_-_01.jpg
+- Video: Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color https://www.youtube.com/watch?v=yx3I7TDHpIA
+
+04 - Ciechanów Townhall - 01. Modern memorial photograph (today). From the Sonderkommando Revolt collection: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. No photograph of the revolt itself is known.
+
+### ASR-028: Ciechanów, zamek książąt mazowieckich
+- Date: 2019
+- Place: Ciechanów, Poland (today)
+- People: not identified
+- Collection: Auschwitz: The Sonderkommando Revolt in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-028-028-ciechan-w-zamek-ksi-t-mazowieckich-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-028-028-ciechan-w-zamek-ksi-t-mazowieckich-jpg.jpg
+- Original: Wikimedia Commons Ciechanów, zamek książąt mazowieckich.jpg https://commons.wikimedia.org/wiki/File:Ciechan%C3%B3w,_zamek_ksi%C4%85%C5%BC%C4%85t_mazowieckich.jpg
+- Video: Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color https://www.youtube.com/watch?v=yx3I7TDHpIA
+
+Ciechanów, zamek książąt mazowieckich. Modern memorial photograph (today). From the Sonderkommando Revolt collection: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. No photograph of the revolt itself is known.
+
+### ASR-029: Castle in Będzin (1)
+- Date: 2023
+- Place: Będzin, Poland (today)
+- People: not identified
+- Collection: Auschwitz: The Sonderkommando Revolt in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-029-029-castle-in-b-dzin-1-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-029-029-castle-in-b-dzin-1-jpg.jpg
+- Original: Wikimedia Commons Castle in Będzin (1).jpg https://commons.wikimedia.org/wiki/File:Castle_in_B%C4%99dzin_(1).jpg
+- Video: Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color https://www.youtube.com/watch?v=yx3I7TDHpIA
+
+Castle in Będzin (1). Modern memorial photograph (today). From the Sonderkommando Revolt collection: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. No photograph of the revolt itself is known.
+
+### ASR-030: Castle in Będzin 09
+- Date: 2007
+- Place: Będzin, Poland (today)
+- People: not identified
+- Collection: Auschwitz: The Sonderkommando Revolt in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-030-030-castle-in-b-dzin-09-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-030-030-castle-in-b-dzin-09-jpg.jpg
+- Original: Wikimedia Commons Castle in Będzin 09.JPG https://commons.wikimedia.org/wiki/File:Castle_in_B%C4%99dzin_09.JPG
+- Video: Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color https://www.youtube.com/watch?v=yx3I7TDHpIA
+
+Castle in Będzin 09. Modern memorial photograph (today). From the Sonderkommando Revolt collection: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. No photograph of the revolt itself is known.
+
+### ASR-031: Auschwitz - Gallows
+- Date: 2006
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: The Sonderkommando Revolt in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-031-031-auschwitz-gallows-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-031-031-auschwitz-gallows-jpg.jpg
+- Original: Wikimedia Commons Auschwitz - Gallows.jpg https://commons.wikimedia.org/wiki/File:Auschwitz_-_Gallows.jpg
+- Video: Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color https://www.youtube.com/watch?v=yx3I7TDHpIA
+
+Auschwitz - Gallows. Modern memorial photograph (today). From the Sonderkommando Revolt collection: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. No photograph of the revolt itself is known.
+
+### ASR-032: Auschwitz - szubienica dla więźniów
+- Date: 2016
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: The Sonderkommando Revolt in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-032-032-auschwitz-szubienica-dla-wi-ni-w-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-032-032-auschwitz-szubienica-dla-wi-ni-w-jpg.jpg
+- Original: Wikimedia Commons Auschwitz - szubienica dla więźniów.jpg https://commons.wikimedia.org/wiki/File:Auschwitz_-_szubienica_dla_wi%C4%99%C5%BAni%C3%B3w.jpg
+- Video: Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color https://www.youtube.com/watch?v=yx3I7TDHpIA
+
+Auschwitz - szubienica dla więźniów. Modern memorial photograph (today). From the Sonderkommando Revolt collection: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. No photograph of the revolt itself is known.
+
+### ASR-033: Portable Gallows in Auschwitz
+- Date: January 1945 (approx.)
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: The Sonderkommando Revolt in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-033-033-portable-gallows-in-auschwitz-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-033-033-portable-gallows-in-auschwitz-jpg.jpg
+- Original: Wikimedia Commons Portable Gallows in Auschwitz.jpg https://commons.wikimedia.org/wiki/File:Portable_Gallows_in_Auschwitz.jpg
+- Video: Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color https://www.youtube.com/watch?v=yx3I7TDHpIA
+
+Portable Gallows in Auschwitz. Real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Sonderkommando Revolt collection: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. No photograph of the revolt itself is known.
+
+### ASR-034: The collective gallows by the roll call square-Auschwitz I
+- Date: 2017
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: The Sonderkommando Revolt in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-034-034-the-collective-gallows-by-the-roll-call-square-auschwitz.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-034-034-the-collective-gallows-by-the-roll-call-square-auschwitz.jpg
+- Original: Wikimedia Commons The collective gallows by the roll call square-Auschwitz I.jpg https://commons.wikimedia.org/wiki/File:The_collective_gallows_by_the_roll_call_square-Auschwitz_I.jpg
+- Video: Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color https://www.youtube.com/watch?v=yx3I7TDHpIA
+
+The collective gallows by the roll call square-Auschwitz I. Modern memorial photograph (today). From the Sonderkommando Revolt collection: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. No photograph of the revolt itself is known.
+
+### ASR-035: Auschwitz II-Birkenau, 2024 (05)
+- Date: 2024
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: The Sonderkommando Revolt in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-035-035-auschwitz-ii-birkenau-2024-05-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-035-035-auschwitz-ii-birkenau-2024-05-jpg.jpg
+- Original: Wikimedia Commons Auschwitz II-Birkenau, 2024 (05).jpg https://commons.wikimedia.org/wiki/File:Auschwitz_II-Birkenau,_2024_(05).jpg
+- Video: Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color https://www.youtube.com/watch?v=yx3I7TDHpIA
+
+Auschwitz II-Birkenau, 2024 (05). Modern memorial photograph (today). From the Sonderkommando Revolt collection: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. No photograph of the revolt itself is known.
+
+### ASR-036: Auschwitz II-Birkenau, 2024 (06)
+- Date: 2024
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: The Sonderkommando Revolt in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-036-036-auschwitz-ii-birkenau-2024-06-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-036-036-auschwitz-ii-birkenau-2024-06-jpg.jpg
+- Original: Wikimedia Commons Auschwitz II-Birkenau, 2024 (06).jpg https://commons.wikimedia.org/wiki/File:Auschwitz_II-Birkenau,_2024_(06).jpg
+- Video: Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color https://www.youtube.com/watch?v=yx3I7TDHpIA
+
+Auschwitz II-Birkenau, 2024 (06). Modern memorial photograph (today). From the Sonderkommando Revolt collection: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. No photograph of the revolt itself is known.
+
+### ASR-037: Auschwitz II-Birkenau, 2024 (11)
+- Date: 2024
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: The Sonderkommando Revolt in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-037-037-auschwitz-ii-birkenau-2024-11-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-037-037-auschwitz-ii-birkenau-2024-11-jpg.jpg
+- Original: Wikimedia Commons Auschwitz II-Birkenau, 2024 (11).jpg https://commons.wikimedia.org/wiki/File:Auschwitz_II-Birkenau,_2024_(11).jpg
+- Video: Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color https://www.youtube.com/watch?v=yx3I7TDHpIA
+
+Auschwitz II-Birkenau, 2024 (11). Modern memorial photograph (today). From the Sonderkommando Revolt collection: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. No photograph of the revolt itself is known.
+
+### ASR-038: Auschwitz II-Birkenau, 2024 (12)
+- Date: 2024
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: The Sonderkommando Revolt in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-038-038-auschwitz-ii-birkenau-2024-12-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-038-038-auschwitz-ii-birkenau-2024-12-jpg.jpg
+- Original: Wikimedia Commons Auschwitz II-Birkenau, 2024 (12).jpg https://commons.wikimedia.org/wiki/File:Auschwitz_II-Birkenau,_2024_(12).jpg
+- Video: Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color https://www.youtube.com/watch?v=yx3I7TDHpIA
+
+Auschwitz II-Birkenau, 2024 (12). Modern memorial photograph (today). From the Sonderkommando Revolt collection: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. No photograph of the revolt itself is known.
+
+### ASR-039: Auschwitz II-Birkenau-August-2024
+- Date: 2024
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: The Sonderkommando Revolt in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-039-039-auschwitz-ii-birkenau-august-2024-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-039-039-auschwitz-ii-birkenau-august-2024-jpg.jpg
+- Original: Wikimedia Commons Auschwitz II-Birkenau-August-2024.jpg https://commons.wikimedia.org/wiki/File:Auschwitz_II-Birkenau-August-2024.jpg
+- Video: Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color https://www.youtube.com/watch?v=yx3I7TDHpIA
+
+Auschwitz II-Birkenau-August-2024. Modern memorial photograph (today). From the Sonderkommando Revolt collection: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. No photograph of the revolt itself is known.
+
+### ASR-040: Auschwitz-Birkenau, République de Pologne
+- Date: 2006
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: The Sonderkommando Revolt in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-040-040-auschwitz-birkenau-r-publique-de-pologne-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-040-040-auschwitz-birkenau-r-publique-de-pologne-jpg.jpg
+- Original: Wikimedia Commons Auschwitz-Birkenau, République de Pologne.JPG https://commons.wikimedia.org/wiki/File:Auschwitz-Birkenau,_R%C3%A9publique_de_Pologne.JPG
+- Video: Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color https://www.youtube.com/watch?v=yx3I7TDHpIA
+
+Auschwitz-Birkenau, République de Pologne. Modern memorial photograph (today). From the Sonderkommando Revolt collection: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. No photograph of the revolt itself is known.
+
+### ASR-041: Auschwitz II Birkenau 07
+- Date: 2006
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: The Sonderkommando Revolt in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-041-041-auschwitz-ii-birkenau-07-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-041-041-auschwitz-ii-birkenau-07-jpg.jpg
+- Original: Wikimedia Commons Auschwitz II Birkenau 07.jpg https://commons.wikimedia.org/wiki/File:Auschwitz_II_Birkenau_07.jpg
+- Video: Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color https://www.youtube.com/watch?v=yx3I7TDHpIA
+
+Auschwitz II Birkenau 07. Modern memorial photograph (today). From the Sonderkommando Revolt collection: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. No photograph of the revolt itself is known.
+
+### ASR-042: Auschwitz II Birkenau 08
+- Date: 2006
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: The Sonderkommando Revolt in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-042-042-auschwitz-ii-birkenau-08-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-042-042-auschwitz-ii-birkenau-08-jpg.jpg
+- Original: Wikimedia Commons Auschwitz II Birkenau 08.jpg https://commons.wikimedia.org/wiki/File:Auschwitz_II_Birkenau_08.jpg
+- Video: Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color https://www.youtube.com/watch?v=yx3I7TDHpIA
+
+Auschwitz II Birkenau 08. Modern memorial photograph (today). From the Sonderkommando Revolt collection: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. No photograph of the revolt itself is known.
+
+### ASR-043: Auschwitz II Birkenau 10
+- Date: 2006
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: The Sonderkommando Revolt in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-043-043-auschwitz-ii-birkenau-10-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-043-043-auschwitz-ii-birkenau-10-jpg.jpg
+- Original: Wikimedia Commons Auschwitz II Birkenau 10.jpg https://commons.wikimedia.org/wiki/File:Auschwitz_II_Birkenau_10.jpg
+- Video: Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color https://www.youtube.com/watch?v=yx3I7TDHpIA
+
+Auschwitz II Birkenau 10. Modern memorial photograph (today). From the Sonderkommando Revolt collection: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. No photograph of the revolt itself is known.
+
+### ASR-044: Birkenau Tracks (3243246033)
+- Date: 2008
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: The Sonderkommando Revolt in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-044-044-birkenau-tracks-3243246033-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-044-044-birkenau-tracks-3243246033-jpg.jpg
+- Original: Wikimedia Commons Birkenau Tracks (3243246033).jpg https://commons.wikimedia.org/wiki/File:Birkenau_Tracks_(3243246033).jpg
+- Video: Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color https://www.youtube.com/watch?v=yx3I7TDHpIA
+
+Birkenau Tracks (3243246033). Modern memorial photograph (today). From the Sonderkommando Revolt collection: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. No photograph of the revolt itself is known.
+
+### ASR-045: A long formation of people walking on the road between crematoria 4 and 5
+- Date: 23 August 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: The Sonderkommando Revolt in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-045-046-a-long-formation-of-people-walking-on-the-road-between-c.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-045-046-a-long-formation-of-people-walking-on-the-road-between-c.jpg
+- Original: Wikimedia Commons A long formation of people walking on the road between crematoria 4 and 5.gif https://commons.wikimedia.org/wiki/File:A_long_formation_of_people_walking_on_the_road_between_crematoria_4_and_5.gif
+- Video: Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color https://www.youtube.com/watch?v=yx3I7TDHpIA
+
+A long formation of people walking on the road between crematoria 4 and 5. Real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Sonderkommando Revolt collection: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. No photograph of the revolt itself is known.
+
+### ASR-046: Crematorium Auschwitz 23 august 1944
+- Date: 23 August 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: The Sonderkommando Revolt in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-sonderkommando-revolt-046-047-crematorium-auschwitz-23-august-1944-gif.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-sonderkommando-revolt/auschwitz-sonderkommando-revolt-046-047-crematorium-auschwitz-23-august-1944-gif.jpg
+- Original: Wikimedia Commons Crematorium Auschwitz 23 august 1944.gif https://commons.wikimedia.org/wiki/File:Crematorium_Auschwitz_23_august_1944.gif
+- Video: Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color https://www.youtube.com/watch?v=yx3I7TDHpIA
+
+Crematorium Auschwitz 23 august 1944. Real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Sonderkommando Revolt collection: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. No photograph of the revolt itself is known.
 
