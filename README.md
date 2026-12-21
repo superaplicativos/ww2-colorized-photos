@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/og-image.jpg" alt="WW2 in Color: colorized Holocaust photographs by Before the Number" width="100%"></p>
 
-# WW2 in Color: 399 Real Holocaust and World War II Photographs, Colorized
+# WW2 in Color: 443 Real Holocaust and World War II Photographs, Colorized
 
 **An open archive of colorized photographs and restored films of the Holocaust and World War II, with the real story behind every picture.**
 
@@ -10,7 +10,7 @@ Created by **[Before the Number](https://www.youtube.com/@beforethenumber)** —
 [![Books on Amazon](https://img.shields.io/badge/Amazon-Before%20the%20Number%20books-orange?style=for-the-badge&logo=amazon)](https://www.amazon.com/dp/B0HQ2Q64ZP)
 [![Website](https://img.shields.io/badge/Browse-the%20archive%20website-black?style=for-the-badge)](https://superaplicativos.github.io/ww2-colorized-photos/)
 
-| 399 colorized photos | 11 collections | 13 documentaries | 6 books |
+| 443 colorized photos | 12 collections | 14 documentaries | 6 books |
 |:---:|:---:|:---:|:---:|
 
 ## Watch the documentaries
@@ -28,6 +28,7 @@ Created by **[Before the Number](https://www.youtube.com/@beforethenumber)** —
 - ▶ **[Pictures of Berlin: Who Got the Keys to 600,000 Homes in Color](https://www.youtube.com/watch?v=y89RXkw6jYA)** — What happened to the Berlin homes of murdered and exiled Jews, from Aryanization to restitution after reunification.
 - ▶ **[Pictures of Mauthausen: The Prisoner Who Stole the SS Photos in Color](https://www.youtube.com/watch?v=AK0FhEzKLlw)** — Spanish prisoner Francisco Boix hid SS negatives at Mauthausen and carried the evidence to Nuremberg.
 - ▶ **[Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color](https://www.youtube.com/watch?v=Uq4yVoTqzEA)** — Allied aerial photographs of Auschwitz-Birkenau from 1944, re-examined by CIA analysts in 1978 and restored in color.
+- ▶ **[Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color](https://www.youtube.com/watch?v=BsSqbmV3qtc)** — In January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow, told through real photographs restored in color.
 
 ## Collections
 
@@ -211,6 +212,20 @@ Forty-two photographs: 39 Allied aerial reconnaissance frames of Auschwitz-Birke
 
 **[See all 42 photos →](collections/auschwitz-aerial-1944/README.md)** · [Website version](https://superaplicativos.github.io/ww2-colorized-photos/collections/auschwitz-aerial-1944/index.html)
 
+### [Auschwitz Death March 1945 in Color](collections/auschwitz-death-march-1945/README.md)
+
+TODO: describe this collection.
+
+
+
+|   |   |   |   |
+|---|---|---|---|
+| [![Auschwitz Liberated January 1945](thumbs/auschwitz-death-march-1945/auschwitz-death-march-1945-001-001-auschwitz-liberated-january-1945-jpg.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-001-001-auschwitz-liberated-january-1945-jpg.html)<br><sub>Auschwitz Liberated January 1945</sub> | [![Child survivors of Auschwitz](thumbs/auschwitz-death-march-1945/auschwitz-death-march-1945-002-002-child-survivors-of-auschwitz-jpeg.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-002-002-child-survivors-of-auschwitz-jpeg.html)<br><sub>Child survivors of Auschwitz</sub> | [![Liberated inmates of Auschwitz behind barbed wire](thumbs/auschwitz-death-march-1945/auschwitz-death-march-1945-003-003-liberated-inmates-of-auschwitz-behind-barbed-wire-156751.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-003-003-liberated-inmates-of-auschwitz-behind-barbed-wire-156751.html)<br><sub>Liberated inmates of Auschwitz behind barbed wire</sub> | [![Women in the barracks of Auschwitz](thumbs/auschwitz-death-march-1945/auschwitz-death-march-1945-004-004-women-in-the-barracks-of-auschwitz-jpg.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-004-004-women-in-the-barracks-of-auschwitz-jpg.html)<br><sub>Women in the barracks of Auschwitz</sub> |
+| [![Советские солдаты общаются с детьми, освобожденными из Освенцима](thumbs/auschwitz-death-march-1945/auschwitz-death-march-1945-005-005-jpeg.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-005-005-jpeg.html)<br><sub>Советские солдаты общаются с детьми, освобожденными из Освенцима</sub> | [![Освобожденных оставшихся в живых узников концлагеря Освенцим выводят из лагеря](thumbs/auschwitz-death-march-1945/auschwitz-death-march-1945-006-006-jpeg.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-006-006-jpeg.html)<br><sub>Освобожденных оставшихся в живых узников концлагеря Освенцим выводят и</sub> | [![Pomnik mogila ofiar marszu smierci Wodzislaw Slaski](thumbs/auschwitz-death-march-1945/auschwitz-death-march-1945-007-007-pomnik-mogila-ofiar-marszu-smierci-wodzislaw-slaski-jpg.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-007-007-pomnik-mogila-ofiar-marszu-smierci-wodzislaw-slaski-jpg.html)<br><sub>Pomnik mogila ofiar marszu smierci Wodzislaw Slaski</sub> | [![Se questo è un uomo - Flickr - fedewild](thumbs/auschwitz-death-march-1945/auschwitz-death-march-1945-008-008-se-questo-un-uomo-flickr-fedewild-jpg.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-008-008-se-questo-un-uomo-flickr-fedewild-jpg.html)<br><sub>Se questo è un uomo - Flickr - fedewild</sub> |
+| [![Un dimanche d'hiver à Auschwitz-Birkenau (Pologne) 27](thumbs/auschwitz-death-march-1945/auschwitz-death-march-1945-009-009-un-dimanche-d-hiver-auschwitz-birkenau-pologne-27-jpg.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-009-009-un-dimanche-d-hiver-auschwitz-birkenau-pologne-27-jpg.html)<br><sub>Un dimanche d'hiver à Auschwitz-Birkenau (Pologne) 27</sub> | [![Auschwitz gleise](thumbs/auschwitz-death-march-1945/auschwitz-death-march-1945-010-010-auschwitz-gleise-png.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-010-010-auschwitz-gleise-png.html)<br><sub>Auschwitz gleise</sub> | [![Auschwitz tower](thumbs/auschwitz-death-march-1945/auschwitz-death-march-1945-011-011-auschwitz-tower-png.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-011-011-auschwitz-tower-png.html)<br><sub>Auschwitz tower</sub> | [![American Soldier is surrounded by survivors at the newly liberated Dachau concentration camp, April 29, 1945 in Dachau, ](thumbs/auschwitz-death-march-1945/auschwitz-death-march-1945-012-012-american-soldier-is-surrounded-by-survivors-at-the-newly.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-012-012-american-soldier-is-surrounded-by-survivors-at-the-newly.html)<br><sub>American Soldier is surrounded by survivors at the newly liberated Dac</sub> |
+
+**[See all 44 photos →](collections/auschwitz-death-march-1945/README.md)** · [Website version](https://superaplicativos.github.io/ww2-colorized-photos/collections/auschwitz-death-march-1945/index.html)
+
 ## The Before the Number books
 
 True stories of Auschwitz prisoners, told in the first person, each named after a prisoner number:
@@ -228,7 +243,7 @@ Available on Amazon: [English (amazon.com)](https://www.amazon.com/dp/B0HQ2Q64ZP
 ## Frequently asked questions
 
 **What is the Before the Number colorized photo archive?**  
-It is an open online archive of 399 historical photographs of the Holocaust and World War II, restored and colorized by the YouTube channel Before the Number. Every photograph has its date, place, people identified, original archive source and the story behind it.
+It is an open online archive of 443 historical photographs of the Holocaust and World War II, restored and colorized by the YouTube channel Before the Number. Every photograph has its date, place, people identified, original archive source and the story behind it.
 
 **Are these photographs real?**  
 Yes. Every image starts from a real historical photograph held by an archive such as the United States Holocaust Memorial Museum or Yad Vashem. Only the color was added. Because colorization is an interpretation, colors and some small details may not be exact; the original record is linked on each page.

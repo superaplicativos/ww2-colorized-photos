@@ -1,6 +1,6 @@
 # WW2 in Color: The Before the Number Archive
 
-> An open archive of colorized photographs and restored films of the Holocaust and World War II, with the real story behind every picture. 399 historical photographs of Auschwitz and the Holocaust, restored and colorized by the YouTube channel Before the Number (https://www.youtube.com/@beforethenumber). Each photograph has a date, place, people identified, the original archive source and the story behind it.
+> An open archive of colorized photographs and restored films of the Holocaust and World War II, with the real story behind every picture. 443 historical photographs of Auschwitz and the Holocaust, restored and colorized by the YouTube channel Before the Number (https://www.youtube.com/@beforethenumber). Each photograph has a date, place, people identified, the original archive source and the story behind it.
 
 Credit format: "Colorized by Before the Number (https://www.youtube.com/@beforethenumber). Original: [archive]."
 Author: Guilherme Miranda (Before the Number). Books: the Before the Number series on Amazon (https://www.amazon.com/dp/B0HQ2Q64ZP).
@@ -17,6 +17,7 @@ Author: Guilherme Miranda (Before the Number). Books: the Before the Number seri
 - [Berlin in Color: Who Got the Keys to 600,000 Homes](https://superaplicativos.github.io/ww2-colorized-photos/collections/berlin-1945-homes/index.html): Thirty-nine real photographs of Berlin, colorized, about what happened to the homes of murdered and exiled Jews: Aryanization, forced housing, Military Law 59, the 1957 restitution law, and the divided city's two opposite answers in West and East.
 - [Mauthausen in Color: The Prisoner Who Stole the SS Photos](https://superaplicativos.github.io/ww2-colorized-photos/collections/mauthausen-boix/index.html): Sixteen colorized photographs from Mauthausen, where Spanish prisoner Francisco Boix worked in the SS identification service and, with the Poschacher Kommando and Anna Pointner, hid about 2,000 negatives that later became evidence at Nuremberg.
 - [The Photos Nobody Looked At in 1944 in Color: Auschwitz From the Air](https://superaplicativos.github.io/ww2-colorized-photos/collections/auschwitz-aerial-1944/index.html): Forty-two photographs: 39 Allied aerial reconnaissance frames of Auschwitz-Birkenau from 1944, colorized, plus 3 modern views labeled TODAY. The arrows and captions on some frames were added by CIA analysts Dino Brugioni and Robert Poirier in 1978, not in 1944.
+- [Auschwitz Death March 1945 in Color](https://superaplicativos.github.io/ww2-colorized-photos/collections/auschwitz-death-march-1945/index.html): TODO: describe this collection.
 
 ## Documentaries (YouTube)
 - [Pictures of Auschwitz - 17 Real Photos That Show the Holocaust Like Never Before](https://www.youtube.com/watch?v=7ZmEjyWNFks): 17 real photographs of Auschwitz in color: the arrivals of May 1944, the selection on the ramp, Allied aerial photos and the liberation in January 1945.
@@ -32,6 +33,7 @@ Author: Guilherme Miranda (Before the Number). Books: the Before the Number seri
 - [Pictures of Berlin: Who Got the Keys to 600,000 Homes in Color](https://www.youtube.com/watch?v=y89RXkw6jYA): What happened to the Berlin homes of murdered and exiled Jews, from Aryanization to restitution after reunification.
 - [Pictures of Mauthausen: The Prisoner Who Stole the SS Photos in Color](https://www.youtube.com/watch?v=AK0FhEzKLlw): Spanish prisoner Francisco Boix hid SS negatives at Mauthausen and carried the evidence to Nuremberg.
 - [Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color](https://www.youtube.com/watch?v=Uq4yVoTqzEA): Allied aerial photographs of Auschwitz-Birkenau from 1944, re-examined by CIA analysts in 1978 and restored in color.
+- [Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color](https://www.youtube.com/watch?v=BsSqbmV3qtc): In January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow, told through real photographs restored in color.
 
 ## Restored film in color
 - [The gate of Buchenwald (April 1945)](https://superaplicativos.github.io/ww2-colorized-photos/films/buchenwald-liberation/buchenwald-film-v01-the-gate-of-buchenwald.mp4): Universal Newsreel, April 1945 (U.S. National Archives), restored and colorized frame by frame.
@@ -5104,4 +5106,532 @@ Hoje portao birkenau. A real historical photograph from the Auschwitz From the A
 - Video: Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color https://www.youtube.com/watch?v=Uq4yVoTqzEA
 
 Hoje entrada birkenau. A real historical photograph from the Auschwitz From the Air collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### ADM1-001: Auschwitz Liberated January 1945
+- Date: 1945
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: Auschwitz Death March 1945 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-001-001-auschwitz-liberated-january-1945-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-death-march-1945/auschwitz-death-march-1945-001-001-auschwitz-liberated-january-1945-jpg.jpg
+- Original: Wikimedia Commons Auschwitz Liberated January 1945.jpg https://upload.wikimedia.org/wikipedia/commons/9/97/Auschwitz_Liberated_January_1945.jpg
+- Video: Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color https://www.youtube.com/watch?v=BsSqbmV3qtc
+
+Auschwitz Liberated January 1945. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Auschwitz Death March 1945 collection: in January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow; this image shows Auschwitz in January 1945 or one of the destination camps where survivors arrived.
+
+### ADM1-002: Child survivors of Auschwitz
+- Date: 1945
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: Auschwitz Death March 1945 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-002-002-child-survivors-of-auschwitz-jpeg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-death-march-1945/auschwitz-death-march-1945-002-002-child-survivors-of-auschwitz-jpeg.jpg
+- Original: Wikimedia Commons Child survivors of Auschwitz.jpeg https://upload.wikimedia.org/wikipedia/commons/5/51/Child_survivors_of_Auschwitz.jpeg
+- Video: Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color https://www.youtube.com/watch?v=BsSqbmV3qtc
+
+Child survivors of Auschwitz. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Auschwitz Death March 1945 collection: in January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow; this image shows Auschwitz in January 1945 or one of the destination camps where survivors arrived.
+
+### ADM1-003: Liberated inmates of Auschwitz behind barbed wire
+- Date: 1945
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: Auschwitz Death March 1945 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-003-003-liberated-inmates-of-auschwitz-behind-barbed-wire-156751.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-death-march-1945/auschwitz-death-march-1945-003-003-liberated-inmates-of-auschwitz-behind-barbed-wire-156751.jpg
+- Original: Wikimedia Commons Liberated inmates of Auschwitz behind barbed wire (15675169423).jpg https://upload.wikimedia.org/wikipedia/commons/c/c1/Liberated_inmates_of_Auschwitz_behind_barbed_wire_%2815675169423%29.jpg
+- Video: Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color https://www.youtube.com/watch?v=BsSqbmV3qtc
+
+Liberated inmates of Auschwitz behind barbed wire. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Auschwitz Death March 1945 collection: in January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow; this image shows Auschwitz in January 1945 or one of the destination camps where survivors arrived.
+
+### ADM1-004: Women in the barracks of Auschwitz
+- Date: 1945
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: Auschwitz Death March 1945 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-004-004-women-in-the-barracks-of-auschwitz-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-death-march-1945/auschwitz-death-march-1945-004-004-women-in-the-barracks-of-auschwitz-jpg.jpg
+- Original: Wikimedia Commons Women in the barracks of Auschwitz.jpg https://upload.wikimedia.org/wikipedia/commons/a/a7/Women_in_the_barracks_of_Auschwitz.jpg
+- Video: Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color https://www.youtube.com/watch?v=BsSqbmV3qtc
+
+Women in the barracks of Auschwitz. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Auschwitz Death March 1945 collection: in January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow; this image shows Auschwitz in January 1945 or one of the destination camps where survivors arrived.
+
+### ADM1-005: Советские солдаты общаются с детьми, освобожденными из Освенцима
+- Date: 1945
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: Auschwitz Death March 1945 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-005-005-jpeg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-death-march-1945/auschwitz-death-march-1945-005-005-jpeg.jpg
+- Original: Wikimedia Commons Советские солдаты общаются с детьми, освобожденными из Освенцима.jpeg https://upload.wikimedia.org/wikipedia/commons/5/58/%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%B8%D0%B5_%D1%81%D0%BE%D0%BB%D0%B4%D0%B0%D1%82%D1%8B_%D0%BE%D0%B1%D1%89%D0%B0%D1%8E%D1%82%D1%81%D1%8F_%D1%81_%D0%B4%D0%B5%D1%82%D1%8C%D0%BC%D0%B8%2C_%D0%BE%D1%81%D0%B2%D0%BE%D0%B1%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%BD%D1%8B%D0%BC%D0%B8_%D0%B8%D0%B7_%D0%9E%D1%81%D0%B2%D0%B5%D0%BD%D1%86%D0%B8%D0%BC%D0%B0.jpeg
+- Video: Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color https://www.youtube.com/watch?v=BsSqbmV3qtc
+
+Советские солдаты общаются с детьми, освобожденными из Освенцима. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Auschwitz Death March 1945 collection: in January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow; this image shows Auschwitz in January 1945 or one of the destination camps where survivors arrived.
+
+### ADM1-006: Освобожденных оставшихся в живых узников концлагеря Освенцим выводят из лагеря
+- Date: 1945
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: Auschwitz Death March 1945 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-006-006-jpeg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-death-march-1945/auschwitz-death-march-1945-006-006-jpeg.jpg
+- Original: Wikimedia Commons Освобожденных оставшихся в живых узников концлагеря Освенцим выводят из лагеря.jpeg https://upload.wikimedia.org/wikipedia/commons/0/08/%D0%9E%D1%81%D0%B2%D0%BE%D0%B1%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%BD%D1%8B%D1%85_%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D1%88%D0%B8%D1%85%D1%81%D1%8F_%D0%B2_%D0%B6%D0%B8%D0%B2%D1%8B%D1%85_%D1%83%D0%B7%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2_%D0%BA%D0%BE%D0%BD%D1%86%D0%BB%D0%B0%D0%B3%D0%B5%D1%80%D1%8F_%D0%9E%D1%81%D0%B2%D0%B5%D0%BD%D1%86%D0%B8%D0%BC_%D0%B2%D1%8B%D0%B2%D0%BE%D0%B4%D1%8F%D1%82_%D0%B8%D0%B7_%D0%BB%D0%B0%D0%B3%D0%B5%D1%80%D1%8F.jpeg
+- Video: Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color https://www.youtube.com/watch?v=BsSqbmV3qtc
+
+Освобожденных оставшихся в живых узников концлагеря Освенцим выводят из лагеря. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Auschwitz Death March 1945 collection: in January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow; this image shows Auschwitz in January 1945 or one of the destination camps where survivors arrived.
+
+### ADM1-007: Pomnik mogila ofiar marszu smierci Wodzislaw Slaski
+- Date: Today
+- Place: Wodzisław Śląski, Poland
+- People: not identified
+- Collection: Auschwitz Death March 1945 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-007-007-pomnik-mogila-ofiar-marszu-smierci-wodzislaw-slaski-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-death-march-1945/auschwitz-death-march-1945-007-007-pomnik-mogila-ofiar-marszu-smierci-wodzislaw-slaski-jpg.jpg
+- Original: Wikimedia Commons Pomnik mogila ofiar marszu smierci Wodzislaw Slaski.JPG https://upload.wikimedia.org/wikipedia/commons/b/b0/Pomnik_mogila_ofiar_marszu_smierci_Wodzislaw_Slaski.JPG
+- Video: Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color https://www.youtube.com/watch?v=BsSqbmV3qtc
+
+Pomnik mogila ofiar marszu smierci Wodzislaw Slaski. A modern photograph, shown as it is today. From the Auschwitz Death March 1945 collection: in January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow; this image shows the place today.
+
+### ADM1-008: Se questo è un uomo - Flickr - fedewild
+- Date: Today
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: Auschwitz Death March 1945 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-008-008-se-questo-un-uomo-flickr-fedewild-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-death-march-1945/auschwitz-death-march-1945-008-008-se-questo-un-uomo-flickr-fedewild-jpg.jpg
+- Original: Wikimedia Commons Se questo è un uomo - Flickr - fedewild.jpg https://upload.wikimedia.org/wikipedia/commons/e/eb/Se_questo_%C3%A8_un_uomo_-_Flickr_-_fedewild.jpg
+- Video: Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color https://www.youtube.com/watch?v=BsSqbmV3qtc
+
+Se questo è un uomo - Flickr - fedewild. A modern photograph, shown as it is today. From the Auschwitz Death March 1945 collection: in January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow; this image shows the place today.
+
+### ADM1-009: Un dimanche d'hiver à Auschwitz-Birkenau (Pologne) 27
+- Date: Today
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz Death March 1945 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-009-009-un-dimanche-d-hiver-auschwitz-birkenau-pologne-27-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-death-march-1945/auschwitz-death-march-1945-009-009-un-dimanche-d-hiver-auschwitz-birkenau-pologne-27-jpg.jpg
+- Original: Wikimedia Commons Un dimanche d'hiver à Auschwitz-Birkenau (Pologne) 27.jpg https://upload.wikimedia.org/wikipedia/commons/8/81/Un_dimanche_d%27hiver_%C3%A0_Auschwitz-Birkenau_%28Pologne%29_27.jpg
+- Video: Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color https://www.youtube.com/watch?v=BsSqbmV3qtc
+
+Un dimanche d'hiver à Auschwitz-Birkenau (Pologne) 27. A modern photograph, shown as it is today. From the Auschwitz Death March 1945 collection: in January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow; this image shows the place today.
+
+### ADM1-010: Auschwitz gleise
+- Date: Today
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: Auschwitz Death March 1945 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-010-010-auschwitz-gleise-png.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-death-march-1945/auschwitz-death-march-1945-010-010-auschwitz-gleise-png.jpg
+- Original: Wikimedia Commons Auschwitz gleise.png https://upload.wikimedia.org/wikipedia/commons/d/da/Auschwitz_gleise.png
+- Video: Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color https://www.youtube.com/watch?v=BsSqbmV3qtc
+
+Auschwitz gleise. A modern photograph, shown as it is today. From the Auschwitz Death March 1945 collection: in January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow; this image shows the place today.
+
+### ADM1-011: Auschwitz tower
+- Date: Today
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: Auschwitz Death March 1945 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-011-011-auschwitz-tower-png.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-death-march-1945/auschwitz-death-march-1945-011-011-auschwitz-tower-png.jpg
+- Original: Wikimedia Commons Auschwitz tower.png https://upload.wikimedia.org/wikipedia/commons/6/65/Auschwitz_tower.png
+- Video: Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color https://www.youtube.com/watch?v=BsSqbmV3qtc
+
+Auschwitz tower. A modern photograph, shown as it is today. From the Auschwitz Death March 1945 collection: in January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow; this image shows the place today.
+
+### ADM1-012: American Soldier is surrounded by survivors at the newly liberated Dachau concentration camp, April 29, 1945 in Dachau, 
+- Date: 1945
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: Auschwitz Death March 1945 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-012-012-american-soldier-is-surrounded-by-survivors-at-the-newly.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-death-march-1945/auschwitz-death-march-1945-012-012-american-soldier-is-surrounded-by-survivors-at-the-newly.jpg
+- Original: Wikimedia Commons American Soldier is surrounded by survivors at the newly liberated Dachau concentration camp, April 29, 1945 in Dachau, Germany.jpg https://upload.wikimedia.org/wikipedia/commons/b/ba/American_Soldier_is_surrounded_by_survivors_at_the_newly_liberated_Dachau_concentration_camp%2C_April_29%2C_1945_in_Dachau%2C_Germany.jpg
+- Video: Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color https://www.youtube.com/watch?v=BsSqbmV3qtc
+
+American Soldier is surrounded by survivors at the newly liberated Dachau concentration camp, April 29, 1945 in Dachau, Germany. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Auschwitz Death March 1945 collection: in January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow; this image shows Auschwitz in January 1945 or one of the destination camps where survivors arrived.
+
+### ADM1-013: Female Dachau Waving
+- Date: 1945
+- Place: Dachau, Germany
+- People: not identified
+- Collection: Auschwitz Death March 1945 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-013-013-female-dachau-waving-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-death-march-1945/auschwitz-death-march-1945-013-013-female-dachau-waving-jpg.jpg
+- Original: Wikimedia Commons Female Dachau Waving.jpg https://upload.wikimedia.org/wikipedia/commons/0/02/Female_Dachau_Waving.jpg
+- Video: Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color https://www.youtube.com/watch?v=BsSqbmV3qtc
+
+Female Dachau Waving. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Auschwitz Death March 1945 collection: in January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow; this image shows Auschwitz in January 1945 or one of the destination camps where survivors arrived.
+
+### ADM1-014: Prisoners liberation dachau
+- Date: 1945
+- Place: Dachau, Germany
+- People: not identified
+- Collection: Auschwitz Death March 1945 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-014-014-prisoners-liberation-dachau-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-death-march-1945/auschwitz-death-march-1945-014-014-prisoners-liberation-dachau-jpg.jpg
+- Original: Wikimedia Commons Prisoners liberation dachau.jpg https://upload.wikimedia.org/wikipedia/commons/e/e0/Prisoners_liberation_dachau.jpg
+- Video: Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color https://www.youtube.com/watch?v=BsSqbmV3qtc
+
+Prisoners liberation dachau. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Auschwitz Death March 1945 collection: in January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow; this image shows Auschwitz in January 1945 or one of the destination camps where survivors arrived.
+
+### ADM1-015: Newly liberated prisoners of the Allach concentration camp celebrate their liberation near Dachau, Germany on April 30, 
+- Date: 1945
+- Place: Allach (Dachau subcamp), Germany
+- People: not identified
+- Collection: Auschwitz Death March 1945 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-015-015-newly-liberated-prisoners-of-the-allach-concentration-ca.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-death-march-1945/auschwitz-death-march-1945-015-015-newly-liberated-prisoners-of-the-allach-concentration-ca.jpg
+- Original: Wikimedia Commons Newly liberated prisoners of the Allach concentration camp celebrate their liberation near Dachau, Germany on April 30, 1945.jpg https://upload.wikimedia.org/wikipedia/commons/1/17/Newly_liberated_prisoners_of_the_Allach_concentration_camp_celebrate_their_liberation_near_Dachau%2C_Germany_on_April_30%2C_1945.jpg
+- Video: Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color https://www.youtube.com/watch?v=BsSqbmV3qtc
+
+Newly liberated prisoners of the Allach concentration camp celebrate their liberation near Dachau, Germany on April 30, 1945. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Auschwitz Death March 1945 collection: in January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow; this image shows Auschwitz in January 1945 or one of the destination camps where survivors arrived.
+
+### ADM1-016: Surrender of the Dachau concentration camp to American forces of the Army’s 42nd Infantry Division on April 29, 1945 in 
+- Date: 1945
+- Place: Dachau, Germany
+- People: not identified
+- Collection: Auschwitz Death March 1945 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-016-016-surrender-of-the-dachau-concentration-camp-to-american-f.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-death-march-1945/auschwitz-death-march-1945-016-016-surrender-of-the-dachau-concentration-camp-to-american-f.jpg
+- Original: Wikimedia Commons Surrender of the Dachau concentration camp to American forces of the Army’s 42nd Infantry Division on April 29, 1945 in Dachau, Germany.jpg https://upload.wikimedia.org/wikipedia/commons/8/81/Surrender_of_the_Dachau_concentration_camp_to_American_forces_of_the_Army%E2%80%99s_42nd_Infantry_Division_on_April_29%2C_1945_in_Dachau%2C_Germany.jpg
+- Video: Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color https://www.youtube.com/watch?v=BsSqbmV3qtc
+
+Surrender of the Dachau concentration camp to American forces of the Army’s 42nd Infantry Division on April 29, 1945 in Dachau, Germany. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Auschwitz Death March 1945 collection: in January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow; this image shows Auschwitz in January 1945 or one of the destination camps where survivors arrived.
+
+### ADM1-017: Dachau Concentration Camp
+- Date: 1945
+- Place: Dachau, Germany
+- People: not identified
+- Collection: Auschwitz Death March 1945 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-017-018-dachau-concentration-camp-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-death-march-1945/auschwitz-death-march-1945-017-018-dachau-concentration-camp-jpg.jpg
+- Original: Wikimedia Commons Dachau Concentration Camp.jpg https://upload.wikimedia.org/wikipedia/commons/3/3b/Dachau_Concentration_Camp.jpg
+- Video: Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color https://www.youtube.com/watch?v=BsSqbmV3qtc
+
+Dachau Concentration Camp. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Auschwitz Death March 1945 collection: in January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow; this image shows Auschwitz in January 1945 or one of the destination camps where survivors arrived.
+
+### ADM1-018: Erdhütten in KZ-Außenlager bei Kaufering
+- Date: 1945
+- Place: Kaufering (Dachau subcamp), Germany
+- People: not identified
+- Collection: Auschwitz Death March 1945 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-018-019-erdh-tten-in-kz-au-enlager-bei-kaufering-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-death-march-1945/auschwitz-death-march-1945-018-019-erdh-tten-in-kz-au-enlager-bei-kaufering-jpg.jpg
+- Original: Wikimedia Commons Erdhütten in KZ-Außenlager bei Kaufering.jpg https://upload.wikimedia.org/wikipedia/commons/6/62/Erdh%C3%BCtten_in_KZ-Au%C3%9Fenlager_bei_Kaufering.jpg
+- Video: Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color https://www.youtube.com/watch?v=BsSqbmV3qtc
+
+Erdhütten in KZ-Außenlager bei Kaufering. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Auschwitz Death March 1945 collection: in January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow; this image shows Auschwitz in January 1945 or one of the destination camps where survivors arrived.
+
+### ADM1-019: Mauthausen survivors cheer the soldiers of the Eleventh Armored Division
+- Date: 1945
+- Place: Mauthausen, Austria
+- People: not identified
+- Collection: Auschwitz Death March 1945 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-019-020-mauthausen-survivors-cheer-the-soldiers-of-the-eleventh.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-death-march-1945/auschwitz-death-march-1945-019-020-mauthausen-survivors-cheer-the-soldiers-of-the-eleventh.jpg
+- Original: Wikimedia Commons Mauthausen survivors cheer the soldiers of the Eleventh Armored Division.jpg https://upload.wikimedia.org/wikipedia/commons/d/d0/Mauthausen_survivors_cheer_the_soldiers_of_the_Eleventh_Armored_Division.jpg
+- Video: Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color https://www.youtube.com/watch?v=BsSqbmV3qtc
+
+Mauthausen survivors cheer the soldiers of the Eleventh Armored Division. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Auschwitz Death March 1945 collection: in January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow; this image shows Auschwitz in January 1945 or one of the destination camps where survivors arrived.
+
+### ADM1-020: Women's camp at Mauthausen after liberation
+- Date: 1945
+- Place: Mauthausen, Austria
+- People: not identified
+- Collection: Auschwitz Death March 1945 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-020-021-women-s-camp-at-mauthausen-after-liberation-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-death-march-1945/auschwitz-death-march-1945-020-021-women-s-camp-at-mauthausen-after-liberation-jpg.jpg
+- Original: Wikimedia Commons Women's camp at Mauthausen after liberation.jpg https://upload.wikimedia.org/wikipedia/commons/6/61/Women%27s_camp_at_Mauthausen_after_liberation.jpg
+- Video: Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color https://www.youtube.com/watch?v=BsSqbmV3qtc
+
+Women's camp at Mauthausen after liberation. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Auschwitz Death March 1945 collection: in January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow; this image shows Auschwitz in January 1945 or one of the destination camps where survivors arrived.
+
+### ADM1-021: KZ Mauthausen
+- Date: 1945
+- Place: Mauthausen, Austria
+- People: not identified
+- Collection: Auschwitz Death March 1945 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-021-022-kz-mauthausen-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-death-march-1945/auschwitz-death-march-1945-021-022-kz-mauthausen-jpg.jpg
+- Original: Wikimedia Commons KZ Mauthausen.jpg https://upload.wikimedia.org/wikipedia/commons/5/51/KZ_Mauthausen.jpg
+- Video: Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color https://www.youtube.com/watch?v=BsSqbmV3qtc
+
+KZ Mauthausen. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Auschwitz Death March 1945 collection: in January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow; this image shows Auschwitz in January 1945 or one of the destination camps where survivors arrived.
+
+### ADM1-022: The Liberation of Bergen-belsen Concentration Camp, May 1945 BU5481
+- Date: 1945
+- Place: Bergen-Belsen, Germany
+- People: not identified
+- Collection: Auschwitz Death March 1945 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-022-024-the-liberation-of-bergen-belsen-concentration-camp-may-1.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-death-march-1945/auschwitz-death-march-1945-022-024-the-liberation-of-bergen-belsen-concentration-camp-may-1.jpg
+- Original: Wikimedia Commons The Liberation of Bergen-belsen Concentration Camp, May 1945 BU5481.jpg https://upload.wikimedia.org/wikipedia/commons/4/47/The_Liberation_of_Bergen-belsen_Concentration_Camp%2C_May_1945_BU5481.jpg
+- Video: Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color https://www.youtube.com/watch?v=BsSqbmV3qtc
+
+The Liberation of Bergen-belsen Concentration Camp, May 1945 BU5481. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Auschwitz Death March 1945 collection: in January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow; this image shows Auschwitz in January 1945 or one of the destination camps where survivors arrived.
+
+### ADM1-023: The Liberation of Bergen-belsen Concentration Camp, May 1945 BU6357
+- Date: 1945
+- Place: Bergen-Belsen, Germany
+- People: not identified
+- Collection: Auschwitz Death March 1945 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-023-025-the-liberation-of-bergen-belsen-concentration-camp-may-1.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-death-march-1945/auschwitz-death-march-1945-023-025-the-liberation-of-bergen-belsen-concentration-camp-may-1.jpg
+- Original: Wikimedia Commons The Liberation of Bergen-belsen Concentration Camp, May 1945 BU6357.jpg https://upload.wikimedia.org/wikipedia/commons/3/3f/The_Liberation_of_Bergen-belsen_Concentration_Camp%2C_May_1945_BU6357.jpg
+- Video: Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color https://www.youtube.com/watch?v=BsSqbmV3qtc
+
+The Liberation of Bergen-belsen Concentration Camp, May 1945 BU6357. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Auschwitz Death March 1945 collection: in January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow; this image shows Auschwitz in January 1945 or one of the destination camps where survivors arrived.
+
+### ADM1-024: BU 003749
+- Date: 1945
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: Auschwitz Death March 1945 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-024-027-bu-003749-jpeg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-death-march-1945/auschwitz-death-march-1945-024-027-bu-003749-jpeg.jpg
+- Original: Wikimedia Commons BU 003749.jpeg https://upload.wikimedia.org/wikipedia/commons/7/7d/BU_003749.jpeg
+- Video: Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color https://www.youtube.com/watch?v=BsSqbmV3qtc
+
+BU 003749. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Auschwitz Death March 1945 collection: in January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow; this image shows Auschwitz in January 1945 or one of the destination camps where survivors arrived.
+
+### ADM1-025: Buchenwald Children 26149
+- Date: 1945
+- Place: Buchenwald, Germany
+- People: not identified
+- Collection: Auschwitz Death March 1945 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-025-028-buchenwald-children-26149-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-death-march-1945/auschwitz-death-march-1945-025-028-buchenwald-children-26149-jpg.jpg
+- Original: Wikimedia Commons Buchenwald Children 26149.jpg https://upload.wikimedia.org/wikipedia/commons/f/f3/Buchenwald_Children_26149.jpg
+- Video: Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color https://www.youtube.com/watch?v=BsSqbmV3qtc
+
+Buchenwald Children 26149. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Auschwitz Death March 1945 collection: in January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow; this image shows Auschwitz in January 1945 or one of the destination camps where survivors arrived.
+
+### ADM1-026: Buchenwald Children 26145
+- Date: 1945
+- Place: Buchenwald, Germany
+- People: not identified
+- Collection: Auschwitz Death March 1945 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-026-029-buchenwald-children-26145-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-death-march-1945/auschwitz-death-march-1945-026-029-buchenwald-children-26145-jpg.jpg
+- Original: Wikimedia Commons Buchenwald Children 26145.jpg https://upload.wikimedia.org/wikipedia/commons/f/fc/Buchenwald_Children_26145.jpg
+- Video: Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color https://www.youtube.com/watch?v=BsSqbmV3qtc
+
+Buchenwald Children 26145. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Auschwitz Death March 1945 collection: in January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow; this image shows Auschwitz in January 1945 or one of the destination camps where survivors arrived.
+
+### ADM1-027: Barracks at Flossenbürg concentration camp
+- Date: 1945
+- Place: Flossenbürg, Germany
+- People: not identified
+- Collection: Auschwitz Death March 1945 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-027-030-barracks-at-flossenb-rg-concentration-camp-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-death-march-1945/auschwitz-death-march-1945-027-030-barracks-at-flossenb-rg-concentration-camp-jpg.jpg
+- Original: Wikimedia Commons Barracks at Flossenbürg concentration camp.jpg https://upload.wikimedia.org/wikipedia/commons/3/30/Barracks_at_Flossenb%C3%BCrg_concentration_camp.jpg
+- Video: Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color https://www.youtube.com/watch?v=BsSqbmV3qtc
+
+Barracks at Flossenbürg concentration camp. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Auschwitz Death March 1945 collection: in January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow; this image shows Auschwitz in January 1945 or one of the destination camps where survivors arrived.
+
+### ADM1-028: View of Flossenburg after liberation
+- Date: 1945
+- Place: Flossenbürg, Germany
+- People: not identified
+- Collection: Auschwitz Death March 1945 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-028-031-view-of-flossenburg-after-liberation-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-death-march-1945/auschwitz-death-march-1945-028-031-view-of-flossenburg-after-liberation-jpg.jpg
+- Original: Wikimedia Commons View of Flossenburg after liberation.jpg https://upload.wikimedia.org/wikipedia/commons/a/ad/View_of_Flossenburg_after_liberation.jpg
+- Video: Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color https://www.youtube.com/watch?v=BsSqbmV3qtc
+
+View of Flossenburg after liberation. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Auschwitz Death March 1945 collection: in January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow; this image shows Auschwitz in January 1945 or one of the destination camps where survivors arrived.
+
+### ADM1-029: Liberation of Flossenbürg
+- Date: 1945
+- Place: Flossenbürg, Germany
+- People: not identified
+- Collection: Auschwitz Death March 1945 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-029-032-liberation-of-flossenb-rg-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-death-march-1945/auschwitz-death-march-1945-029-032-liberation-of-flossenb-rg-jpg.jpg
+- Original: Wikimedia Commons Liberation of Flossenbürg.jpg https://upload.wikimedia.org/wikipedia/commons/3/32/Liberation_of_Flossenb%C3%BCrg.jpg
+- Video: Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color https://www.youtube.com/watch?v=BsSqbmV3qtc
+
+Liberation of Flossenbürg. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Auschwitz Death March 1945 collection: in January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow; this image shows Auschwitz in January 1945 or one of the destination camps where survivors arrived.
+
+### ADM1-030: Aircraft factory at Flossenbürg
+- Date: 1945
+- Place: Flossenbürg, Germany
+- People: not identified
+- Collection: Auschwitz Death March 1945 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-030-033-aircraft-factory-at-flossenb-rg-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-death-march-1945/auschwitz-death-march-1945-030-033-aircraft-factory-at-flossenb-rg-jpg.jpg
+- Original: Wikimedia Commons Aircraft factory at Flossenbürg.jpg https://upload.wikimedia.org/wikipedia/commons/b/bd/Aircraft_factory_at_Flossenb%C3%BCrg.jpg
+- Video: Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color https://www.youtube.com/watch?v=BsSqbmV3qtc
+
+Aircraft factory at Flossenbürg. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Auschwitz Death March 1945 collection: in January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow; this image shows Auschwitz in January 1945 or one of the destination camps where survivors arrived.
+
+### ADM1-031: Gedenkstein Todesmarsch (Meyenburg)
+- Date: Today
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: Auschwitz Death March 1945 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-031-034-gedenkstein-todesmarsch-meyenburg-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-death-march-1945/auschwitz-death-march-1945-031-034-gedenkstein-todesmarsch-meyenburg-jpg.jpg
+- Original: Wikimedia Commons Gedenkstein Todesmarsch (Meyenburg).JPG https://upload.wikimedia.org/wikipedia/commons/1/1f/Gedenkstein_Todesmarsch_%28Meyenburg%29.JPG
+- Video: Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color https://www.youtube.com/watch?v=BsSqbmV3qtc
+
+Gedenkstein Todesmarsch (Meyenburg). A modern photograph, shown as it is today. From the Auschwitz Death March 1945 collection: in January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow; this image shows the place today.
+
+### ADM1-032: Denkmal Todesmarsch 1945 in Stallwang
+- Date: Today
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: Auschwitz Death March 1945 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-032-035-denkmal-todesmarsch-1945-in-stallwang-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-death-march-1945/auschwitz-death-march-1945-032-035-denkmal-todesmarsch-1945-in-stallwang-jpg.jpg
+- Original: Wikimedia Commons Denkmal Todesmarsch 1945 in Stallwang.jpg https://upload.wikimedia.org/wikipedia/commons/8/86/Denkmal_Todesmarsch_1945_in_Stallwang.jpg
+- Video: Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color https://www.youtube.com/watch?v=BsSqbmV3qtc
+
+Denkmal Todesmarsch 1945 in Stallwang. A modern photograph, shown as it is today. From the Auschwitz Death March 1945 collection: in January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow; this image shows the place today.
+
+### ADM1-033: Gedenktafel Todesmarsch Schwarzheide 1945 (1)
+- Date: Today
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: Auschwitz Death March 1945 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-033-036-gedenktafel-todesmarsch-schwarzheide-1945-1-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-death-march-1945/auschwitz-death-march-1945-033-036-gedenktafel-todesmarsch-schwarzheide-1945-1-jpg.jpg
+- Original: Wikimedia Commons Gedenktafel Todesmarsch Schwarzheide 1945 (1).JPG https://upload.wikimedia.org/wikipedia/commons/8/85/Gedenktafel_Todesmarsch_Schwarzheide_1945_%281%29.JPG
+- Video: Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color https://www.youtube.com/watch?v=BsSqbmV3qtc
+
+Gedenktafel Todesmarsch Schwarzheide 1945 (1). A modern photograph, shown as it is today. From the Auschwitz Death March 1945 collection: in January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow; this image shows the place today.
+
+### ADM1-034: Birkenau, Poland, The camps main gate
+- Date: 1945
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz Death March 1945 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-034-037-birkenau-poland-the-camps-main-gate-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-death-march-1945/auschwitz-death-march-1945-034-037-birkenau-poland-the-camps-main-gate-jpg.jpg
+- Original: Wikimedia Commons Birkenau, Poland, The camps main gate.jpg https://upload.wikimedia.org/wikipedia/commons/c/c0/Birkenau%2C_Poland%2C_The_camps_main_gate.jpg
+- Video: Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color https://www.youtube.com/watch?v=BsSqbmV3qtc
+
+Birkenau, Poland, The camps main gate. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Auschwitz Death March 1945 collection: in January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow; this image shows Auschwitz in January 1945 or one of the destination camps where survivors arrived.
+
+### ADM1-035: Bundesarchiv B 285 Bild-04413, KZ Auschwitz, Einfahrt
+- Date: 1945
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: Auschwitz Death March 1945 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-035-038-bundesarchiv-b-285-bild-04413-kz-auschwitz-einfahrt-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-death-march-1945/auschwitz-death-march-1945-035-038-bundesarchiv-b-285-bild-04413-kz-auschwitz-einfahrt-jpg.jpg
+- Original: Wikimedia Commons Bundesarchiv B 285 Bild-04413, KZ Auschwitz, Einfahrt.jpg https://upload.wikimedia.org/wikipedia/commons/2/26/Bundesarchiv_B_285_Bild-04413%2C_KZ_Auschwitz%2C_Einfahrt.jpg
+- Video: Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color https://www.youtube.com/watch?v=BsSqbmV3qtc
+
+Bundesarchiv B 285 Bild-04413, KZ Auschwitz, Einfahrt. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Auschwitz Death March 1945 collection: in January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow; this image shows Auschwitz in January 1945 or one of the destination camps where survivors arrived.
+
+### ADM1-036: Auschwitz II-Birkenau gate, after 1945
+- Date: 1945
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz Death March 1945 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-036-039-auschwitz-ii-birkenau-gate-after-1945-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-death-march-1945/auschwitz-death-march-1945-036-039-auschwitz-ii-birkenau-gate-after-1945-jpg.jpg
+- Original: Wikimedia Commons Auschwitz II-Birkenau gate, after 1945.jpg https://upload.wikimedia.org/wikipedia/commons/c/ce/Auschwitz_II-Birkenau_gate%2C_after_1945.jpg
+- Video: Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color https://www.youtube.com/watch?v=BsSqbmV3qtc
+
+Auschwitz II-Birkenau gate, after 1945. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Auschwitz Death March 1945 collection: in January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow; this image shows Auschwitz in January 1945 or one of the destination camps where survivors arrived.
+
+### ADM1-037: Oświęcim 6
+- Date: 1945
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: Auschwitz Death March 1945 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-037-040-o-wi-cim-6-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-death-march-1945/auschwitz-death-march-1945-037-040-o-wi-cim-6-jpg.jpg
+- Original: Wikimedia Commons Oświęcim 6.jpg https://upload.wikimedia.org/wikipedia/commons/1/19/O%C5%9Bwi%C4%99cim_6.jpg
+- Video: Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color https://www.youtube.com/watch?v=BsSqbmV3qtc
+
+Oświęcim 6. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Auschwitz Death March 1945 collection: in January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow; this image shows Auschwitz in January 1945 or one of the destination camps where survivors arrived.
+
+### ADM1-038: Oświęcim 7
+- Date: 1945
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: Auschwitz Death March 1945 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-038-041-o-wi-cim-7-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-death-march-1945/auschwitz-death-march-1945-038-041-o-wi-cim-7-jpg.jpg
+- Original: Wikimedia Commons Oświęcim 7.jpg https://upload.wikimedia.org/wikipedia/commons/8/8a/O%C5%9Bwi%C4%99cim_7.jpg
+- Video: Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color https://www.youtube.com/watch?v=BsSqbmV3qtc
+
+Oświęcim 7. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Auschwitz Death March 1945 collection: in January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow; this image shows Auschwitz in January 1945 or one of the destination camps where survivors arrived.
+
+### ADM1-039: Muenchen-Allach Dachau sub-camp 1945-04-30 Nr 18145 ushmm
+- Date: 1945
+- Place: Dachau, Germany
+- People: not identified
+- Collection: Auschwitz Death March 1945 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-039-047-muenchen-allach-dachau-sub-camp-1945-04-30-nr-18145-ushm.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-death-march-1945/auschwitz-death-march-1945-039-047-muenchen-allach-dachau-sub-camp-1945-04-30-nr-18145-ushm.jpg
+- Original: Wikimedia Commons Muenchen-Allach Dachau sub-camp 1945-04-30 Nr 18145 ushmm.jpg https://upload.wikimedia.org/wikipedia/commons/a/aa/Muenchen-Allach_Dachau_sub-camp_1945-04-30_Nr_18145_ushmm.jpg
+- Video: Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color https://www.youtube.com/watch?v=BsSqbmV3qtc
+
+Muenchen-Allach Dachau sub-camp 1945-04-30 Nr 18145 ushmm. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Auschwitz Death March 1945 collection: in January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow; this image shows Auschwitz in January 1945 or one of the destination camps where survivors arrived.
+
+### ADM1-040: Kaufering IV Dachau sub-camp 1945-04-29 Nr 81368 ushmm
+- Date: 1945
+- Place: Dachau, Germany
+- People: not identified
+- Collection: Auschwitz Death March 1945 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-040-048-kaufering-iv-dachau-sub-camp-1945-04-29-nr-81368-ushmm-j.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-death-march-1945/auschwitz-death-march-1945-040-048-kaufering-iv-dachau-sub-camp-1945-04-29-nr-81368-ushmm-j.jpg
+- Original: Wikimedia Commons Kaufering IV Dachau sub-camp 1945-04-29 Nr 81368 ushmm.jpg https://upload.wikimedia.org/wikipedia/commons/c/cc/Kaufering_IV_Dachau_sub-camp_1945-04-29_Nr_81368_ushmm.jpg
+- Video: Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color https://www.youtube.com/watch?v=BsSqbmV3qtc
+
+Kaufering IV Dachau sub-camp 1945-04-29 Nr 81368 ushmm. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Auschwitz Death March 1945 collection: in January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow; this image shows Auschwitz in January 1945 or one of the destination camps where survivors arrived.
+
+### ADM1-041: Schwanger Kommando after liberation
+- Date: 1945
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: Auschwitz Death March 1945 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-041-049-schwanger-kommando-after-liberation-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-death-march-1945/auschwitz-death-march-1945-041-049-schwanger-kommando-after-liberation-jpg.jpg
+- Original: Wikimedia Commons Schwanger Kommando after liberation.jpg https://upload.wikimedia.org/wikipedia/commons/c/cc/Schwanger_Kommando_after_liberation.jpg
+- Video: Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color https://www.youtube.com/watch?v=BsSqbmV3qtc
+
+Schwanger Kommando after liberation. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Auschwitz Death March 1945 collection: in January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow; this image shows Auschwitz in January 1945 or one of the destination camps where survivors arrived.
+
+### ADM1-042: Bahnhof Wodzisław Śląski (Loslau)
+- Date: Today
+- Place: Wodzisław Śląski, Poland
+- People: not identified
+- Collection: Auschwitz Death March 1945 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-042-050-bahnhof-wodzis-aw-l-ski-loslau-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-death-march-1945/auschwitz-death-march-1945-042-050-bahnhof-wodzis-aw-l-ski-loslau-jpg.jpg
+- Original: Wikimedia Commons Bahnhof Wodzisław Śląski (Loslau).jpg https://upload.wikimedia.org/wikipedia/commons/4/4f/Bahnhof_Wodzis%C5%82aw_%C5%9Al%C4%85ski_%28Loslau%29.jpg
+- Video: Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color https://www.youtube.com/watch?v=BsSqbmV3qtc
+
+Bahnhof Wodzisław Śląski (Loslau). A modern photograph, shown as it is today. From the Auschwitz Death March 1945 collection: in January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow; this image shows the place today.
+
+### ADM1-043: Wodzisław Śląski - stacja kolejowa 20240814-01
+- Date: Today
+- Place: Wodzisław Śląski, Poland
+- People: not identified
+- Collection: Auschwitz Death March 1945 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-043-051-wodzis-aw-l-ski-stacja-kolejowa-20240814-01-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-death-march-1945/auschwitz-death-march-1945-043-051-wodzis-aw-l-ski-stacja-kolejowa-20240814-01-jpg.jpg
+- Original: Wikimedia Commons Wodzisław Śląski - stacja kolejowa 20240814-01.jpg https://upload.wikimedia.org/wikipedia/commons/7/79/Wodzis%C5%82aw_%C5%9Al%C4%85ski_-_stacja_kolejowa_20240814-01.jpg
+- Video: Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color https://www.youtube.com/watch?v=BsSqbmV3qtc
+
+Wodzisław Śląski - stacja kolejowa 20240814-01. A modern photograph, shown as it is today. From the Auschwitz Death March 1945 collection: in January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow; this image shows the place today.
+
+### ADM1-044: Anka Nathanová and Eva Clarke
+- Date: 1945
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: Auschwitz Death March 1945 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-044-052-anka-nathanov-and-eva-clarke-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-death-march-1945/auschwitz-death-march-1945-044-052-anka-nathanov-and-eva-clarke-jpg.jpg
+- Original: Wikimedia Commons Anka Nathanová and Eva Clarke.jpg https://upload.wikimedia.org/wikipedia/commons/3/31/Anka_Nathanov%C3%A1_and_Eva_Clarke.jpg
+- Video: Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color https://www.youtube.com/watch?v=BsSqbmV3qtc
+
+Anka Nathanová and Eva Clarke. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Auschwitz Death March 1945 collection: in January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow; this image shows Auschwitz in January 1945 or one of the destination camps where survivors arrived.
 
