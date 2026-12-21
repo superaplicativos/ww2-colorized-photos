@@ -161,8 +161,24 @@
   "slug": "auschwitz-death-march-1945",
   "title": "Auschwitz Death March 1945 in Color",
   "short": "Auschwitz Death March 1945 in Color",
-  "description": "TODO: describe this collection.",
+  "description": "In January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow, told through real photographs restored in color.",
   "facts": [],
-  "videos": []
+  "videos": [
+   "BsSqbmV3qtc"
+  ]
+ },
+ {
+  "slug": "auschwitz-seven-mysteries",
+  "title": "Auschwitz: Seven Mysteries in Color",
+  "short": "Auschwitz: Seven Mysteries in Color",
+  "description": "Seven questions Auschwitz still cannot answer — Heinrich Müller, Raoul Wallenberg, the boy with his hands up, Alberto Errera, the Kanada gold, the burned records and what Britain knew — told through real photographs restored in color, with fact, uncertainty and rejected theories kept apart.",
+  "facts": [
+   "Heinrich Müller: a body identified in Berlin in 2013, never confirmed by DNA.",
+   "Raoul Wallenberg: official death date 17 July 1947, still contested.",
+   "The Auschwitz museum holds about 10 percent of the camp documentation."
+  ],
+  "videos": [
+   "lo_CwyZzzrU"
+  ]
  }
 ]

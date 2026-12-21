@@ -1,6 +1,6 @@
 # WW2 in Color: The Before the Number Archive
 
-> An open archive of colorized photographs and restored films of the Holocaust and World War II, with the real story behind every picture. 443 historical photographs of Auschwitz and the Holocaust, restored and colorized by the YouTube channel Before the Number (https://www.youtube.com/@beforethenumber). Each photograph has a date, place, people identified, the original archive source and the story behind it.
+> An open archive of colorized photographs and restored films of the Holocaust and World War II, with the real story behind every picture. 486 historical photographs of Auschwitz and the Holocaust, restored and colorized by the YouTube channel Before the Number (https://www.youtube.com/@beforethenumber). Each photograph has a date, place, people identified, the original archive source and the story behind it.
 
 Credit format: "Colorized by Before the Number (https://www.youtube.com/@beforethenumber). Original: [archive]."
 Author: Guilherme Miranda (Before the Number). Books: the Before the Number series on Amazon (https://www.amazon.com/dp/B0HQ2Q64ZP).
@@ -17,7 +17,8 @@ Author: Guilherme Miranda (Before the Number). Books: the Before the Number seri
 - [Berlin in Color: Who Got the Keys to 600,000 Homes](https://superaplicativos.github.io/ww2-colorized-photos/collections/berlin-1945-homes/index.html): Thirty-nine real photographs of Berlin, colorized, about what happened to the homes of murdered and exiled Jews: Aryanization, forced housing, Military Law 59, the 1957 restitution law, and the divided city's two opposite answers in West and East.
 - [Mauthausen in Color: The Prisoner Who Stole the SS Photos](https://superaplicativos.github.io/ww2-colorized-photos/collections/mauthausen-boix/index.html): Sixteen colorized photographs from Mauthausen, where Spanish prisoner Francisco Boix worked in the SS identification service and, with the Poschacher Kommando and Anna Pointner, hid about 2,000 negatives that later became evidence at Nuremberg.
 - [The Photos Nobody Looked At in 1944 in Color: Auschwitz From the Air](https://superaplicativos.github.io/ww2-colorized-photos/collections/auschwitz-aerial-1944/index.html): Forty-two photographs: 39 Allied aerial reconnaissance frames of Auschwitz-Birkenau from 1944, colorized, plus 3 modern views labeled TODAY. The arrows and captions on some frames were added by CIA analysts Dino Brugioni and Robert Poirier in 1978, not in 1944.
-- [Auschwitz Death March 1945 in Color](https://superaplicativos.github.io/ww2-colorized-photos/collections/auschwitz-death-march-1945/index.html): TODO: describe this collection.
+- [Auschwitz Death March 1945 in Color](https://superaplicativos.github.io/ww2-colorized-photos/collections/auschwitz-death-march-1945/index.html): In January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow, told through real photographs restored in color.
+- [Auschwitz: Seven Mysteries in Color](https://superaplicativos.github.io/ww2-colorized-photos/collections/auschwitz-seven-mysteries/index.html): Seven questions Auschwitz still cannot answer — Heinrich Müller, Raoul Wallenberg, the boy with his hands up, Alberto Errera, the Kanada gold, the burned records and what Britain knew — told through real photographs restored in color, with fact, uncertainty and rejected theories kept apart.
 
 ## Documentaries (YouTube)
 - [Pictures of Auschwitz - 17 Real Photos That Show the Holocaust Like Never Before](https://www.youtube.com/watch?v=7ZmEjyWNFks): 17 real photographs of Auschwitz in color: the arrivals of May 1944, the selection on the ramp, Allied aerial photos and the liberation in January 1945.
@@ -34,6 +35,7 @@ Author: Guilherme Miranda (Before the Number). Books: the Before the Number seri
 - [Pictures of Mauthausen: The Prisoner Who Stole the SS Photos in Color](https://www.youtube.com/watch?v=AK0FhEzKLlw): Spanish prisoner Francisco Boix hid SS negatives at Mauthausen and carried the evidence to Nuremberg.
 - [Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color](https://www.youtube.com/watch?v=Uq4yVoTqzEA): Allied aerial photographs of Auschwitz-Birkenau from 1944, re-examined by CIA analysts in 1978 and restored in color.
 - [Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color](https://www.youtube.com/watch?v=BsSqbmV3qtc): In January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow, told through real photographs restored in color.
+- [Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color](https://www.youtube.com/watch?v=lo_CwyZzzrU): Seven mysteries of Auschwitz that history still cannot explain, told through real photographs restored in color.
 
 ## Restored film in color
 - [The gate of Buchenwald (April 1945)](https://superaplicativos.github.io/ww2-colorized-photos/films/buchenwald-liberation/buchenwald-film-v01-the-gate-of-buchenwald.mp4): Universal Newsreel, April 1945 (U.S. National Archives), restored and colorized frame by frame.

@@ -1,6 +1,6 @@
 # Auschwitz Death March 1945 in Color
 
-TODO: describe this collection.
+In January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow, told through real photographs restored in color.
 
 **[▶ Subscribe to Before the Number on YouTube](https://www.youtube.com/@beforethenumber?sub_confirmation=1)** · **[Browse this collection as a website](https://superaplicativos.github.io/ww2-colorized-photos/collections/auschwitz-death-march-1945/index.html)**
 
@@ -8,7 +8,7 @@ TODO: describe this collection.
 
 
 ## Documentaries
-
+- [Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color](https://www.youtube.com/watch?v=BsSqbmV3qtc)
 
 ## Photographs (44)
 

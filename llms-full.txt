@@ -1,6 +1,6 @@
 # WW2 in Color: The Before the Number Archive
 
-> An open archive of colorized photographs and restored films of the Holocaust and World War II, with the real story behind every picture. 443 historical photographs of Auschwitz and the Holocaust, restored and colorized by the YouTube channel Before the Number (https://www.youtube.com/@beforethenumber). Each photograph has a date, place, people identified, the original archive source and the story behind it.
+> An open archive of colorized photographs and restored films of the Holocaust and World War II, with the real story behind every picture. 486 historical photographs of Auschwitz and the Holocaust, restored and colorized by the YouTube channel Before the Number (https://www.youtube.com/@beforethenumber). Each photograph has a date, place, people identified, the original archive source and the story behind it.
 
 Credit format: "Colorized by Before the Number (https://www.youtube.com/@beforethenumber). Original: [archive]."
 Author: Guilherme Miranda (Before the Number). Books: the Before the Number series on Amazon (https://www.amazon.com/dp/B0HQ2Q64ZP).
@@ -17,7 +17,8 @@ Author: Guilherme Miranda (Before the Number). Books: the Before the Number seri
 - [Berlin in Color: Who Got the Keys to 600,000 Homes](https://superaplicativos.github.io/ww2-colorized-photos/collections/berlin-1945-homes/index.html): Thirty-nine real photographs of Berlin, colorized, about what happened to the homes of murdered and exiled Jews: Aryanization, forced housing, Military Law 59, the 1957 restitution law, and the divided city's two opposite answers in West and East.
 - [Mauthausen in Color: The Prisoner Who Stole the SS Photos](https://superaplicativos.github.io/ww2-colorized-photos/collections/mauthausen-boix/index.html): Sixteen colorized photographs from Mauthausen, where Spanish prisoner Francisco Boix worked in the SS identification service and, with the Poschacher Kommando and Anna Pointner, hid about 2,000 negatives that later became evidence at Nuremberg.
 - [The Photos Nobody Looked At in 1944 in Color: Auschwitz From the Air](https://superaplicativos.github.io/ww2-colorized-photos/collections/auschwitz-aerial-1944/index.html): Forty-two photographs: 39 Allied aerial reconnaissance frames of Auschwitz-Birkenau from 1944, colorized, plus 3 modern views labeled TODAY. The arrows and captions on some frames were added by CIA analysts Dino Brugioni and Robert Poirier in 1978, not in 1944.
-- [Auschwitz Death March 1945 in Color](https://superaplicativos.github.io/ww2-colorized-photos/collections/auschwitz-death-march-1945/index.html): TODO: describe this collection.
+- [Auschwitz Death March 1945 in Color](https://superaplicativos.github.io/ww2-colorized-photos/collections/auschwitz-death-march-1945/index.html): In January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow, told through real photographs restored in color.
+- [Auschwitz: Seven Mysteries in Color](https://superaplicativos.github.io/ww2-colorized-photos/collections/auschwitz-seven-mysteries/index.html): Seven questions Auschwitz still cannot answer — Heinrich Müller, Raoul Wallenberg, the boy with his hands up, Alberto Errera, the Kanada gold, the burned records and what Britain knew — told through real photographs restored in color, with fact, uncertainty and rejected theories kept apart.
 
 ## Documentaries (YouTube)
 - [Pictures of Auschwitz - 17 Real Photos That Show the Holocaust Like Never Before](https://www.youtube.com/watch?v=7ZmEjyWNFks): 17 real photographs of Auschwitz in color: the arrivals of May 1944, the selection on the ramp, Allied aerial photos and the liberation in January 1945.
@@ -34,6 +35,7 @@ Author: Guilherme Miranda (Before the Number). Books: the Before the Number seri
 - [Pictures of Mauthausen: The Prisoner Who Stole the SS Photos in Color](https://www.youtube.com/watch?v=AK0FhEzKLlw): Spanish prisoner Francisco Boix hid SS negatives at Mauthausen and carried the evidence to Nuremberg.
 - [Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color](https://www.youtube.com/watch?v=Uq4yVoTqzEA): Allied aerial photographs of Auschwitz-Birkenau from 1944, re-examined by CIA analysts in 1978 and restored in color.
 - [Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color](https://www.youtube.com/watch?v=BsSqbmV3qtc): In January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow, told through real photographs restored in color.
+- [Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color](https://www.youtube.com/watch?v=lo_CwyZzzrU): Seven mysteries of Auschwitz that history still cannot explain, told through real photographs restored in color.
 
 ## Restored film in color
 - [The gate of Buchenwald (April 1945)](https://superaplicativos.github.io/ww2-colorized-photos/films/buchenwald-liberation/buchenwald-film-v01-the-gate-of-buchenwald.mp4): Universal Newsreel, April 1945 (U.S. National Archives), restored and colorized frame by frame.
@@ -5634,4 +5636,520 @@ Wodzisław Śląski - stacja kolejowa 20240814-01. A modern photograph, shown as
 - Video: Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color https://www.youtube.com/watch?v=BsSqbmV3qtc
 
 Anka Nathanová and Eva Clarke. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Auschwitz Death March 1945 collection: in January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow; this image shows Auschwitz in January 1945 or one of the destination camps where survivors arrived.
+
+### ASM-001: Berlin, 1945 (002)
+- Date: 1945
+- Place: Berlin, Germany
+- People: not identified
+- Collection: Auschwitz: Seven Mysteries in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-001-002-berlin1945.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-seven-mysteries/auschwitz-seven-mysteries-001-002-berlin1945.jpg
+- Original: Wikimedia Commons 002_berlin1945.jpg 
+- Video: Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color https://www.youtube.com/watch?v=lo_CwyZzzrU
+
+Berlin, 1945. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Seven Mysteries collection: seven questions Auschwitz still cannot answer, with fact, uncertainty and rejected theories kept apart.
+
+### ASM-002: Berlin, 1945 (006)
+- Date: 1945
+- Place: Berlin, Germany
+- People: not identified
+- Collection: Auschwitz: Seven Mysteries in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-002-006-berlin1945.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-seven-mysteries/auschwitz-seven-mysteries-002-006-berlin1945.jpg
+- Original: Wikimedia Commons 006_berlin1945.jpg 
+- Video: Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color https://www.youtube.com/watch?v=lo_CwyZzzrU
+
+Berlin, 1945. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Seven Mysteries collection: seven questions Auschwitz still cannot answer, with fact, uncertainty and rejected theories kept apart.
+
+### ASM-003: Berlin, 1945 (007)
+- Date: 1945
+- Place: Berlin, Germany
+- People: not identified
+- Collection: Auschwitz: Seven Mysteries in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-003-007-berlin1945.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-seven-mysteries/auschwitz-seven-mysteries-003-007-berlin1945.jpg
+- Original: Wikimedia Commons 007_berlin1945.jpg 
+- Video: Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color https://www.youtube.com/watch?v=lo_CwyZzzrU
+
+Berlin, 1945. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Seven Mysteries collection: seven questions Auschwitz still cannot answer, with fact, uncertainty and rejected theories kept apart.
+
+### ASM-004: Raoul Wallenberg and Budapest, 1944 (009)
+- Date: 1944
+- Place: Budapest, Hungary
+- People: not identified
+- Collection: Auschwitz: Seven Mysteries in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-004-009-wallenberg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-seven-mysteries/auschwitz-seven-mysteries-004-009-wallenberg.jpg
+- Original: Wikimedia Commons 009_wallenberg.jpg 
+- Video: Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color https://www.youtube.com/watch?v=lo_CwyZzzrU
+
+Raoul Wallenberg and Budapest, 1944. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Seven Mysteries collection: seven questions Auschwitz still cannot answer, with fact, uncertainty and rejected theories kept apart.
+
+### ASM-005: Raoul Wallenberg and Budapest, 1944 (011)
+- Date: 1944
+- Place: Budapest, Hungary
+- People: not identified
+- Collection: Auschwitz: Seven Mysteries in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-005-011-wallenberg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-seven-mysteries/auschwitz-seven-mysteries-005-011-wallenberg.jpg
+- Original: Wikimedia Commons 011_wallenberg.jpg 
+- Video: Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color https://www.youtube.com/watch?v=lo_CwyZzzrU
+
+Raoul Wallenberg and Budapest, 1944. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Seven Mysteries collection: seven questions Auschwitz still cannot answer, with fact, uncertainty and rejected theories kept apart.
+
+### ASM-006: Raoul Wallenberg and Budapest, 1944 (012)
+- Date: 1944
+- Place: Budapest, Hungary
+- People: not identified
+- Collection: Auschwitz: Seven Mysteries in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-006-012-wallenberg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-seven-mysteries/auschwitz-seven-mysteries-006-012-wallenberg.jpg
+- Original: Wikimedia Commons 012_wallenberg.jpg 
+- Video: Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color https://www.youtube.com/watch?v=lo_CwyZzzrU
+
+Raoul Wallenberg and Budapest, 1944. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Seven Mysteries collection: seven questions Auschwitz still cannot answer, with fact, uncertainty and rejected theories kept apart.
+
+### ASM-007: Warsaw Ghetto, 1943 (017)
+- Date: 1943
+- Place: Warsaw, Poland
+- People: not identified
+- Collection: Auschwitz: Seven Mysteries in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-007-017-warsawboy.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-seven-mysteries/auschwitz-seven-mysteries-007-017-warsawboy.jpg
+- Original: Wikimedia Commons 017_warsawboy.jpg 
+- Video: Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color https://www.youtube.com/watch?v=lo_CwyZzzrU
+
+Warsaw Ghetto, 1943. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Seven Mysteries collection: seven questions Auschwitz still cannot answer, with fact, uncertainty and rejected theories kept apart.
+
+### ASM-008: Warsaw Ghetto, 1943 (018)
+- Date: 1943
+- Place: Warsaw, Poland
+- People: not identified
+- Collection: Auschwitz: Seven Mysteries in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-008-018-warsawboy.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-seven-mysteries/auschwitz-seven-mysteries-008-018-warsawboy.jpg
+- Original: Wikimedia Commons 018_warsawboy.jpg 
+- Video: Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color https://www.youtube.com/watch?v=lo_CwyZzzrU
+
+Warsaw Ghetto, 1943. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Seven Mysteries collection: seven questions Auschwitz still cannot answer, with fact, uncertainty and rejected theories kept apart.
+
+### ASM-009: Warsaw Ghetto, 1943 (019)
+- Date: 1943
+- Place: Warsaw, Poland
+- People: not identified
+- Collection: Auschwitz: Seven Mysteries in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-009-019-warsawboy.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-seven-mysteries/auschwitz-seven-mysteries-009-019-warsawboy.jpg
+- Original: Wikimedia Commons 019_warsawboy.jpg 
+- Video: Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color https://www.youtube.com/watch?v=lo_CwyZzzrU
+
+Warsaw Ghetto, 1943. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Seven Mysteries collection: seven questions Auschwitz still cannot answer, with fact, uncertainty and rejected theories kept apart.
+
+### ASM-010: Warsaw Ghetto, 1943 (020)
+- Date: 1943
+- Place: Warsaw, Poland
+- People: not identified
+- Collection: Auschwitz: Seven Mysteries in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-010-020-warsawboy.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-seven-mysteries/auschwitz-seven-mysteries-010-020-warsawboy.jpg
+- Original: Wikimedia Commons 020_warsawboy.jpg 
+- Video: Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color https://www.youtube.com/watch?v=lo_CwyZzzrU
+
+Warsaw Ghetto, 1943. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Seven Mysteries collection: seven questions Auschwitz still cannot answer, with fact, uncertainty and rejected theories kept apart.
+
+### ASM-011: Warsaw Ghetto, 1943 (021)
+- Date: 1943
+- Place: Warsaw, Poland
+- People: not identified
+- Collection: Auschwitz: Seven Mysteries in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-011-021-warsawboy.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-seven-mysteries/auschwitz-seven-mysteries-011-021-warsawboy.jpg
+- Original: Wikimedia Commons 021_warsawboy.jpg 
+- Video: Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color https://www.youtube.com/watch?v=lo_CwyZzzrU
+
+Warsaw Ghetto, 1943. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Seven Mysteries collection: seven questions Auschwitz still cannot answer, with fact, uncertainty and rejected theories kept apart.
+
+### ASM-012: Warsaw Ghetto, 1943 (022)
+- Date: 1943
+- Place: Warsaw, Poland
+- People: not identified
+- Collection: Auschwitz: Seven Mysteries in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-012-022-warsawboy.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-seven-mysteries/auschwitz-seven-mysteries-012-022-warsawboy.jpg
+- Original: Wikimedia Commons 022_warsawboy.jpg 
+- Video: Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color https://www.youtube.com/watch?v=lo_CwyZzzrU
+
+Warsaw Ghetto, 1943. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Seven Mysteries collection: seven questions Auschwitz still cannot answer, with fact, uncertainty and rejected theories kept apart.
+
+### ASM-013: Warsaw Ghetto, 1943 (023)
+- Date: 1943
+- Place: Warsaw, Poland
+- People: not identified
+- Collection: Auschwitz: Seven Mysteries in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-013-023-warsawboy.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-seven-mysteries/auschwitz-seven-mysteries-013-023-warsawboy.jpg
+- Original: Wikimedia Commons 023_warsawboy.jpg 
+- Video: Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color https://www.youtube.com/watch?v=lo_CwyZzzrU
+
+Warsaw Ghetto, 1943. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Seven Mysteries collection: seven questions Auschwitz still cannot answer, with fact, uncertainty and rejected theories kept apart.
+
+### ASM-014: Warsaw Ghetto uprising, 1943 (024)
+- Date: 1943
+- Place: Warsaw, Poland
+- People: not identified
+- Collection: Auschwitz: Seven Mysteries in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-014-024-stroop.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-seven-mysteries/auschwitz-seven-mysteries-014-024-stroop.jpg
+- Original: Wikimedia Commons 024_stroop.jpg 
+- Video: Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color https://www.youtube.com/watch?v=lo_CwyZzzrU
+
+Warsaw Ghetto uprising, 1943. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Seven Mysteries collection: seven questions Auschwitz still cannot answer, with fact, uncertainty and rejected theories kept apart.
+
+### ASM-015: Warsaw Ghetto uprising, 1943 (025)
+- Date: 1943
+- Place: Warsaw, Poland
+- People: not identified
+- Collection: Auschwitz: Seven Mysteries in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-015-025-stroop.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-seven-mysteries/auschwitz-seven-mysteries-015-025-stroop.jpg
+- Original: Wikimedia Commons 025_stroop.jpg 
+- Video: Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color https://www.youtube.com/watch?v=lo_CwyZzzrU
+
+Warsaw Ghetto uprising, 1943. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Seven Mysteries collection: seven questions Auschwitz still cannot answer, with fact, uncertainty and rejected theories kept apart.
+
+### ASM-016: Warsaw Ghetto uprising, 1943 (026)
+- Date: 1943
+- Place: Warsaw, Poland
+- People: not identified
+- Collection: Auschwitz: Seven Mysteries in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-016-026-stroop.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-seven-mysteries/auschwitz-seven-mysteries-016-026-stroop.jpg
+- Original: Wikimedia Commons 026_stroop.jpg 
+- Video: Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color https://www.youtube.com/watch?v=lo_CwyZzzrU
+
+Warsaw Ghetto uprising, 1943. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Seven Mysteries collection: seven questions Auschwitz still cannot answer, with fact, uncertainty and rejected theories kept apart.
+
+### ASM-017: Warsaw Ghetto uprising, 1943 (027)
+- Date: 1943
+- Place: Warsaw, Poland
+- People: not identified
+- Collection: Auschwitz: Seven Mysteries in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-017-027-stroop.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-seven-mysteries/auschwitz-seven-mysteries-017-027-stroop.jpg
+- Original: Wikimedia Commons 027_stroop.jpg 
+- Video: Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color https://www.youtube.com/watch?v=lo_CwyZzzrU
+
+Warsaw Ghetto uprising, 1943. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Seven Mysteries collection: seven questions Auschwitz still cannot answer, with fact, uncertainty and rejected theories kept apart.
+
+### ASM-018: Auschwitz-Birkenau today (028)
+- Date: Today
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: Seven Mysteries in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-018-028-birkenau.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-seven-mysteries/auschwitz-seven-mysteries-018-028-birkenau.jpg
+- Original: Wikimedia Commons 028_birkenau.jpg 
+- Video: Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color https://www.youtube.com/watch?v=lo_CwyZzzrU
+
+Auschwitz-Birkenau today. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Seven Mysteries collection: seven questions Auschwitz still cannot answer, with fact, uncertainty and rejected theories kept apart.
+
+### ASM-019: Auschwitz-Birkenau today (029)
+- Date: Today
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: Seven Mysteries in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-019-029-birkenau.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-seven-mysteries/auschwitz-seven-mysteries-019-029-birkenau.jpg
+- Original: Wikimedia Commons 029_birkenau.jpg 
+- Video: Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color https://www.youtube.com/watch?v=lo_CwyZzzrU
+
+Auschwitz-Birkenau today. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Seven Mysteries collection: seven questions Auschwitz still cannot answer, with fact, uncertainty and rejected theories kept apart.
+
+### ASM-020: Auschwitz-Birkenau today (030)
+- Date: Today
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: Seven Mysteries in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-020-030-birkenau.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-seven-mysteries/auschwitz-seven-mysteries-020-030-birkenau.jpg
+- Original: Wikimedia Commons 030_birkenau.jpg 
+- Video: Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color https://www.youtube.com/watch?v=lo_CwyZzzrU
+
+Auschwitz-Birkenau today. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Seven Mysteries collection: seven questions Auschwitz still cannot answer, with fact, uncertainty and rejected theories kept apart.
+
+### ASM-021: Auschwitz-Birkenau today (031)
+- Date: Today
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: Seven Mysteries in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-021-031-birkenau.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-seven-mysteries/auschwitz-seven-mysteries-021-031-birkenau.jpg
+- Original: Wikimedia Commons 031_birkenau.jpg 
+- Video: Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color https://www.youtube.com/watch?v=lo_CwyZzzrU
+
+Auschwitz-Birkenau today. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Seven Mysteries collection: seven questions Auschwitz still cannot answer, with fact, uncertainty and rejected theories kept apart.
+
+### ASM-022: Auschwitz-Birkenau today (032)
+- Date: Today
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: Seven Mysteries in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-022-032-birkenau.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-seven-mysteries/auschwitz-seven-mysteries-022-032-birkenau.jpg
+- Original: Wikimedia Commons 032_birkenau.jpg 
+- Video: Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color https://www.youtube.com/watch?v=lo_CwyZzzrU
+
+Auschwitz-Birkenau today. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Seven Mysteries collection: seven questions Auschwitz still cannot answer, with fact, uncertainty and rejected theories kept apart.
+
+### ASM-023: Auschwitz-Birkenau today (033)
+- Date: Today
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: Seven Mysteries in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-023-033-birkenau.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-seven-mysteries/auschwitz-seven-mysteries-023-033-birkenau.jpg
+- Original: Wikimedia Commons 033_birkenau.jpg 
+- Video: Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color https://www.youtube.com/watch?v=lo_CwyZzzrU
+
+Auschwitz-Birkenau today. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Seven Mysteries collection: seven questions Auschwitz still cannot answer, with fact, uncertainty and rejected theories kept apart.
+
+### ASM-024: Auschwitz-Birkenau today (034)
+- Date: Today
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: Seven Mysteries in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-024-034-birkenau.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-seven-mysteries/auschwitz-seven-mysteries-024-034-birkenau.jpg
+- Original: Wikimedia Commons 034_birkenau.jpg 
+- Video: Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color https://www.youtube.com/watch?v=lo_CwyZzzrU
+
+Auschwitz-Birkenau today. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Seven Mysteries collection: seven questions Auschwitz still cannot answer, with fact, uncertainty and rejected theories kept apart.
+
+### ASM-025: Auschwitz-Birkenau today (036)
+- Date: Today
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: Seven Mysteries in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-025-036-birkenau.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-seven-mysteries/auschwitz-seven-mysteries-025-036-birkenau.jpg
+- Original: Wikimedia Commons 036_birkenau.jpg 
+- Video: Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color https://www.youtube.com/watch?v=lo_CwyZzzrU
+
+Auschwitz-Birkenau today. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Seven Mysteries collection: seven questions Auschwitz still cannot answer, with fact, uncertainty and rejected theories kept apart.
+
+### ASM-026: Auschwitz-Birkenau today (037)
+- Date: Today
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: Seven Mysteries in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-026-037-birkenau.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-seven-mysteries/auschwitz-seven-mysteries-026-037-birkenau.jpg
+- Original: Wikimedia Commons 037_birkenau.jpg 
+- Video: Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color https://www.youtube.com/watch?v=lo_CwyZzzrU
+
+Auschwitz-Birkenau today. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Seven Mysteries collection: seven questions Auschwitz still cannot answer, with fact, uncertainty and rejected theories kept apart.
+
+### ASM-027: Auschwitz-Birkenau today (038)
+- Date: Today
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: Seven Mysteries in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-027-038-birkenau.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-seven-mysteries/auschwitz-seven-mysteries-027-038-birkenau.jpg
+- Original: Wikimedia Commons 038_birkenau.jpg 
+- Video: Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color https://www.youtube.com/watch?v=lo_CwyZzzrU
+
+Auschwitz-Birkenau today. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Seven Mysteries collection: seven questions Auschwitz still cannot answer, with fact, uncertainty and rejected theories kept apart.
+
+### ASM-028: Auschwitz-Birkenau today (039)
+- Date: Today
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: Seven Mysteries in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-028-039-birkenau.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-seven-mysteries/auschwitz-seven-mysteries-028-039-birkenau.jpg
+- Original: Wikimedia Commons 039_birkenau.jpg 
+- Video: Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color https://www.youtube.com/watch?v=lo_CwyZzzrU
+
+Auschwitz-Birkenau today. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Seven Mysteries collection: seven questions Auschwitz still cannot answer, with fact, uncertainty and rejected theories kept apart.
+
+### ASM-029: Victims' belongings at Auschwitz today (040)
+- Date: Today
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: Auschwitz: Seven Mysteries in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-029-040-belongings.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-seven-mysteries/auschwitz-seven-mysteries-029-040-belongings.jpg
+- Original: Wikimedia Commons 040_belongings.jpg 
+- Video: Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color https://www.youtube.com/watch?v=lo_CwyZzzrU
+
+Victims' belongings at Auschwitz today. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Seven Mysteries collection: seven questions Auschwitz still cannot answer, with fact, uncertainty and rejected theories kept apart.
+
+### ASM-030: Victims' shoes at Auschwitz today (041)
+- Date: Today
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: Auschwitz: Seven Mysteries in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-030-041-shoes.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-seven-mysteries/auschwitz-seven-mysteries-030-041-shoes.jpg
+- Original: Wikimedia Commons 041_shoes.jpg 
+- Video: Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color https://www.youtube.com/watch?v=lo_CwyZzzrU
+
+Victims' shoes at Auschwitz today. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Seven Mysteries collection: seven questions Auschwitz still cannot answer, with fact, uncertainty and rejected theories kept apart.
+
+### ASM-031: Liberated prisoners, 1945 (042)
+- Date: 1945
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: Auschwitz: Seven Mysteries in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-031-042-records.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-seven-mysteries/auschwitz-seven-mysteries-031-042-records.jpg
+- Original: Wikimedia Commons 042_records.jpg 
+- Video: Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color https://www.youtube.com/watch?v=lo_CwyZzzrU
+
+Liberated prisoners, 1945. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Seven Mysteries collection: seven questions Auschwitz still cannot answer, with fact, uncertainty and rejected theories kept apart.
+
+### ASM-032: Vrba-Wetzler report, 1944 (043)
+- Date: 1944
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: Auschwitz: Seven Mysteries in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-032-043-vrba.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-seven-mysteries/auschwitz-seven-mysteries-032-043-vrba.jpg
+- Original: Wikimedia Commons 043_vrba.jpg 
+- Video: Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color https://www.youtube.com/watch?v=lo_CwyZzzrU
+
+Vrba-Wetzler report, 1944. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Seven Mysteries collection: seven questions Auschwitz still cannot answer, with fact, uncertainty and rejected theories kept apart.
+
+### ASM-033: Vrba-Wetzler report, 1944 (044)
+- Date: 1944
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: Auschwitz: Seven Mysteries in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-033-044-wetzler.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-seven-mysteries/auschwitz-seven-mysteries-033-044-wetzler.jpg
+- Original: Wikimedia Commons 044_wetzler.jpg 
+- Video: Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color https://www.youtube.com/watch?v=lo_CwyZzzrU
+
+Vrba-Wetzler report, 1944. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Seven Mysteries collection: seven questions Auschwitz still cannot answer, with fact, uncertainty and rejected theories kept apart.
+
+### ASM-034: Auschwitz-Birkenau from the air, 1944 (045)
+- Date: 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: Seven Mysteries in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-034-045-aerial.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-seven-mysteries/auschwitz-seven-mysteries-034-045-aerial.jpg
+- Original: Wikimedia Commons 045_aerial.jpg 
+- Video: Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color https://www.youtube.com/watch?v=lo_CwyZzzrU
+
+Auschwitz-Birkenau from the air, 1944. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Seven Mysteries collection: seven questions Auschwitz still cannot answer, with fact, uncertainty and rejected theories kept apart.
+
+### ASM-035: Budapest, 1944 (047)
+- Date: 1944
+- Place: Budapest, Hungary
+- People: not identified
+- Collection: Auschwitz: Seven Mysteries in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-035-047-budapest.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-seven-mysteries/auschwitz-seven-mysteries-035-047-budapest.jpg
+- Original: Wikimedia Commons 047_budapest.jpg 
+- Video: Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color https://www.youtube.com/watch?v=lo_CwyZzzrU
+
+Budapest, 1944. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Seven Mysteries collection: seven questions Auschwitz still cannot answer, with fact, uncertainty and rejected theories kept apart.
+
+### ASM-036: Crematorium ruins at Birkenau today (048)
+- Date: Today
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: Seven Mysteries in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-036-048-crematorium.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-seven-mysteries/auschwitz-seven-mysteries-036-048-crematorium.jpg
+- Original: Wikimedia Commons 048_crematorium.jpg 
+- Video: Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color https://www.youtube.com/watch?v=lo_CwyZzzrU
+
+Crematorium ruins at Birkenau today. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Seven Mysteries collection: seven questions Auschwitz still cannot answer, with fact, uncertainty and rejected theories kept apart.
+
+### ASM-037: Warsaw Ghetto (049)
+- Date: 1943
+- Place: Warsaw, Poland
+- People: not identified
+- Collection: Auschwitz: Seven Mysteries in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-037-049-warsaw.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-seven-mysteries/auschwitz-seven-mysteries-037-049-warsaw.jpg
+- Original: Wikimedia Commons 049_warsaw.jpg 
+- Video: Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color https://www.youtube.com/watch?v=lo_CwyZzzrU
+
+Warsaw Ghetto. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Seven Mysteries collection: seven questions Auschwitz still cannot answer, with fact, uncertainty and rejected theories kept apart.
+
+### ASM-038: Danube memorial, Budapest today (053)
+- Date: Today
+- Place: Budapest, Hungary
+- People: not identified
+- Collection: Auschwitz: Seven Mysteries in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-038-053-danube.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-seven-mysteries/auschwitz-seven-mysteries-038-053-danube.jpg
+- Original: Wikimedia Commons 053_danube.jpg 
+- Video: Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color https://www.youtube.com/watch?v=lo_CwyZzzrU
+
+Danube memorial, Budapest today. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Seven Mysteries collection: seven questions Auschwitz still cannot answer, with fact, uncertainty and rejected theories kept apart.
+
+### ASM-039: Warsaw Ghetto (057)
+- Date: 1943
+- Place: Warsaw, Poland
+- People: not identified
+- Collection: Auschwitz: Seven Mysteries in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-039-057-warsaw.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-seven-mysteries/auschwitz-seven-mysteries-039-057-warsaw.jpg
+- Original: Wikimedia Commons Ghetto Wall Warsaw Ghetto 010.jpg https://commons.wikimedia.org/wiki/File:Ghetto_Wall_Warsaw_Ghetto_010.jpg
+- Video: Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color https://www.youtube.com/watch?v=lo_CwyZzzrU
+
+Warsaw Ghetto. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Seven Mysteries collection: seven questions Auschwitz still cannot answer, with fact, uncertainty and rejected theories kept apart.
+
+### ASM-040: Auschwitz-Birkenau today (058)
+- Date: Today
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: Seven Mysteries in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-040-058-birkenau2.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-seven-mysteries/auschwitz-seven-mysteries-040-058-birkenau2.jpg
+- Original: Wikimedia Commons Auschwitz-Birkenau-Kommandantur-Gebäude-2.jpg https://commons.wikimedia.org/wiki/File:Auschwitz-Birkenau-Kommandantur-Geb%C3%A4ude-2.jpg
+- Video: Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color https://www.youtube.com/watch?v=lo_CwyZzzrU
+
+Auschwitz-Birkenau today. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Seven Mysteries collection: seven questions Auschwitz still cannot answer, with fact, uncertainty and rejected theories kept apart.
+
+### ASM-041: Auschwitz-Birkenau today (059)
+- Date: Today
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: Auschwitz: Seven Mysteries in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-041-059-birkenau2.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-seven-mysteries/auschwitz-seven-mysteries-041-059-birkenau2.jpg
+- Original: Wikimedia Commons Auschwitz II-Birkenau, barracks, 1987.jpg https://commons.wikimedia.org/wiki/File:Auschwitz_II-Birkenau,_barracks,_1987.jpg
+- Video: Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color https://www.youtube.com/watch?v=lo_CwyZzzrU
+
+Auschwitz-Birkenau today. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Seven Mysteries collection: seven questions Auschwitz still cannot answer, with fact, uncertainty and rejected theories kept apart.
+
+### ASM-042: Budapest, 1944-1945 (060)
+- Date: 1944
+- Place: Budapest, Hungary
+- People: not identified
+- Collection: Auschwitz: Seven Mysteries in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-042-060-budapest2.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-seven-mysteries/auschwitz-seven-mysteries-042-060-budapest2.jpg
+- Original: Wikimedia Commons 1944 május. Hősők emlékünnepe koszorúzás plakát, Budapest Fortepan 72716.jpg https://commons.wikimedia.org/wiki/File:1944_m%C3%A1jus._H%C5%91s%C5%91k_eml%C3%A9k%C3%BCnnepe_koszor%C3%BAz%C3%A1s_plak%C3%A1t,_Budapest_Fortepan_72716.jpg
+- Video: Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color https://www.youtube.com/watch?v=lo_CwyZzzrU
+
+Budapest, 1944-1945. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Seven Mysteries collection: seven questions Auschwitz still cannot answer, with fact, uncertainty and rejected theories kept apart.
+
+### ASM-043: Budapest, 1944-1945 (061)
+- Date: 1944
+- Place: Budapest, Hungary
+- People: not identified
+- Collection: Auschwitz: Seven Mysteries in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-043-061-budapest2.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-seven-mysteries/auschwitz-seven-mysteries-043-061-budapest2.jpg
+- Original: Wikimedia Commons BUDAPEST 45 II.jpg https://commons.wikimedia.org/wiki/File:BUDAPEST_45_II.jpg
+- Video: Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color https://www.youtube.com/watch?v=lo_CwyZzzrU
+
+Budapest, 1944-1945. A real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Seven Mysteries collection: seven questions Auschwitz still cannot answer, with fact, uncertainty and rejected theories kept apart.
 

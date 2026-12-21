@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/og-image.jpg" alt="WW2 in Color: colorized Holocaust photographs by Before the Number" width="100%"></p>
 
-# WW2 in Color: 443 Real Holocaust and World War II Photographs, Colorized
+# WW2 in Color: 486 Real Holocaust and World War II Photographs, Colorized
 
 **An open archive of colorized photographs and restored films of the Holocaust and World War II, with the real story behind every picture.**
 
@@ -10,7 +10,7 @@ Created by **[Before the Number](https://www.youtube.com/@beforethenumber)** —
 [![Books on Amazon](https://img.shields.io/badge/Amazon-Before%20the%20Number%20books-orange?style=for-the-badge&logo=amazon)](https://www.amazon.com/dp/B0HQ2Q64ZP)
 [![Website](https://img.shields.io/badge/Browse-the%20archive%20website-black?style=for-the-badge)](https://superaplicativos.github.io/ww2-colorized-photos/)
 
-| 443 colorized photos | 12 collections | 14 documentaries | 6 books |
+| 486 colorized photos | 13 collections | 15 documentaries | 6 books |
 |:---:|:---:|:---:|:---:|
 
 ## Watch the documentaries
@@ -29,6 +29,7 @@ Created by **[Before the Number](https://www.youtube.com/@beforethenumber)** —
 - ▶ **[Pictures of Mauthausen: The Prisoner Who Stole the SS Photos in Color](https://www.youtube.com/watch?v=AK0FhEzKLlw)** — Spanish prisoner Francisco Boix hid SS negatives at Mauthausen and carried the evidence to Nuremberg.
 - ▶ **[Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color](https://www.youtube.com/watch?v=Uq4yVoTqzEA)** — Allied aerial photographs of Auschwitz-Birkenau from 1944, re-examined by CIA analysts in 1978 and restored in color.
 - ▶ **[Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color](https://www.youtube.com/watch?v=BsSqbmV3qtc)** — In January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow, told through real photographs restored in color.
+- ▶ **[Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color](https://www.youtube.com/watch?v=lo_CwyZzzrU)** — Seven mysteries of Auschwitz that history still cannot explain, told through real photographs restored in color.
 
 ## Collections
 
@@ -214,7 +215,7 @@ Forty-two photographs: 39 Allied aerial reconnaissance frames of Auschwitz-Birke
 
 ### [Auschwitz Death March 1945 in Color](collections/auschwitz-death-march-1945/README.md)
 
-TODO: describe this collection.
+In January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow, told through real photographs restored in color.
 
 
 
@@ -225,6 +226,22 @@ TODO: describe this collection.
 | [![Un dimanche d'hiver à Auschwitz-Birkenau (Pologne) 27](thumbs/auschwitz-death-march-1945/auschwitz-death-march-1945-009-009-un-dimanche-d-hiver-auschwitz-birkenau-pologne-27-jpg.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-009-009-un-dimanche-d-hiver-auschwitz-birkenau-pologne-27-jpg.html)<br><sub>Un dimanche d'hiver à Auschwitz-Birkenau (Pologne) 27</sub> | [![Auschwitz gleise](thumbs/auschwitz-death-march-1945/auschwitz-death-march-1945-010-010-auschwitz-gleise-png.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-010-010-auschwitz-gleise-png.html)<br><sub>Auschwitz gleise</sub> | [![Auschwitz tower](thumbs/auschwitz-death-march-1945/auschwitz-death-march-1945-011-011-auschwitz-tower-png.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-011-011-auschwitz-tower-png.html)<br><sub>Auschwitz tower</sub> | [![American Soldier is surrounded by survivors at the newly liberated Dachau concentration camp, April 29, 1945 in Dachau, ](thumbs/auschwitz-death-march-1945/auschwitz-death-march-1945-012-012-american-soldier-is-surrounded-by-survivors-at-the-newly.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-death-march-1945-012-012-american-soldier-is-surrounded-by-survivors-at-the-newly.html)<br><sub>American Soldier is surrounded by survivors at the newly liberated Dac</sub> |
 
 **[See all 44 photos →](collections/auschwitz-death-march-1945/README.md)** · [Website version](https://superaplicativos.github.io/ww2-colorized-photos/collections/auschwitz-death-march-1945/index.html)
+
+### [Auschwitz: Seven Mysteries in Color](collections/auschwitz-seven-mysteries/README.md)
+
+Seven questions Auschwitz still cannot answer — Heinrich Müller, Raoul Wallenberg, the boy with his hands up, Alberto Errera, the Kanada gold, the burned records and what Britain knew — told through real photographs restored in color, with fact, uncertainty and rejected theories kept apart.
+
+- Heinrich Müller: a body identified in Berlin in 2013, never confirmed by DNA.
+- Raoul Wallenberg: official death date 17 July 1947, still contested.
+- The Auschwitz museum holds about 10 percent of the camp documentation.
+
+|   |   |   |   |
+|---|---|---|---|
+| [![Berlin, 1945 (002)](thumbs/auschwitz-seven-mysteries/auschwitz-seven-mysteries-001-002-berlin1945.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-001-002-berlin1945.html)<br><sub>Berlin, 1945 (002)</sub> | [![Berlin, 1945 (006)](thumbs/auschwitz-seven-mysteries/auschwitz-seven-mysteries-002-006-berlin1945.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-002-006-berlin1945.html)<br><sub>Berlin, 1945 (006)</sub> | [![Berlin, 1945 (007)](thumbs/auschwitz-seven-mysteries/auschwitz-seven-mysteries-003-007-berlin1945.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-003-007-berlin1945.html)<br><sub>Berlin, 1945 (007)</sub> | [![Raoul Wallenberg and Budapest, 1944 (009)](thumbs/auschwitz-seven-mysteries/auschwitz-seven-mysteries-004-009-wallenberg.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-004-009-wallenberg.html)<br><sub>Raoul Wallenberg and Budapest, 1944 (009)</sub> |
+| [![Raoul Wallenberg and Budapest, 1944 (011)](thumbs/auschwitz-seven-mysteries/auschwitz-seven-mysteries-005-011-wallenberg.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-005-011-wallenberg.html)<br><sub>Raoul Wallenberg and Budapest, 1944 (011)</sub> | [![Raoul Wallenberg and Budapest, 1944 (012)](thumbs/auschwitz-seven-mysteries/auschwitz-seven-mysteries-006-012-wallenberg.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-006-012-wallenberg.html)<br><sub>Raoul Wallenberg and Budapest, 1944 (012)</sub> | [![Warsaw Ghetto, 1943 (017)](thumbs/auschwitz-seven-mysteries/auschwitz-seven-mysteries-007-017-warsawboy.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-007-017-warsawboy.html)<br><sub>Warsaw Ghetto, 1943 (017)</sub> | [![Warsaw Ghetto, 1943 (018)](thumbs/auschwitz-seven-mysteries/auschwitz-seven-mysteries-008-018-warsawboy.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-008-018-warsawboy.html)<br><sub>Warsaw Ghetto, 1943 (018)</sub> |
+| [![Warsaw Ghetto, 1943 (019)](thumbs/auschwitz-seven-mysteries/auschwitz-seven-mysteries-009-019-warsawboy.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-009-019-warsawboy.html)<br><sub>Warsaw Ghetto, 1943 (019)</sub> | [![Warsaw Ghetto, 1943 (020)](thumbs/auschwitz-seven-mysteries/auschwitz-seven-mysteries-010-020-warsawboy.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-010-020-warsawboy.html)<br><sub>Warsaw Ghetto, 1943 (020)</sub> | [![Warsaw Ghetto, 1943 (021)](thumbs/auschwitz-seven-mysteries/auschwitz-seven-mysteries-011-021-warsawboy.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-011-021-warsawboy.html)<br><sub>Warsaw Ghetto, 1943 (021)</sub> | [![Warsaw Ghetto, 1943 (022)](thumbs/auschwitz-seven-mysteries/auschwitz-seven-mysteries-012-022-warsawboy.webp)](https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-seven-mysteries-012-022-warsawboy.html)<br><sub>Warsaw Ghetto, 1943 (022)</sub> |
+
+**[See all 43 photos →](collections/auschwitz-seven-mysteries/README.md)** · [Website version](https://superaplicativos.github.io/ww2-colorized-photos/collections/auschwitz-seven-mysteries/index.html)
 
 ## The Before the Number books
 
@@ -243,7 +260,7 @@ Available on Amazon: [English (amazon.com)](https://www.amazon.com/dp/B0HQ2Q64ZP
 ## Frequently asked questions
 
 **What is the Before the Number colorized photo archive?**  
-It is an open online archive of 443 historical photographs of the Holocaust and World War II, restored and colorized by the YouTube channel Before the Number. Every photograph has its date, place, people identified, original archive source and the story behind it.
+It is an open online archive of 486 historical photographs of the Holocaust and World War II, restored and colorized by the YouTube channel Before the Number. Every photograph has its date, place, people identified, original archive source and the story behind it.
 
 **Are these photographs real?**  
 Yes. Every image starts from a real historical photograph held by an archive such as the United States Holocaust Memorial Museum or Yad Vashem. Only the color was added. Because colorization is an interpretation, colors and some small details may not be exact; the original record is linked on each page.
