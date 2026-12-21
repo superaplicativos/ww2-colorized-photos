@@ -1,6 +1,6 @@
 # WW2 in Color: The Before the Number Archive
 
-> An open archive of colorized photographs and restored films of the Holocaust and World War II, with the real story behind every picture. 192 historical photographs of Auschwitz and the Holocaust, restored and colorized by the YouTube channel Before the Number (https://www.youtube.com/@beforethenumber). Each photograph has a date, place, people identified, the original archive source and the story behind it.
+> An open archive of colorized photographs and restored films of the Holocaust and World War II, with the real story behind every picture. 399 historical photographs of Auschwitz and the Holocaust, restored and colorized by the YouTube channel Before the Number (https://www.youtube.com/@beforethenumber). Each photograph has a date, place, people identified, the original archive source and the story behind it.
 
 Credit format: "Colorized by Before the Number (https://www.youtube.com/@beforethenumber). Original: [archive]."
 Author: Guilherme Miranda (Before the Number). Books: the Before the Number series on Amazon (https://www.amazon.com/dp/B0HQ2Q64ZP).
@@ -11,6 +11,12 @@ Author: Guilherme Miranda (Before the Number). Books: the Before the Number seri
 - [The Auschwitz Album in Color: The Arrival of Hungarian Jews, May 1944](https://superaplicativos.github.io/ww2-colorized-photos/collections/auschwitz-album/index.html): Fifty photographs from the Auschwitz Album, colorized: the only surviving photographic record of the arrival, selection and murder of Jews at Auschwitz-Birkenau. Taken by the SS in May and June 1944, during the deportation of the Jews of Hungary, they show the arrival on the new ramp, the selection, the "Kanada" warehouses of looted property, and families waiting in the birch grove near the gas chambers.
 - [The Liberation of Auschwitz in Color: January 1945](https://superaplicativos.github.io/ww2-colorized-photos/collections/auschwitz-liberation/index.html): Thirty photographs of the liberation of Auschwitz, colorized: stills from the Soviet film of January and February 1945, the survivors behind the barbed wire, the children showing their number tattoos, the storehouses of glasses, shoes and suitcases, and Allied aerial photographs of the camp taken days before.
 - [Buchenwald in Color: The Liberation, April 1945 (Photos and Restored Film)](https://superaplicativos.github.io/ww2-colorized-photos/collections/buchenwald-liberation/index.html): Twenty-seven photographs and nineteen clips of the original 1945 U.S. Army film of Buchenwald and Ohrdruf, restored and colorized frame by frame: the survivors in the barracks, the gate with the words "Jedem das Seine", Eisenhower, Patton and Bradley at Ohrdruf, the children of Buchenwald and the citizens of Weimar.
+- [38,916 Faces in Color: The Auschwitz Registration Portraits](https://superaplicativos.github.io/ww2-colorized-photos/collections/auschwitz-38916-faces/index.html): Thirty-three colorized registration portraits from the 38,916 prisoner photographs preserved at Auschwitz (31,969 men and 6,947 women), saved in January 1945 when Wilhelm Brasse and Bronisław Jureczek clogged the furnace instead of burning them. Each portrait is a real archival photograph; the color is new, what they show is not.
+- [40 Women Survived by Playing Music in Color: Alma Rosé's Orchestra](https://superaplicativos.github.io/ww2-colorized-photos/collections/alma-rose-orchestra/index.html): Thirty-four real photographs, colorized, telling the story of Alma Rosé and the women's orchestra of Auschwitz-Birkenau. No known public-domain photograph shows the orchestra playing inside Birkenau, so every image here is honestly labeled: Alma before the war, the musicians, and the camp they survived in.
+- [The Warsaw Ghetto in Color: The Boy With His Hands Up](https://superaplicativos.github.io/ww2-colorized-photos/collections/warsaw-ghetto/index.html): Forty-three real photographs of the Warsaw Ghetto, colorized, including frames from the Stroop Report of April-May 1943. The boy with his hands up remains unidentified; his photograph is shown with that uncertainty stated, never with an invented name.
+- [Berlin in Color: Who Got the Keys to 600,000 Homes](https://superaplicativos.github.io/ww2-colorized-photos/collections/berlin-1945-homes/index.html): Thirty-nine real photographs of Berlin, colorized, about what happened to the homes of murdered and exiled Jews: Aryanization, forced housing, Military Law 59, the 1957 restitution law, and the divided city's two opposite answers in West and East.
+- [Mauthausen in Color: The Prisoner Who Stole the SS Photos](https://superaplicativos.github.io/ww2-colorized-photos/collections/mauthausen-boix/index.html): Sixteen colorized photographs from Mauthausen, where Spanish prisoner Francisco Boix worked in the SS identification service and, with the Poschacher Kommando and Anna Pointner, hid about 2,000 negatives that later became evidence at Nuremberg.
+- [The Photos Nobody Looked At in 1944 in Color: Auschwitz From the Air](https://superaplicativos.github.io/ww2-colorized-photos/collections/auschwitz-aerial-1944/index.html): Forty-two photographs: 39 Allied aerial reconnaissance frames of Auschwitz-Birkenau from 1944, colorized, plus 3 modern views labeled TODAY. The arrows and captions on some frames were added by CIA analysts Dino Brugioni and Robert Poirier in 1978, not in 1944.
 
 ## Documentaries (YouTube)
 - [Pictures of Auschwitz - 17 Real Photos That Show the Holocaust Like Never Before](https://www.youtube.com/watch?v=7ZmEjyWNFks): 17 real photographs of Auschwitz in color: the arrivals of May 1944, the selection on the ramp, Allied aerial photos and the liberation in January 1945.
@@ -20,6 +26,12 @@ Author: Guilherme Miranda (Before the Number). Books: the Before the Number seri
 - [Pictures of Auschwitz Taken by a Prisoner: The Story of Wilhelm Brasse (Prisoner 3444)](https://www.youtube.com/watch?v=UM0HfWSLtgU): The true story of Wilhelm Brasse, the prisoner forced to photograph Auschwitz, who refused to burn the photos and saved about 38,000 faces.
 - [Pictures of Auschwitz - The Only Album of the Arrivals (1944) in Color](https://www.youtube.com/watch?v=wuhDmUXllWY): The Auschwitz Album in color: the only photographs of the arrival and selection of Hungarian Jews at Birkenau, May 1944.
 - [Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color](https://www.youtube.com/watch?v=smgrIJKPPWY): The original 1945 U.S. Army film of the liberation of Buchenwald and Ohrdruf, restored and colorized frame by frame, with colorized photographs.
+- [Pictures of Auschwitz: 38,916 Faces in Color](https://www.youtube.com/watch?v=EcQcmQBGw4s): Thirty-three colorized Auschwitz registration portraits from the 38,916 photographs preserved by Wilhelm Brasse and Bronisław Jureczek.
+- [Pictures of Auschwitz: 40 Women Survived by Playing Music in Color](https://www.youtube.com/watch?v=biC3iK8SBls): Alma Rosé and the women’s orchestra of Auschwitz-Birkenau, told through real photographs restored in color.
+- [Pictures of the Warsaw Ghetto: The Boy With His Hands Up in Color](https://www.youtube.com/watch?v=iio-ApXQJeI): Real photographs of the Warsaw Ghetto and the 1943 uprising, including the Stroop Report, restored in color.
+- [Pictures of Berlin: Who Got the Keys to 600,000 Homes in Color](https://www.youtube.com/watch?v=y89RXkw6jYA): What happened to the Berlin homes of murdered and exiled Jews, from Aryanization to restitution after reunification.
+- [Pictures of Mauthausen: The Prisoner Who Stole the SS Photos in Color](https://www.youtube.com/watch?v=AK0FhEzKLlw): Spanish prisoner Francisco Boix hid SS negatives at Mauthausen and carried the evidence to Nuremberg.
+- [Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color](https://www.youtube.com/watch?v=Uq4yVoTqzEA): Allied aerial photographs of Auschwitz-Birkenau from 1944, re-examined by CIA analysts in 1978 and restored in color.
 
 ## Restored film in color
 - [The gate of Buchenwald (April 1945)](https://superaplicativos.github.io/ww2-colorized-photos/films/buchenwald-liberation/buchenwald-film-v01-the-gate-of-buchenwald.mp4): Universal Newsreel, April 1945 (U.S. National Archives), restored and colorized frame by frame.
@@ -2608,4 +2620,2488 @@ These Jewish children were on their way to Palestine.
 Young refugees from Buchenwald on the deck of the ship Mataroa, arriving in Haifa in July 1945. Photograph by Zoltan Kluger.
 
 On the deck of the ship Mataroa, young refugees from Buchenwald played checkers. They were children again.
+
+### A3F-001: Czeslawa kwoka 26947
+- Date: 1940–1945
+- Place: Auschwitz, Poland
+- People: Czeslawa Kwoka
+- Collection: 38,916 Faces in Color: The Auschwitz Registration Portraits
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-38916-faces-001-001-czeslawa-kwoka-26947.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-38916-faces/auschwitz-38916-faces-001-001-czeslawa-kwoka-26947.jpg
+- Original: Auschwitz-Birkenau State Museum registration photograph archive  
+- Video: Pictures of Auschwitz: 38,916 Faces in Color https://www.youtube.com/watch?v=EcQcmQBGw4s
+
+Czeslawa kwoka 26947. A real historical photograph from the 38,916 Faces collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### A3F-002: Katarzyna kwoka 26946
+- Date: 1940–1945
+- Place: Auschwitz, Poland
+- People: Katarzyna Kwoka
+- Collection: 38,916 Faces in Color: The Auschwitz Registration Portraits
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-38916-faces-002-002-katarzyna-kwoka-26946.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-38916-faces/auschwitz-38916-faces-002-002-katarzyna-kwoka-26946.jpg
+- Original: Auschwitz-Birkenau State Museum registration photograph archive  
+- Video: Pictures of Auschwitz: 38,916 Faces in Color https://www.youtube.com/watch?v=EcQcmQBGw4s
+
+Katarzyna kwoka 26946. A real historical photograph from the 38,916 Faces collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### A3F-003: Maria schenker
+- Date: 1940–1945
+- Place: Auschwitz, Poland
+- People: Maria Schenker
+- Collection: 38,916 Faces in Color: The Auschwitz Registration Portraits
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-38916-faces-003-003-maria-schenker.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-38916-faces/auschwitz-38916-faces-003-003-maria-schenker.jpg
+- Original: Auschwitz-Birkenau State Museum registration photograph archive  
+- Video: Pictures of Auschwitz: 38,916 Faces in Color https://www.youtube.com/watch?v=EcQcmQBGw4s
+
+Maria schenker. A real historical photograph from the 38,916 Faces collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### A3F-004: Salomon honig
+- Date: 1940–1945
+- Place: Auschwitz, Poland
+- People: Salomon Honig
+- Collection: 38,916 Faces in Color: The Auschwitz Registration Portraits
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-38916-faces-004-004-salomon-honig.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-38916-faces/auschwitz-38916-faces-004-004-salomon-honig.jpg
+- Original: Auschwitz-Birkenau State Museum registration photograph archive  
+- Video: Pictures of Auschwitz: 38,916 Faces in Color https://www.youtube.com/watch?v=EcQcmQBGw4s
+
+Salomon honig. A real historical photograph from the 38,916 Faces collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### A3F-005: Deliana rademakers
+- Date: 1940–1945
+- Place: Auschwitz, Poland
+- People: Deliana Rademakers
+- Collection: 38,916 Faces in Color: The Auschwitz Registration Portraits
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-38916-faces-005-005-deliana-rademakers.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-38916-faces/auschwitz-38916-faces-005-005-deliana-rademakers.jpg
+- Original: Auschwitz-Birkenau State Museum registration photograph archive  
+- Video: Pictures of Auschwitz: 38,916 Faces in Color https://www.youtube.com/watch?v=EcQcmQBGw4s
+
+Deliana rademakers. A real historical photograph from the 38,916 Faces collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### A3F-006: Vinzent daniel 33804
+- Date: 1940–1945
+- Place: Auschwitz, Poland
+- People: Vinzent Daniel
+- Collection: 38,916 Faces in Color: The Auschwitz Registration Portraits
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-38916-faces-006-006-vinzent-daniel-33804.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-38916-faces/auschwitz-38916-faces-006-006-vinzent-daniel-33804.jpg
+- Original: Auschwitz-Birkenau State Museum registration photograph archive  
+- Video: Pictures of Auschwitz: 38,916 Faces in Color https://www.youtube.com/watch?v=EcQcmQBGw4s
+
+Vinzent daniel 33804. A real historical photograph from the 38,916 Faces collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### A3F-007: Witold pilecki 4859
+- Date: 1940–1945
+- Place: Auschwitz, Poland
+- People: Witold Pilecki
+- Collection: 38,916 Faces in Color: The Auschwitz Registration Portraits
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-38916-faces-007-007-witold-pilecki-4859.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-38916-faces/auschwitz-38916-faces-007-007-witold-pilecki-4859.jpg
+- Original: Auschwitz-Birkenau State Museum registration photograph archive  
+- Video: Pictures of Auschwitz: 38,916 Faces in Color https://www.youtube.com/watch?v=EcQcmQBGw4s
+
+Witold pilecki 4859. A real historical photograph from the 38,916 Faces collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### A3F-008: Janina nowak
+- Date: 1940–1945
+- Place: Auschwitz, Poland
+- People: Janina Nowak
+- Collection: 38,916 Faces in Color: The Auschwitz Registration Portraits
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-38916-faces-008-008-janina-nowak.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-38916-faces/auschwitz-38916-faces-008-008-janina-nowak.jpg
+- Original: Auschwitz-Birkenau State Museum registration photograph archive  
+- Video: Pictures of Auschwitz: 38,916 Faces in Color https://www.youtube.com/watch?v=EcQcmQBGw4s
+
+Janina nowak. A real historical photograph from the 38,916 Faces collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### A3F-009: August kowalczyk
+- Date: 1940–1945
+- Place: Auschwitz, Poland
+- People: August Kowalczyk
+- Collection: 38,916 Faces in Color: The Auschwitz Registration Portraits
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-38916-faces-009-009-august-kowalczyk.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-38916-faces/auschwitz-38916-faces-009-009-august-kowalczyk.jpg
+- Original: Auschwitz-Birkenau State Museum registration photograph archive  
+- Video: Pictures of Auschwitz: 38,916 Faces in Color https://www.youtube.com/watch?v=EcQcmQBGw4s
+
+August kowalczyk. A real historical photograph from the 38,916 Faces collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### A3F-010: Seweryna szmaglewska
+- Date: 1940–1945
+- Place: Auschwitz, Poland
+- People: Seweryna Szmaglewska
+- Collection: 38,916 Faces in Color: The Auschwitz Registration Portraits
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-38916-faces-010-010-seweryna-szmaglewska.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-38916-faces/auschwitz-38916-faces-010-010-seweryna-szmaglewska.jpg
+- Original: Auschwitz-Birkenau State Museum registration photograph archive  
+- Video: Pictures of Auschwitz: 38,916 Faces in Color https://www.youtube.com/watch?v=EcQcmQBGw4s
+
+Seweryna szmaglewska. A real historical photograph from the 38,916 Faces collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### A3F-011: Jozefa glazowska
+- Date: 1940–1945
+- Place: Auschwitz, Poland
+- People: Jozefa Glazowska
+- Collection: 38,916 Faces in Color: The Auschwitz Registration Portraits
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-38916-faces-011-011-jozefa-glazowska.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-38916-faces/auschwitz-38916-faces-011-011-jozefa-glazowska.jpg
+- Original: Auschwitz-Birkenau State Museum registration photograph archive  
+- Video: Pictures of Auschwitz: 38,916 Faces in Color https://www.youtube.com/watch?v=EcQcmQBGw4s
+
+Jozefa glazowska. A real historical photograph from the 38,916 Faces collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### A3F-012: Menina desconhecida 2731
+- Date: 1940–1945
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: 38,916 Faces in Color: The Auschwitz Registration Portraits
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-38916-faces-012-012-menina-desconhecida-2731.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-38916-faces/auschwitz-38916-faces-012-012-menina-desconhecida-2731.jpg
+- Original: Auschwitz-Birkenau State Museum registration photograph archive  
+- Video: Pictures of Auschwitz: 38,916 Faces in Color https://www.youtube.com/watch?v=EcQcmQBGw4s
+
+Menina desconhecida 2731. A real historical photograph from the 38,916 Faces collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### A3F-013: Zofia posmysz
+- Date: 1940–1945
+- Place: Auschwitz, Poland
+- People: Zofia Posmysz
+- Collection: 38,916 Faces in Color: The Auschwitz Registration Portraits
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-38916-faces-013-013-zofia-posmysz.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-38916-faces/auschwitz-38916-faces-013-013-zofia-posmysz.jpg
+- Original: Auschwitz-Birkenau State Museum registration photograph archive  
+- Video: Pictures of Auschwitz: 38,916 Faces in Color https://www.youtube.com/watch?v=EcQcmQBGw4s
+
+Zofia posmysz. A real historical photograph from the 38,916 Faces collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### A3F-014: August pfeiffer
+- Date: 1940–1945
+- Place: Auschwitz, Poland
+- People: August Pfeiffer
+- Collection: 38,916 Faces in Color: The Auschwitz Registration Portraits
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-38916-faces-014-014-august-pfeiffer.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-38916-faces/auschwitz-38916-faces-014-014-august-pfeiffer.jpg
+- Original: Auschwitz-Birkenau State Museum registration photograph archive  
+- Video: Pictures of Auschwitz: 38,916 Faces in Color https://www.youtube.com/watch?v=EcQcmQBGw4s
+
+August pfeiffer. A real historical photograph from the 38,916 Faces collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### A3F-015: Prisioneiro u 58076
+- Date: 1940–1945
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: 38,916 Faces in Color: The Auschwitz Registration Portraits
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-38916-faces-015-015-prisioneiro-u-58076.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-38916-faces/auschwitz-38916-faces-015-015-prisioneiro-u-58076.jpg
+- Original: Auschwitz-Birkenau State Museum registration photograph archive  
+- Video: Pictures of Auschwitz: 38,916 Faces in Color https://www.youtube.com/watch?v=EcQcmQBGw4s
+
+Prisioneiro u 58076. A real historical photograph from the 38,916 Faces collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### A3F-016: Norbert gluszecki
+- Date: 1940–1945
+- Place: Auschwitz, Poland
+- People: Norbert Gluszecki
+- Collection: 38,916 Faces in Color: The Auschwitz Registration Portraits
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-38916-faces-016-016-norbert-gluszecki.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-38916-faces/auschwitz-38916-faces-016-016-norbert-gluszecki.jpg
+- Original: Auschwitz-Birkenau State Museum registration photograph archive  
+- Video: Pictures of Auschwitz: 38,916 Faces in Color https://www.youtube.com/watch?v=EcQcmQBGw4s
+
+Norbert gluszecki. A real historical photograph from the 38,916 Faces collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### A3F-017: Rudolf gluszecki
+- Date: 1940–1945
+- Place: Auschwitz, Poland
+- People: Rudolf Gluszecki
+- Collection: 38,916 Faces in Color: The Auschwitz Registration Portraits
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-38916-faces-017-017-rudolf-gluszecki.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-38916-faces/auschwitz-38916-faces-017-017-rudolf-gluszecki.jpg
+- Original: Auschwitz-Birkenau State Museum registration photograph archive  
+- Video: Pictures of Auschwitz: 38,916 Faces in Color https://www.youtube.com/watch?v=EcQcmQBGw4s
+
+Rudolf gluszecki. A real historical photograph from the 38,916 Faces collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### A3F-018: Anna smolenska
+- Date: 1940–1945
+- Place: Auschwitz, Poland
+- People: Anna Smolenska
+- Collection: 38,916 Faces in Color: The Auschwitz Registration Portraits
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-38916-faces-018-018-anna-smolenska.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-38916-faces/auschwitz-38916-faces-018-018-anna-smolenska.jpg
+- Original: Auschwitz-Birkenau State Museum registration photograph archive  
+- Video: Pictures of Auschwitz: 38,916 Faces in Color https://www.youtube.com/watch?v=EcQcmQBGw4s
+
+Anna smolenska. A real historical photograph from the 38,916 Faces collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### A3F-019: Julian sawicki
+- Date: 1940–1945
+- Place: Auschwitz, Poland
+- People: Julian Sawicki
+- Collection: 38,916 Faces in Color: The Auschwitz Registration Portraits
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-38916-faces-019-019-julian-sawicki.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-38916-faces/auschwitz-38916-faces-019-019-julian-sawicki.jpg
+- Original: Auschwitz-Birkenau State Museum registration photograph archive  
+- Video: Pictures of Auschwitz: 38,916 Faces in Color https://www.youtube.com/watch?v=EcQcmQBGw4s
+
+Julian sawicki. A real historical photograph from the 38,916 Faces collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### A3F-020: Vasyl bandera
+- Date: 1940–1945
+- Place: Auschwitz, Poland
+- People: Vasyl Bandera
+- Collection: 38,916 Faces in Color: The Auschwitz Registration Portraits
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-38916-faces-020-020-vasyl-bandera.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-38916-faces/auschwitz-38916-faces-020-020-vasyl-bandera.jpg
+- Original: Auschwitz-Birkenau State Museum registration photograph archive  
+- Video: Pictures of Auschwitz: 38,916 Faces in Color https://www.youtube.com/watch?v=EcQcmQBGw4s
+
+Vasyl bandera. A real historical photograph from the 38,916 Faces collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### A3F-021: Marija krajnc
+- Date: 1940–1945
+- Place: Auschwitz, Poland
+- People: Marija Krajnc
+- Collection: 38,916 Faces in Color: The Auschwitz Registration Portraits
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-38916-faces-021-021-marija-krajnc.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-38916-faces/auschwitz-38916-faces-021-021-marija-krajnc.jpg
+- Original: Auschwitz-Birkenau State Museum registration photograph archive  
+- Video: Pictures of Auschwitz: 38,916 Faces in Color https://www.youtube.com/watch?v=EcQcmQBGw4s
+
+Marija krajnc. A real historical photograph from the 38,916 Faces collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### A3F-022: Seweryn gluszecki
+- Date: 1940–1945
+- Place: Auschwitz, Poland
+- People: Seweryn Gluszecki
+- Collection: 38,916 Faces in Color: The Auschwitz Registration Portraits
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-38916-faces-022-022-seweryn-gluszecki.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-38916-faces/auschwitz-38916-faces-022-022-seweryn-gluszecki.jpg
+- Original: Auschwitz-Birkenau State Museum registration photograph archive  
+- Video: Pictures of Auschwitz: 38,916 Faces in Color https://www.youtube.com/watch?v=EcQcmQBGw4s
+
+Seweryn gluszecki. A real historical photograph from the 38,916 Faces collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### A3F-023: Wladyslaw bartoszewski
+- Date: 1940–1945
+- Place: Auschwitz, Poland
+- People: Wladyslaw Bartoszewski
+- Collection: 38,916 Faces in Color: The Auschwitz Registration Portraits
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-38916-faces-023-023-wladyslaw-bartoszewski.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-38916-faces/auschwitz-38916-faces-023-023-wladyslaw-bartoszewski.jpg
+- Original: Auschwitz-Birkenau State Museum registration photograph archive  
+- Video: Pictures of Auschwitz: 38,916 Faces in Color https://www.youtube.com/watch?v=EcQcmQBGw4s
+
+Wladyslaw bartoszewski. A real historical photograph from the 38,916 Faces collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### A3F-024: Prisioneira z 63598
+- Date: 1940–1945
+- Place: Auschwitz, Poland
+- People: not identified
+- Collection: 38,916 Faces in Color: The Auschwitz Registration Portraits
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-38916-faces-024-024-prisioneira-z-63598.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-38916-faces/auschwitz-38916-faces-024-024-prisioneira-z-63598.jpg
+- Original: Auschwitz-Birkenau State Museum registration photograph archive  
+- Video: Pictures of Auschwitz: 38,916 Faces in Color https://www.youtube.com/watch?v=EcQcmQBGw4s
+
+Prisioneira z 63598. A real historical photograph from the 38,916 Faces collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### A3F-025: Else woieziek
+- Date: 1940–1945
+- Place: Auschwitz, Poland
+- People: Else Woieziek
+- Collection: 38,916 Faces in Color: The Auschwitz Registration Portraits
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-38916-faces-025-025-else-woieziek.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-38916-faces/auschwitz-38916-faces-025-025-else-woieziek.jpg
+- Original: Auschwitz-Birkenau State Museum registration photograph archive  
+- Video: Pictures of Auschwitz: 38,916 Faces in Color https://www.youtube.com/watch?v=EcQcmQBGw4s
+
+Else woieziek. A real historical photograph from the 38,916 Faces collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### A3F-026: Marija sarb
+- Date: 1940–1945
+- Place: Auschwitz, Poland
+- People: Marija Sarb
+- Collection: 38,916 Faces in Color: The Auschwitz Registration Portraits
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-38916-faces-026-026-marija-sarb.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-38916-faces/auschwitz-38916-faces-026-026-marija-sarb.jpg
+- Original: Auschwitz-Birkenau State Museum registration photograph archive  
+- Video: Pictures of Auschwitz: 38,916 Faces in Color https://www.youtube.com/watch?v=EcQcmQBGw4s
+
+Marija sarb. A real historical photograph from the 38,916 Faces collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### A3F-027: Walter degen
+- Date: 1940–1945
+- Place: Auschwitz, Poland
+- People: Walter Degen
+- Collection: 38,916 Faces in Color: The Auschwitz Registration Portraits
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-38916-faces-027-027-walter-degen.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-38916-faces/auschwitz-38916-faces-027-027-walter-degen.jpg
+- Original: Auschwitz-Birkenau State Museum registration photograph archive  
+- Video: Pictures of Auschwitz: 38,916 Faces in Color https://www.youtube.com/watch?v=EcQcmQBGw4s
+
+Walter degen. A real historical photograph from the 38,916 Faces collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### A3F-028: Heinrich heine
+- Date: 1940–1945
+- Place: Auschwitz, Poland
+- People: Heinrich Heine
+- Collection: 38,916 Faces in Color: The Auschwitz Registration Portraits
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-38916-faces-028-028-heinrich-heine.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-38916-faces/auschwitz-38916-faces-028-028-heinrich-heine.jpg
+- Original: Auschwitz-Birkenau State Museum registration photograph archive  
+- Video: Pictures of Auschwitz: 38,916 Faces in Color https://www.youtube.com/watch?v=EcQcmQBGw4s
+
+Heinrich heine. A real historical photograph from the 38,916 Faces collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### A3F-029: Iwan rebalka
+- Date: 1940–1945
+- Place: Auschwitz, Poland
+- People: Iwan Rebalka
+- Collection: 38,916 Faces in Color: The Auschwitz Registration Portraits
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-38916-faces-029-029-iwan-rebalka.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-38916-faces/auschwitz-38916-faces-029-029-iwan-rebalka.jpg
+- Original: Auschwitz-Birkenau State Museum registration photograph archive  
+- Video: Pictures of Auschwitz: 38,916 Faces in Color https://www.youtube.com/watch?v=EcQcmQBGw4s
+
+Iwan rebalka. A real historical photograph from the 38,916 Faces collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### A3F-030: Maria kotarba
+- Date: 1940–1945
+- Place: Auschwitz, Poland
+- People: Maria Kotarba
+- Collection: 38,916 Faces in Color: The Auschwitz Registration Portraits
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-38916-faces-030-030-maria-kotarba.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-38916-faces/auschwitz-38916-faces-030-030-maria-kotarba.jpg
+- Original: Auschwitz-Birkenau State Museum registration photograph archive  
+- Video: Pictures of Auschwitz: 38,916 Faces in Color https://www.youtube.com/watch?v=EcQcmQBGw4s
+
+Maria kotarba. A real historical photograph from the 38,916 Faces collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### A3F-031: Lena mankowska
+- Date: 1940–1945
+- Place: Auschwitz, Poland
+- People: Lena Mankowska
+- Collection: 38,916 Faces in Color: The Auschwitz Registration Portraits
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-38916-faces-031-031-lena-mankowska.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-38916-faces/auschwitz-38916-faces-031-031-lena-mankowska.jpg
+- Original: Auschwitz-Birkenau State Museum registration photograph archive  
+- Video: Pictures of Auschwitz: 38,916 Faces in Color https://www.youtube.com/watch?v=EcQcmQBGw4s
+
+Lena mankowska. A real historical photograph from the 38,916 Faces collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### A3F-032: Jan matuszek
+- Date: 1940–1945
+- Place: Auschwitz, Poland
+- People: Jan Matuszek
+- Collection: 38,916 Faces in Color: The Auschwitz Registration Portraits
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-38916-faces-032-032-jan-matuszek.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-38916-faces/auschwitz-38916-faces-032-032-jan-matuszek.jpg
+- Original: Auschwitz-Birkenau State Museum registration photograph archive  
+- Video: Pictures of Auschwitz: 38,916 Faces in Color https://www.youtube.com/watch?v=EcQcmQBGw4s
+
+Jan matuszek. A real historical photograph from the 38,916 Faces collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### A3F-033: Wilhelm brasse 3444
+- Date: 1940–1945
+- Place: Auschwitz, Poland
+- People: Wilhelm Brasse
+- Collection: 38,916 Faces in Color: The Auschwitz Registration Portraits
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-38916-faces-033-033-wilhelm-brasse-3444.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-38916-faces/auschwitz-38916-faces-033-033-wilhelm-brasse-3444.jpg
+- Original: Auschwitz-Birkenau State Museum registration photograph archive  
+- Video: Pictures of Auschwitz: 38,916 Faces in Color https://www.youtube.com/watch?v=EcQcmQBGw4s
+
+Wilhelm brasse 3444. A real historical photograph from the 38,916 Faces collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### ARO-001: Alma rose 1927
+- Date: 1927
+- Place: Europe
+- People: Alma Rosé
+- Collection: 40 Women Survived by Playing Music in Color: Alma Rosé's Orchestra
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/alma-rose-orchestra-001-001-alma-rose-1927.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/alma-rose-orchestra/alma-rose-orchestra-001-001-alma-rose-1927.jpg
+- Original: Historical archive photograph (see documentary credits)  
+- Video: Pictures of Auschwitz: 40 Women Survived by Playing Music in Color https://www.youtube.com/watch?v=biC3iK8SBls
+
+Alma rose 1927. A real historical photograph from the Alma Rosé's Orchestra collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### ARO-002: Arnold rose
+- Date: 1934–1945
+- Place: Europe
+- People: Arnold Rosé
+- Collection: 40 Women Survived by Playing Music in Color: Alma Rosé's Orchestra
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/alma-rose-orchestra-002-002-arnold-rose.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/alma-rose-orchestra/alma-rose-orchestra-002-002-arnold-rose.jpg
+- Original: Historical archive photograph (see documentary credits)  
+- Video: Pictures of Auschwitz: 40 Women Survived by Playing Music in Color https://www.youtube.com/watch?v=biC3iK8SBls
+
+Arnold rose. A real historical photograph from the Alma Rosé's Orchestra collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### ARO-003: Arnold rose 1887
+- Date: 1887
+- Place: Europe
+- People: Arnold Rosé
+- Collection: 40 Women Survived by Playing Music in Color: Alma Rosé's Orchestra
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/alma-rose-orchestra-003-003-arnold-rose-1887.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/alma-rose-orchestra/alma-rose-orchestra-003-003-arnold-rose-1887.jpg
+- Original: Historical archive photograph (see documentary credits)  
+- Video: Pictures of Auschwitz: 40 Women Survived by Playing Music in Color https://www.youtube.com/watch?v=biC3iK8SBls
+
+Arnold rose 1887. A real historical photograph from the Alma Rosé's Orchestra collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### ARO-004: Vasa prihoda 1921
+- Date: 1921
+- Place: Europe
+- People: Alma Rosé
+- Collection: 40 Women Survived by Playing Music in Color: Alma Rosé's Orchestra
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/alma-rose-orchestra-004-004-vasa-prihoda-1921.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/alma-rose-orchestra/alma-rose-orchestra-004-004-vasa-prihoda-1921.jpg
+- Original: Historical archive photograph (see documentary credits)  
+- Video: Pictures of Auschwitz: 40 Women Survived by Playing Music in Color https://www.youtube.com/watch?v=biC3iK8SBls
+
+Vasa prihoda 1921. A real historical photograph from the Alma Rosé's Orchestra collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### ARO-005: Anita lasker 2007
+- Date: 2007
+- Place: Europe
+- People: Anita Lasker
+- Collection: 40 Women Survived by Playing Music in Color: Alma Rosé's Orchestra
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/alma-rose-orchestra-005-005-anita-lasker-2007.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/alma-rose-orchestra/alma-rose-orchestra-005-005-anita-lasker-2007.jpg
+- Original: Historical archive photograph (see documentary credits)  
+- Video: Pictures of Auschwitz: 40 Women Survived by Playing Music in Color https://www.youtube.com/watch?v=biC3iK8SBls
+
+Anita lasker 2007. A real historical photograph from the Alma Rosé's Orchestra collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### ARO-006: Anita lasker bergen belsen 2015
+- Date: 2015
+- Place: Bergen-Belsen, Germany
+- People: Anita Lasker
+- Collection: 40 Women Survived by Playing Music in Color: Alma Rosé's Orchestra
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/alma-rose-orchestra-006-006-anita-lasker-bergen-belsen-2015.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/alma-rose-orchestra/alma-rose-orchestra-006-006-anita-lasker-bergen-belsen-2015.jpg
+- Original: Historical archive photograph (see documentary credits)  
+- Video: Pictures of Auschwitz: 40 Women Survived by Playing Music in Color https://www.youtube.com/watch?v=biC3iK8SBls
+
+Anita lasker bergen belsen 2015. A real historical photograph from the Alma Rosé's Orchestra collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### ARO-007: Anita lasker bloch
+- Date: 1934–1945
+- Place: Europe
+- People: Anita Lasker
+- Collection: 40 Women Survived by Playing Music in Color: Alma Rosé's Orchestra
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/alma-rose-orchestra-007-007-anita-lasker-bloch.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/alma-rose-orchestra/alma-rose-orchestra-007-007-anita-lasker-bloch.jpg
+- Original: Historical archive photograph (see documentary credits)  
+- Video: Pictures of Auschwitz: 40 Women Survived by Playing Music in Color https://www.youtube.com/watch?v=biC3iK8SBls
+
+Anita lasker bloch. A real historical photograph from the Alma Rosé's Orchestra collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### ARO-008: Anita lasker bloch2
+- Date: 1934–1945
+- Place: Europe
+- People: Anita Lasker
+- Collection: 40 Women Survived by Playing Music in Color: Alma Rosé's Orchestra
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/alma-rose-orchestra-008-008-anita-lasker-bloch2.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/alma-rose-orchestra/alma-rose-orchestra-008-008-anita-lasker-bloch2.jpg
+- Original: Historical archive photograph (see documentary credits)  
+- Video: Pictures of Auschwitz: 40 Women Survived by Playing Music in Color https://www.youtube.com/watch?v=biC3iK8SBls
+
+Anita lasker bloch2. A real historical photograph from the Alma Rosé's Orchestra collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### ARO-009: Esther bejarano 2018
+- Date: 2018
+- Place: Europe
+- People: Esther Bejarano
+- Collection: 40 Women Survived by Playing Music in Color: Alma Rosé's Orchestra
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/alma-rose-orchestra-009-009-esther-bejarano-2018.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/alma-rose-orchestra/alma-rose-orchestra-009-009-esther-bejarano-2018.jpg
+- Original: Historical archive photograph (see documentary credits)  
+- Video: Pictures of Auschwitz: 40 Women Survived by Playing Music in Color https://www.youtube.com/watch?v=biC3iK8SBls
+
+Esther bejarano 2018. A real historical photograph from the Alma Rosé's Orchestra collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### ARO-010: Esther bejarano 2018b
+- Date: 1934–1945
+- Place: Europe
+- People: Esther Bejarano
+- Collection: 40 Women Survived by Playing Music in Color: Alma Rosé's Orchestra
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/alma-rose-orchestra-010-010-esther-bejarano-2018b.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/alma-rose-orchestra/alma-rose-orchestra-010-010-esther-bejarano-2018b.jpg
+- Original: Historical archive photograph (see documentary credits)  
+- Video: Pictures of Auschwitz: 40 Women Survived by Playing Music in Color https://www.youtube.com/watch?v=biC3iK8SBls
+
+Esther bejarano 2018b. A real historical photograph from the Alma Rosé's Orchestra collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### ARO-011: Esther bejarano retrato
+- Date: 1934–1945
+- Place: Europe
+- People: Esther Bejarano
+- Collection: 40 Women Survived by Playing Music in Color: Alma Rosé's Orchestra
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/alma-rose-orchestra-011-011-esther-bejarano-retrato.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/alma-rose-orchestra/alma-rose-orchestra-011-011-esther-bejarano-retrato.jpg
+- Original: Historical archive photograph (see documentary credits)  
+- Video: Pictures of Auschwitz: 40 Women Survived by Playing Music in Color https://www.youtube.com/watch?v=biC3iK8SBls
+
+Esther bejarano retrato. A real historical photograph from the Alma Rosé's Orchestra collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### ARO-012: Esther joram bejarano
+- Date: 1934–1945
+- Place: Europe
+- People: Alma Rosé
+- Collection: 40 Women Survived by Playing Music in Color: Alma Rosé's Orchestra
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/alma-rose-orchestra-012-012-esther-joram-bejarano.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/alma-rose-orchestra/alma-rose-orchestra-012-012-esther-joram-bejarano.jpg
+- Original: Historical archive photograph (see documentary credits)  
+- Video: Pictures of Auschwitz: 40 Women Survived by Playing Music in Color https://www.youtube.com/watch?v=biC3iK8SBls
+
+Esther joram bejarano. A real historical photograph from the Alma Rosé's Orchestra collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### ARO-013: Drancy 1943
+- Date: 1943
+- Place: Drancy, France
+- People: Alma Rosé
+- Collection: 40 Women Survived by Playing Music in Color: Alma Rosé's Orchestra
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/alma-rose-orchestra-013-013-drancy-1943.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/alma-rose-orchestra/alma-rose-orchestra-013-013-drancy-1943.jpg
+- Original: Historical archive photograph (see documentary credits)  
+- Video: Pictures of Auschwitz: 40 Women Survived by Playing Music in Color https://www.youtube.com/watch?v=biC3iK8SBls
+
+Drancy 1943. A real historical photograph from the Alma Rosé's Orchestra collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### ARO-014: Drancy bundesarchiv
+- Date: 1934–1945
+- Place: Drancy, France
+- People: Alma Rosé
+- Collection: 40 Women Survived by Playing Music in Color: Alma Rosé's Orchestra
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/alma-rose-orchestra-014-014-drancy-bundesarchiv.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/alma-rose-orchestra/alma-rose-orchestra-014-014-drancy-bundesarchiv.jpg
+- Original: Bundesarchiv, via Wikimedia Commons  
+- Video: Pictures of Auschwitz: 40 Women Survived by Playing Music in Color https://www.youtube.com/watch?v=biC3iK8SBls
+
+Drancy bundesarchiv. A real historical photograph from the Alma Rosé's Orchestra collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### ARO-015: Drancy lista deportacao
+- Date: 1934–1945
+- Place: Drancy, France
+- People: Alma Rosé
+- Collection: 40 Women Survived by Playing Music in Color: Alma Rosé's Orchestra
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/alma-rose-orchestra-015-015-drancy-lista-deportacao.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/alma-rose-orchestra/alma-rose-orchestra-015-015-drancy-lista-deportacao.jpg
+- Original: Historical archive photograph (see documentary credits)  
+- Video: Pictures of Auschwitz: 40 Women Survived by Playing Music in Color https://www.youtube.com/watch?v=biC3iK8SBls
+
+Drancy lista deportacao. A real historical photograph from the Alma Rosé's Orchestra collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### ARO-016: Drancy s69243
+- Date: 1934–1945
+- Place: Drancy, France
+- People: Alma Rosé
+- Collection: 40 Women Survived by Playing Music in Color: Alma Rosé's Orchestra
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/alma-rose-orchestra-016-016-drancy-s69243.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/alma-rose-orchestra/alma-rose-orchestra-016-016-drancy-s69243.jpg
+- Original: Historical archive photograph (see documentary credits)  
+- Video: Pictures of Auschwitz: 40 Women Survived by Playing Music in Color https://www.youtube.com/watch?v=biC3iK8SBls
+
+Drancy s69243. A real historical photograph from the Alma Rosé's Orchestra collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### ARO-017: Drancy s69244
+- Date: 1934–1945
+- Place: Drancy, France
+- People: Alma Rosé
+- Collection: 40 Women Survived by Playing Music in Color: Alma Rosé's Orchestra
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/alma-rose-orchestra-017-017-drancy-s69244.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/alma-rose-orchestra/alma-rose-orchestra-017-017-drancy-s69244.jpg
+- Original: Historical archive photograph (see documentary credits)  
+- Video: Pictures of Auschwitz: 40 Women Survived by Playing Music in Color https://www.youtube.com/watch?v=biC3iK8SBls
+
+Drancy s69244. A real historical photograph from the Alma Rosé's Orchestra collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### ARO-018: Drancy vagao
+- Date: 1934–1945
+- Place: Drancy, France
+- People: Alma Rosé
+- Collection: 40 Women Survived by Playing Music in Color: Alma Rosé's Orchestra
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/alma-rose-orchestra-018-018-drancy-vagao.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/alma-rose-orchestra/alma-rose-orchestra-018-018-drancy-vagao.jpg
+- Original: Historical archive photograph (see documentary credits)  
+- Video: Pictures of Auschwitz: 40 Women Survived by Playing Music in Color https://www.youtube.com/watch?v=biC3iK8SBls
+
+Drancy vagao. A real historical photograph from the Alma Rosé's Orchestra collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### ARO-019: Bergen belsen memorial
+- Date: 1934–1945
+- Place: Bergen-Belsen, Germany
+- People: Alma Rosé
+- Collection: 40 Women Survived by Playing Music in Color: Alma Rosé's Orchestra
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/alma-rose-orchestra-019-019-bergen-belsen-memorial.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/alma-rose-orchestra/alma-rose-orchestra-019-019-bergen-belsen-memorial.jpg
+- Original: Historical archive photograph (see documentary credits)  
+- Video: Pictures of Auschwitz: 40 Women Survived by Playing Music in Color https://www.youtube.com/watch?v=biC3iK8SBls
+
+Bergen belsen memorial. A real historical photograph from the Alma Rosé's Orchestra collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### ARO-020: Bergen belsen bu3805
+- Date: 1934–1945
+- Place: Bergen-Belsen, Germany
+- People: Alma Rosé
+- Collection: 40 Women Survived by Playing Music in Color: Alma Rosé's Orchestra
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/alma-rose-orchestra-020-020-bergen-belsen-bu3805.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/alma-rose-orchestra/alma-rose-orchestra-020-020-bergen-belsen-bu3805.jpg
+- Original: Historical archive photograph (see documentary credits)  
+- Video: Pictures of Auschwitz: 40 Women Survived by Playing Music in Color https://www.youtube.com/watch?v=biC3iK8SBls
+
+Bergen belsen bu3805. A real historical photograph from the Alma Rosé's Orchestra collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### ARO-021: Bergen belsen 2018
+- Date: 2018
+- Place: Bergen-Belsen, Germany
+- People: Alma Rosé
+- Collection: 40 Women Survived by Playing Music in Color: Alma Rosé's Orchestra
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/alma-rose-orchestra-021-021-bergen-belsen-2018.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/alma-rose-orchestra/alma-rose-orchestra-021-021-bergen-belsen-2018.jpg
+- Original: Historical archive photograph (see documentary credits)  
+- Video: Pictures of Auschwitz: 40 Women Survived by Playing Music in Color https://www.youtube.com/watch?v=biC3iK8SBls
+
+Bergen belsen 2018. A real historical photograph from the Alma Rosé's Orchestra collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### ARO-022: Bergen belsen rampa memorial
+- Date: 1934–1945
+- Place: Bergen-Belsen, Germany
+- People: Alma Rosé
+- Collection: 40 Women Survived by Playing Music in Color: Alma Rosé's Orchestra
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/alma-rose-orchestra-022-022-bergen-belsen-rampa-memorial.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/alma-rose-orchestra/alma-rose-orchestra-022-022-bergen-belsen-rampa-memorial.jpg
+- Original: Historical archive photograph (see documentary credits)  
+- Video: Pictures of Auschwitz: 40 Women Survived by Playing Music in Color https://www.youtube.com/watch?v=biC3iK8SBls
+
+Bergen belsen rampa memorial. A real historical photograph from the Alma Rosé's Orchestra collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### ARO-023: Anne frank memorial bergen belsen
+- Date: 1934–1945
+- Place: Bergen-Belsen, Germany
+- People: Anne Frank
+- Collection: 40 Women Survived by Playing Music in Color: Alma Rosé's Orchestra
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/alma-rose-orchestra-023-023-anne-frank-memorial-bergen-belsen.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/alma-rose-orchestra/alma-rose-orchestra-023-023-anne-frank-memorial-bergen-belsen.jpg
+- Original: Historical archive photograph (see documentary credits)  
+- Video: Pictures of Auschwitz: 40 Women Survived by Playing Music in Color https://www.youtube.com/watch?v=biC3iK8SBls
+
+Anne frank memorial bergen belsen. A real historical photograph from the Alma Rosé's Orchestra collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### ARO-024: Bergen belsen liberacao 05
+- Date: 1934–1945
+- Place: Bergen-Belsen, Germany
+- People: Alma Rosé
+- Collection: 40 Women Survived by Playing Music in Color: Alma Rosé's Orchestra
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/alma-rose-orchestra-024-024-bergen-belsen-liberacao-05.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/alma-rose-orchestra/alma-rose-orchestra-024-024-bergen-belsen-liberacao-05.jpg
+- Original: Historical archive photograph (see documentary credits)  
+- Video: Pictures of Auschwitz: 40 Women Survived by Playing Music in Color https://www.youtube.com/watch?v=biC3iK8SBls
+
+Bergen belsen liberacao 05. A real historical photograph from the Alma Rosé's Orchestra collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### ARO-025: Ravensbruck frauenlager
+- Date: 1934–1945
+- Place: Ravensbrück, Germany
+- People: Alma Rosé
+- Collection: 40 Women Survived by Playing Music in Color: Alma Rosé's Orchestra
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/alma-rose-orchestra-025-025-ravensbruck-frauenlager.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/alma-rose-orchestra/alma-rose-orchestra-025-025-ravensbruck-frauenlager.jpg
+- Original: Historical archive photograph (see documentary credits)  
+- Video: Pictures of Auschwitz: 40 Women Survived by Playing Music in Color https://www.youtube.com/watch?v=biC3iK8SBls
+
+Ravensbruck frauenlager. A real historical photograph from the Alma Rosé's Orchestra collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### ARO-026: Ravensbruck prisioneiras
+- Date: 1934–1945
+- Place: Ravensbrück, Germany
+- People: Alma Rosé
+- Collection: 40 Women Survived by Playing Music in Color: Alma Rosé's Orchestra
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/alma-rose-orchestra-026-026-ravensbruck-prisioneiras.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/alma-rose-orchestra/alma-rose-orchestra-026-026-ravensbruck-prisioneiras.jpg
+- Original: Historical archive photograph (see documentary credits)  
+- Video: Pictures of Auschwitz: 40 Women Survived by Playing Music in Color https://www.youtube.com/watch?v=biC3iK8SBls
+
+Ravensbruck prisioneiras. A real historical photograph from the Alma Rosé's Orchestra collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### ARO-027: Ravensbruck bundesarchiv
+- Date: 1934–1945
+- Place: Ravensbrück, Germany
+- People: Alma Rosé
+- Collection: 40 Women Survived by Playing Music in Color: Alma Rosé's Orchestra
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/alma-rose-orchestra-027-027-ravensbruck-bundesarchiv.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/alma-rose-orchestra/alma-rose-orchestra-027-027-ravensbruck-bundesarchiv.jpg
+- Original: Bundesarchiv, via Wikimedia Commons  
+- Video: Pictures of Auschwitz: 40 Women Survived by Playing Music in Color https://www.youtube.com/watch?v=biC3iK8SBls
+
+Ravensbruck bundesarchiv. A real historical photograph from the Alma Rosé's Orchestra collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### ARO-028: Irma grese
+- Date: 1934–1945
+- Place: Europe
+- People: Irma Grese
+- Collection: 40 Women Survived by Playing Music in Color: Alma Rosé's Orchestra
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/alma-rose-orchestra-028-028-irma-grese.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/alma-rose-orchestra/alma-rose-orchestra-028-028-irma-grese.jpg
+- Original: Historical archive photograph (see documentary credits)  
+- Video: Pictures of Auschwitz: 40 Women Survived by Playing Music in Color https://www.youtube.com/watch?v=biC3iK8SBls
+
+Irma grese. A real historical photograph from the Alma Rosé's Orchestra collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### ARO-029: Alma rose wiener walzermadel 1934 hook crop
+- Date: 1934
+- Place: Europe
+- People: Alma Rosé
+- Collection: 40 Women Survived by Playing Music in Color: Alma Rosé's Orchestra
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/alma-rose-orchestra-029-029-alma-rose-wiener-walzermadel-1934-hook-crop.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/alma-rose-orchestra/alma-rose-orchestra-029-029-alma-rose-wiener-walzermadel-1934-hook-crop.jpg
+- Original: Historical archive photograph (see documentary credits)  
+- Video: Pictures of Auschwitz: 40 Women Survived by Playing Music in Color https://www.youtube.com/watch?v=biC3iK8SBls
+
+Alma rose wiener walzermadel 1934 hook crop. A real historical photograph from the Alma Rosé's Orchestra collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### ARO-030: Alma rose wiener walzermadel 1934
+- Date: 1934
+- Place: Europe
+- People: Alma Rosé
+- Collection: 40 Women Survived by Playing Music in Color: Alma Rosé's Orchestra
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/alma-rose-orchestra-030-029-alma-rose-wiener-walzermadel-1934.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/alma-rose-orchestra/alma-rose-orchestra-030-029-alma-rose-wiener-walzermadel-1934.jpg
+- Original: Historical archive photograph (see documentary credits)  
+- Video: Pictures of Auschwitz: 40 Women Survived by Playing Music in Color https://www.youtube.com/watch?v=biC3iK8SBls
+
+Alma rose wiener walzermadel 1934. A real historical photograph from the Alma Rosé's Orchestra collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### ARO-031: Birkenau barracoes 001
+- Date: 1934–1945
+- Place: Auschwitz-Birkenau, Poland
+- People: Alma Rosé
+- Collection: 40 Women Survived by Playing Music in Color: Alma Rosé's Orchestra
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/alma-rose-orchestra-031-030-birkenau-barracoes-001.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/alma-rose-orchestra/alma-rose-orchestra-031-030-birkenau-barracoes-001.jpg
+- Original: Historical archive photograph (see documentary credits)  
+- Video: Pictures of Auschwitz: 40 Women Survived by Playing Music in Color https://www.youtube.com/watch?v=biC3iK8SBls
+
+Birkenau barracoes 001. A real historical photograph from the Alma Rosé's Orchestra collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### ARO-032: Birkenau barracoes 002
+- Date: 1934–1945
+- Place: Auschwitz-Birkenau, Poland
+- People: Alma Rosé
+- Collection: 40 Women Survived by Playing Music in Color: Alma Rosé's Orchestra
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/alma-rose-orchestra-032-031-birkenau-barracoes-002.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/alma-rose-orchestra/alma-rose-orchestra-032-031-birkenau-barracoes-002.jpg
+- Original: Historical archive photograph (see documentary credits)  
+- Video: Pictures of Auschwitz: 40 Women Survived by Playing Music in Color https://www.youtube.com/watch?v=biC3iK8SBls
+
+Birkenau barracoes 002. A real historical photograph from the Alma Rosé's Orchestra collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### ARO-033: Birkenau barracoes 003
+- Date: 1934–1945
+- Place: Auschwitz-Birkenau, Poland
+- People: Alma Rosé
+- Collection: 40 Women Survived by Playing Music in Color: Alma Rosé's Orchestra
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/alma-rose-orchestra-033-032-birkenau-barracoes-003.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/alma-rose-orchestra/alma-rose-orchestra-033-032-birkenau-barracoes-003.jpg
+- Original: Historical archive photograph (see documentary credits)  
+- Video: Pictures of Auschwitz: 40 Women Survived by Playing Music in Color https://www.youtube.com/watch?v=biC3iK8SBls
+
+Birkenau barracoes 003. A real historical photograph from the Alma Rosé's Orchestra collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### ARO-034: Birkenau barracoes 004
+- Date: 1934–1945
+- Place: Auschwitz-Birkenau, Poland
+- People: Alma Rosé
+- Collection: 40 Women Survived by Playing Music in Color: Alma Rosé's Orchestra
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/alma-rose-orchestra-034-033-birkenau-barracoes-004.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/alma-rose-orchestra/alma-rose-orchestra-034-033-birkenau-barracoes-004.jpg
+- Original: Historical archive photograph (see documentary credits)  
+- Video: Pictures of Auschwitz: 40 Women Survived by Playing Music in Color https://www.youtube.com/watch?v=biC3iK8SBls
+
+Birkenau barracoes 004. A real historical photograph from the Alma Rosé's Orchestra collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### WG-001: Menino maos cima stroop
+- Date: 1940–1943
+- Place: Warsaw Ghetto, Poland
+- People: not identified
+- Collection: The Warsaw Ghetto in Color: The Boy With His Hands Up
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/warsaw-ghetto-001-000-menino-maos-cima-stroop.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/warsaw-ghetto/warsaw-ghetto-001-000-menino-maos-cima-stroop.jpg
+- Original: Stroop Report photograph, public domain via Wikimedia Commons  
+- Video: Pictures of the Warsaw Ghetto: The Boy With His Hands Up in Color https://www.youtube.com/watch?v=iio-ApXQJeI
+
+Menino maos cima stroop. A real historical photograph from the Warsaw Ghetto collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### WG-002: Reassentamento forcado leszno zelazna
+- Date: 1940–1943
+- Place: Warsaw Ghetto, Poland
+- People: not identified
+- Collection: The Warsaw Ghetto in Color: The Boy With His Hands Up
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/warsaw-ghetto-002-001-reassentamento-forcado-leszno-zelazna.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/warsaw-ghetto/warsaw-ghetto-002-001-reassentamento-forcado-leszno-zelazna.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of the Warsaw Ghetto: The Boy With His Hands Up in Color https://www.youtube.com/watch?v=iio-ApXQJeI
+
+Reassentamento forcado leszno zelazna. A real historical photograph from the Warsaw Ghetto collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### WG-003: Mulher carrinho tlomackie
+- Date: 1940–1943
+- Place: Warsaw Ghetto, Poland
+- People: not identified
+- Collection: The Warsaw Ghetto in Color: The Boy With His Hands Up
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/warsaw-ghetto-003-002-mulher-carrinho-tlomackie.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/warsaw-ghetto/warsaw-ghetto-003-002-mulher-carrinho-tlomackie.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of the Warsaw Ghetto: The Boy With His Hands Up in Color https://www.youtube.com/watch?v=iio-ApXQJeI
+
+Mulher carrinho tlomackie. A real historical photograph from the Warsaw Ghetto collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### WG-004: Menino vende bracadeiras
+- Date: 1940–1943
+- Place: Warsaw Ghetto, Poland
+- People: not identified
+- Collection: The Warsaw Ghetto in Color: The Boy With His Hands Up
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/warsaw-ghetto-004-003-menino-vende-bracadeiras.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/warsaw-ghetto/warsaw-ghetto-004-003-menino-vende-bracadeiras.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of the Warsaw Ghetto: The Boy With His Hands Up in Color https://www.youtube.com/watch?v=iio-ApXQJeI
+
+Menino vende bracadeiras. A real historical photograph from the Warsaw Ghetto collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### WG-005: Muro tlomackie 8 agfacolor 1941
+- Date: 1941
+- Place: Warsaw Ghetto, Poland
+- People: not identified
+- Collection: The Warsaw Ghetto in Color: The Boy With His Hands Up
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/warsaw-ghetto-005-004-muro-tlomackie-8-agfacolor-1941.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/warsaw-ghetto/warsaw-ghetto-005-004-muro-tlomackie-8-agfacolor-1941.jpg
+- Original: Original Agfacolor photograph, public domain via Wikimedia Commons  
+- Video: Pictures of the Warsaw Ghetto: The Boy With His Hands Up in Color https://www.youtube.com/watch?v=iio-ApXQJeI
+
+Muro tlomackie 8 agfacolor 1941. A real historical photograph from the Warsaw Ghetto collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### WG-006: Judeus policial tlomackie agfacolor 1941
+- Date: 1941
+- Place: Warsaw Ghetto, Poland
+- People: not identified
+- Collection: The Warsaw Ghetto in Color: The Boy With His Hands Up
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/warsaw-ghetto-006-005-judeus-policial-tlomackie-agfacolor-1941.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/warsaw-ghetto/warsaw-ghetto-006-005-judeus-policial-tlomackie-agfacolor-1941.jpg
+- Original: Original Agfacolor photograph, public domain via Wikimedia Commons  
+- Video: Pictures of the Warsaw Ghetto: The Boy With His Hands Up in Color https://www.youtube.com/watch?v=iio-ApXQJeI
+
+Judeus policial tlomackie agfacolor 1941. A real historical photograph from the Warsaw Ghetto collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### WG-007: Multidao prosta 14 bundesarchiv 1941
+- Date: 1941
+- Place: Warsaw Ghetto, Poland
+- People: not identified
+- Collection: The Warsaw Ghetto in Color: The Boy With His Hands Up
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/warsaw-ghetto-007-006-multidao-prosta-14-bundesarchiv-1941.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/warsaw-ghetto/warsaw-ghetto-007-006-multidao-prosta-14-bundesarchiv-1941.jpg
+- Original: Bundesarchiv, via Wikimedia Commons  
+- Video: Pictures of the Warsaw Ghetto: The Boy With His Hands Up in Color https://www.youtube.com/watch?v=iio-ApXQJeI
+
+Multidao prosta 14 bundesarchiv 1941. A real historical photograph from the Warsaw Ghetto collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### WG-008: Rua zelazna chlodna bundesarchiv 1941
+- Date: 1941
+- Place: Warsaw Ghetto, Poland
+- People: not identified
+- Collection: The Warsaw Ghetto in Color: The Boy With His Hands Up
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/warsaw-ghetto-008-007-rua-zelazna-chlodna-bundesarchiv-1941.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/warsaw-ghetto/warsaw-ghetto-008-007-rua-zelazna-chlodna-bundesarchiv-1941.jpg
+- Original: Bundesarchiv, via Wikimedia Commons  
+- Video: Pictures of the Warsaw Ghetto: The Boy With His Hands Up in Color https://www.youtube.com/watch?v=iio-ApXQJeI
+
+Rua zelazna chlodna bundesarchiv 1941. A real historical photograph from the Warsaw Ghetto collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### WG-009: Rua chlodna portao zelazna bundesarchiv 1941
+- Date: 1941
+- Place: Warsaw Ghetto, Poland
+- People: not identified
+- Collection: The Warsaw Ghetto in Color: The Boy With His Hands Up
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/warsaw-ghetto-009-008-rua-chlodna-portao-zelazna-bundesarchiv-1941.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/warsaw-ghetto/warsaw-ghetto-009-008-rua-chlodna-portao-zelazna-bundesarchiv-1941.jpg
+- Original: Bundesarchiv, via Wikimedia Commons  
+- Video: Pictures of the Warsaw Ghetto: The Boy With His Hands Up in Color https://www.youtube.com/watch?v=iio-ApXQJeI
+
+Rua chlodna portao zelazna bundesarchiv 1941. A real historical photograph from the Warsaw Ghetto collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### WG-010: Rua chlodna oeste bundesarchiv 1941
+- Date: 1941
+- Place: Warsaw Ghetto, Poland
+- People: not identified
+- Collection: The Warsaw Ghetto in Color: The Boy With His Hands Up
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/warsaw-ghetto-010-009-rua-chlodna-oeste-bundesarchiv-1941.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/warsaw-ghetto/warsaw-ghetto-010-009-rua-chlodna-oeste-bundesarchiv-1941.jpg
+- Original: Bundesarchiv, via Wikimedia Commons  
+- Video: Pictures of the Warsaw Ghetto: The Boy With His Hands Up in Color https://www.youtube.com/watch?v=iio-ApXQJeI
+
+Rua chlodna oeste bundesarchiv 1941. A real historical photograph from the Warsaw Ghetto collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### WG-011: Mercado gesia gesiowka bundesarchiv 1941
+- Date: 1941
+- Place: Warsaw Ghetto, Poland
+- People: not identified
+- Collection: The Warsaw Ghetto in Color: The Boy With His Hands Up
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/warsaw-ghetto-011-010-mercado-gesia-gesiowka-bundesarchiv-1941.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/warsaw-ghetto/warsaw-ghetto-011-010-mercado-gesia-gesiowka-bundesarchiv-1941.jpg
+- Original: Bundesarchiv, via Wikimedia Commons  
+- Video: Pictures of the Warsaw Ghetto: The Boy With His Hands Up in Color https://www.youtube.com/watch?v=iio-ApXQJeI
+
+Mercado gesia gesiowka bundesarchiv 1941. A real historical photograph from the Warsaw Ghetto collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### WG-012: Vendedor doces bundesarchiv 1941
+- Date: 1941
+- Place: Warsaw Ghetto, Poland
+- People: not identified
+- Collection: The Warsaw Ghetto in Color: The Boy With His Hands Up
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/warsaw-ghetto-012-011-vendedor-doces-bundesarchiv-1941.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/warsaw-ghetto/warsaw-ghetto-012-011-vendedor-doces-bundesarchiv-1941.jpg
+- Original: Bundesarchiv, via Wikimedia Commons  
+- Video: Pictures of the Warsaw Ghetto: The Boy With His Hands Up in Color https://www.youtube.com/watch?v=iio-ApXQJeI
+
+Vendedor doces bundesarchiv 1941. A real historical photograph from the Warsaw Ghetto collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### WG-013: Bonde estrela leszno karmelicka bundesarchiv 1941
+- Date: 1941
+- Place: Warsaw Ghetto, Poland
+- People: not identified
+- Collection: The Warsaw Ghetto in Color: The Boy With His Hands Up
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/warsaw-ghetto-013-012-bonde-estrela-leszno-karmelicka-bundesarchiv-1941.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/warsaw-ghetto/warsaw-ghetto-013-012-bonde-estrela-leszno-karmelicka-bundesarchiv-1941.jpg
+- Original: Bundesarchiv, via Wikimedia Commons  
+- Video: Pictures of the Warsaw Ghetto: The Boy With His Hands Up in Color https://www.youtube.com/watch?v=iio-ApXQJeI
+
+Bonde estrela leszno karmelicka bundesarchiv 1941. A real historical photograph from the Warsaw Ghetto collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### WG-014: Policia judaica bicicletas bundesarchiv 1941
+- Date: 1941
+- Place: Warsaw Ghetto, Poland
+- People: not identified
+- Collection: The Warsaw Ghetto in Color: The Boy With His Hands Up
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/warsaw-ghetto-014-013-policia-judaica-bicicletas-bundesarchiv-1941.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/warsaw-ghetto/warsaw-ghetto-014-013-policia-judaica-bicicletas-bundesarchiv-1941.jpg
+- Original: Bundesarchiv, via Wikimedia Commons  
+- Video: Pictures of the Warsaw Ghetto: The Boy With His Hands Up in Color https://www.youtube.com/watch?v=iio-ApXQJeI
+
+Policia judaica bicicletas bundesarchiv 1941. A real historical photograph from the Warsaw Ghetto collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### WG-015: Correio ciepla 20 bundesarchiv 1941
+- Date: 1941
+- Place: Warsaw Ghetto, Poland
+- People: not identified
+- Collection: The Warsaw Ghetto in Color: The Boy With His Hands Up
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/warsaw-ghetto-015-014-correio-ciepla-20-bundesarchiv-1941.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/warsaw-ghetto/warsaw-ghetto-015-014-correio-ciepla-20-bundesarchiv-1941.jpg
+- Original: Bundesarchiv, via Wikimedia Commons  
+- Video: Pictures of the Warsaw Ghetto: The Boy With His Hands Up in Color https://www.youtube.com/watch?v=iio-ApXQJeI
+
+Correio ciepla 20 bundesarchiv 1941. A real historical photograph from the Warsaw Ghetto collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### WG-016: Oficina costura bundesarchiv 1941
+- Date: 1941
+- Place: Warsaw Ghetto, Poland
+- People: not identified
+- Collection: The Warsaw Ghetto in Color: The Boy With His Hands Up
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/warsaw-ghetto-016-015-oficina-costura-bundesarchiv-1941.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/warsaw-ghetto/warsaw-ghetto-016-015-oficina-costura-bundesarchiv-1941.jpg
+- Original: Bundesarchiv, via Wikimedia Commons  
+- Video: Pictures of the Warsaw Ghetto: The Boy With His Hands Up in Color https://www.youtube.com/watch?v=iio-ApXQJeI
+
+Oficina costura bundesarchiv 1941. A real historical photograph from the Warsaw Ghetto collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### WG-017: Trabalho forcado bundesarchiv 1941
+- Date: 1941
+- Place: Warsaw Ghetto, Poland
+- People: not identified
+- Collection: The Warsaw Ghetto in Color: The Boy With His Hands Up
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/warsaw-ghetto-017-016-trabalho-forcado-bundesarchiv-1941.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/warsaw-ghetto/warsaw-ghetto-017-016-trabalho-forcado-bundesarchiv-1941.jpg
+- Original: Bundesarchiv, via Wikimedia Commons  
+- Video: Pictures of the Warsaw Ghetto: The Boy With His Hands Up in Color https://www.youtube.com/watch?v=iio-ApXQJeI
+
+Trabalho forcado bundesarchiv 1941. A real historical photograph from the Warsaw Ghetto collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### WG-018: Teatro el dorado 1941
+- Date: 1941
+- Place: Warsaw Ghetto, Poland
+- People: not identified
+- Collection: The Warsaw Ghetto in Color: The Boy With His Hands Up
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/warsaw-ghetto-018-017-teatro-el-dorado-1941.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/warsaw-ghetto/warsaw-ghetto-018-017-teatro-el-dorado-1941.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of the Warsaw Ghetto: The Boy With His Hands Up in Color https://www.youtube.com/watch?v=iio-ApXQJeI
+
+Teatro el dorado 1941. A real historical photograph from the Warsaw Ghetto collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### WG-019: Cozinha comunitaria
+- Date: 1940–1943
+- Place: Warsaw Ghetto, Poland
+- People: not identified
+- Collection: The Warsaw Ghetto in Color: The Boy With His Hands Up
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/warsaw-ghetto-019-018-cozinha-comunitaria.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/warsaw-ghetto/warsaw-ghetto-019-018-cozinha-comunitaria.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of the Warsaw Ghetto: The Boy With His Hands Up in Color https://www.youtube.com/watch?v=iio-ApXQJeI
+
+Cozinha comunitaria. A real historical photograph from the Warsaw Ghetto collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### WG-020: Venda pao rua
+- Date: 1940–1943
+- Place: Warsaw Ghetto, Poland
+- People: not identified
+- Collection: The Warsaw Ghetto in Color: The Boy With His Hands Up
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/warsaw-ghetto-020-019-venda-pao-rua.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/warsaw-ghetto/warsaw-ghetto-020-019-venda-pao-rua.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of the Warsaw Ghetto: The Boy With His Hands Up in Color https://www.youtube.com/watch?v=iio-ApXQJeI
+
+Venda pao rua. A real historical photograph from the Warsaw Ghetto collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### WG-021: Criancas rua marianska
+- Date: 1940–1943
+- Place: Warsaw Ghetto, Poland
+- People: not identified
+- Collection: The Warsaw Ghetto in Color: The Boy With His Hands Up
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/warsaw-ghetto-021-020-criancas-rua-marianska.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/warsaw-ghetto/warsaw-ghetto-021-020-criancas-rua-marianska.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of the Warsaw Ghetto: The Boy With His Hands Up in Color https://www.youtube.com/watch?v=iio-ApXQJeI
+
+Criancas rua marianska. A real historical photograph from the Warsaw Ghetto collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### WG-022: Retrato idoso
+- Date: 1940–1943
+- Place: Warsaw Ghetto, Poland
+- People: not identified
+- Collection: The Warsaw Ghetto in Color: The Boy With His Hands Up
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/warsaw-ghetto-022-021-retrato-idoso.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/warsaw-ghetto/warsaw-ghetto-022-021-retrato-idoso.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of the Warsaw Ghetto: The Boy With His Hands Up in Color https://www.youtube.com/watch?v=iio-ApXQJeI
+
+Retrato idoso. A real historical photograph from the Warsaw Ghetto collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### WG-023: Nowolipie 69 agfacolor 1942
+- Date: 1942
+- Place: Warsaw Ghetto, Poland
+- People: not identified
+- Collection: The Warsaw Ghetto in Color: The Boy With His Hands Up
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/warsaw-ghetto-023-022-nowolipie-69-agfacolor-1942.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/warsaw-ghetto/warsaw-ghetto-023-022-nowolipie-69-agfacolor-1942.jpg
+- Original: Original Agfacolor photograph, public domain via Wikimedia Commons  
+- Video: Pictures of the Warsaw Ghetto: The Boy With His Hands Up in Color https://www.youtube.com/watch?v=iio-ApXQJeI
+
+Nowolipie 69 agfacolor 1942. A real historical photograph from the Warsaw Ghetto collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### WG-024: Grossaktion deportacao 1942
+- Date: 1942
+- Place: Warsaw Ghetto, Poland
+- People: not identified
+- Collection: The Warsaw Ghetto in Color: The Boy With His Hands Up
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/warsaw-ghetto-024-023-grossaktion-deportacao-1942.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/warsaw-ghetto/warsaw-ghetto-024-023-grossaktion-deportacao-1942.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of the Warsaw Ghetto: The Boy With His Hands Up in Color https://www.youtube.com/watch?v=iio-ApXQJeI
+
+Grossaktion deportacao 1942. A real historical photograph from the Warsaw Ghetto collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### WG-025: Pao marmelada umschlagplatz 1942
+- Date: 1942
+- Place: Warsaw Ghetto, Poland
+- People: not identified
+- Collection: The Warsaw Ghetto in Color: The Boy With His Hands Up
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/warsaw-ghetto-025-024-pao-marmelada-umschlagplatz-1942.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/warsaw-ghetto/warsaw-ghetto-025-024-pao-marmelada-umschlagplatz-1942.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of the Warsaw Ghetto: The Boy With His Hands Up in Color https://www.youtube.com/watch?v=iio-ApXQJeI
+
+Pao marmelada umschlagplatz 1942. A real historical photograph from the Warsaw Ghetto collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### WG-026: Relatorio stroop capa 1943
+- Date: 1943
+- Place: Warsaw Ghetto, Poland
+- People: not identified
+- Collection: The Warsaw Ghetto in Color: The Boy With His Hands Up
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/warsaw-ghetto-026-025-relatorio-stroop-capa-1943.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/warsaw-ghetto/warsaw-ghetto-026-025-relatorio-stroop-capa-1943.jpg
+- Original: Stroop Report photograph, public domain via Wikimedia Commons  
+- Video: Pictures of the Warsaw Ghetto: The Boy With His Hands Up in Color https://www.youtube.com/watch?v=iio-ApXQJeI
+
+Relatorio stroop capa 1943. A real historical photograph from the Warsaw Ghetto collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### WG-027: Predio judenrat stroop 1943
+- Date: 1943
+- Place: Warsaw Ghetto, Poland
+- People: not identified
+- Collection: The Warsaw Ghetto in Color: The Boy With His Hands Up
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/warsaw-ghetto-027-026-predio-judenrat-stroop-1943.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/warsaw-ghetto/warsaw-ghetto-027-026-predio-judenrat-stroop-1943.jpg
+- Original: Stroop Report photograph, public domain via Wikimedia Commons  
+- Video: Pictures of the Warsaw Ghetto: The Boy With His Hands Up in Color https://www.youtube.com/watch?v=iio-ApXQJeI
+
+Predio judenrat stroop 1943. A real historical photograph from the Warsaw Ghetto collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### WG-028: Rabinos nara 540126 stroop 1943
+- Date: 1943
+- Place: Warsaw Ghetto, Poland
+- People: not identified
+- Collection: The Warsaw Ghetto in Color: The Boy With His Hands Up
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/warsaw-ghetto-028-027-rabinos-nara-540126-stroop-1943.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/warsaw-ghetto/warsaw-ghetto-028-027-rabinos-nara-540126-stroop-1943.jpg
+- Original: U.S. National Archives (NARA), via Wikimedia Commons  
+- Video: Pictures of the Warsaw Ghetto: The Boy With His Hands Up in Color https://www.youtube.com/watch?v=iio-ApXQJeI
+
+Rabinos nara 540126 stroop 1943. A real historical photograph from the Warsaw Ghetto collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### WG-029: Mulheres hehalutz nara 540123 stroop 1943
+- Date: 1943
+- Place: Warsaw Ghetto, Poland
+- People: not identified
+- Collection: The Warsaw Ghetto in Color: The Boy With His Hands Up
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/warsaw-ghetto-029-028-mulheres-hehalutz-nara-540123-stroop-1943.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/warsaw-ghetto/warsaw-ghetto-029-028-mulheres-hehalutz-nara-540123-stroop-1943.jpg
+- Original: U.S. National Archives (NARA), via Wikimedia Commons  
+- Video: Pictures of the Warsaw Ghetto: The Boy With His Hands Up in Color https://www.youtube.com/watch?v=iio-ApXQJeI
+
+Mulheres hehalutz nara 540123 stroop 1943. A real historical photograph from the Warsaw Ghetto collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### WG-030: Retirados bunkers stroop 1943
+- Date: 1943
+- Place: Warsaw Ghetto, Poland
+- People: not identified
+- Collection: The Warsaw Ghetto in Color: The Boy With His Hands Up
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/warsaw-ghetto-030-029-retirados-bunkers-stroop-1943.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/warsaw-ghetto/warsaw-ghetto-030-029-retirados-bunkers-stroop-1943.jpg
+- Original: Stroop Report photograph, public domain via Wikimedia Commons  
+- Video: Pictures of the Warsaw Ghetto: The Boy With His Hands Up in Color https://www.youtube.com/watch?v=iio-ApXQJeI
+
+Retirados bunkers stroop 1943. A real historical photograph from the Warsaw Ghetto collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### WG-031: Rumo umschlagplatz stroop 1943
+- Date: 1943
+- Place: Warsaw Ghetto, Poland
+- People: not identified
+- Collection: The Warsaw Ghetto in Color: The Boy With His Hands Up
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/warsaw-ghetto-031-030-rumo-umschlagplatz-stroop-1943.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/warsaw-ghetto/warsaw-ghetto-031-030-rumo-umschlagplatz-stroop-1943.jpg
+- Original: Stroop Report photograph, public domain via Wikimedia Commons  
+- Video: Pictures of the Warsaw Ghetto: The Boy With His Hands Up in Color https://www.youtube.com/watch?v=iio-ApXQJeI
+
+Rumo umschlagplatz stroop 1943. A real historical photograph from the Warsaw Ghetto collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### WG-032: Quarteirao incendio stroop 1943
+- Date: 1943
+- Place: Warsaw Ghetto, Poland
+- People: not identified
+- Collection: The Warsaw Ghetto in Color: The Boy With His Hands Up
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/warsaw-ghetto-032-031-quarteirao-incendio-stroop-1943.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/warsaw-ghetto/warsaw-ghetto-032-031-quarteirao-incendio-stroop-1943.jpg
+- Original: Stroop Report photograph, public domain via Wikimedia Commons  
+- Video: Pictures of the Warsaw Ghetto: The Boy With His Hands Up in Color https://www.youtube.com/watch?v=iio-ApXQJeI
+
+Quarteirao incendio stroop 1943. A real historical photograph from the Warsaw Ghetto collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### WG-033: Ruinas antigo gueto stroop 1943
+- Date: 1943
+- Place: Warsaw Ghetto, Poland
+- People: not identified
+- Collection: The Warsaw Ghetto in Color: The Boy With His Hands Up
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/warsaw-ghetto-033-032-ruinas-antigo-gueto-stroop-1943.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/warsaw-ghetto/warsaw-ghetto-033-032-ruinas-antigo-gueto-stroop-1943.jpg
+- Original: Stroop Report photograph, public domain via Wikimedia Commons  
+- Video: Pictures of the Warsaw Ghetto: The Boy With His Hands Up in Color https://www.youtube.com/watch?v=iio-ApXQJeI
+
+Ruinas antigo gueto stroop 1943. A real historical photograph from the Warsaw Ghetto collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### WG-034: Ruinas antigo gueto 2 stroop 1943
+- Date: 1943
+- Place: Warsaw Ghetto, Poland
+- People: not identified
+- Collection: The Warsaw Ghetto in Color: The Boy With His Hands Up
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/warsaw-ghetto-034-033-ruinas-antigo-gueto-2-stroop-1943.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/warsaw-ghetto/warsaw-ghetto-034-033-ruinas-antigo-gueto-2-stroop-1943.jpg
+- Original: Stroop Report photograph, public domain via Wikimedia Commons  
+- Video: Pictures of the Warsaw Ghetto: The Boy With His Hands Up in Color https://www.youtube.com/watch?v=iio-ApXQJeI
+
+Ruinas antigo gueto 2 stroop 1943. A real historical photograph from the Warsaw Ghetto collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### WG-035: Muranow ruinas 1945
+- Date: 1945
+- Place: Warsaw Ghetto, Poland
+- People: not identified
+- Collection: The Warsaw Ghetto in Color: The Boy With His Hands Up
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/warsaw-ghetto-035-034-muranow-ruinas-1945.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/warsaw-ghetto/warsaw-ghetto-035-034-muranow-ruinas-1945.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of the Warsaw Ghetto: The Boy With His Hands Up in Color https://www.youtube.com/watch?v=iio-ApXQJeI
+
+Muranow ruinas 1945. A real historical photograph from the Warsaw Ghetto collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### WG-036: Rua gesia pos guerra
+- Date: 1940–1943
+- Place: Warsaw Ghetto, Poland
+- People: not identified
+- Collection: The Warsaw Ghetto in Color: The Boy With His Hands Up
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/warsaw-ghetto-036-035-rua-gesia-pos-guerra.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/warsaw-ghetto/warsaw-ghetto-036-035-rua-gesia-pos-guerra.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of the Warsaw Ghetto: The Boy With His Hands Up in Color https://www.youtube.com/watch?v=iio-ApXQJeI
+
+Rua gesia pos guerra. A real historical photograph from the Warsaw Ghetto collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### WG-037: Monumento herois gueto hoje
+- Date: Today
+- Place: Warsaw Ghetto, Poland
+- People: not identified
+- Collection: The Warsaw Ghetto in Color: The Boy With His Hands Up
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/warsaw-ghetto-037-036-monumento-herois-gueto-hoje.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/warsaw-ghetto/warsaw-ghetto-037-036-monumento-herois-gueto-hoje.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of the Warsaw Ghetto: The Boy With His Hands Up in Color https://www.youtube.com/watch?v=iio-ApXQJeI
+
+Monumento herois gueto hoje. A real historical photograph from the Warsaw Ghetto collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### WG-038: Memorial umschlagplatz hoje
+- Date: Today
+- Place: Warsaw Ghetto, Poland
+- People: not identified
+- Collection: The Warsaw Ghetto in Color: The Boy With His Hands Up
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/warsaw-ghetto-038-037-memorial-umschlagplatz-hoje.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/warsaw-ghetto/warsaw-ghetto-038-037-memorial-umschlagplatz-hoje.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of the Warsaw Ghetto: The Boy With His Hands Up in Color https://www.youtube.com/watch?v=iio-ApXQJeI
+
+Memorial umschlagplatz hoje. A real historical photograph from the Warsaw Ghetto collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### WG-039: Memorial mila 18 hoje
+- Date: Today
+- Place: Warsaw Ghetto, Poland
+- People: not identified
+- Collection: The Warsaw Ghetto in Color: The Boy With His Hands Up
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/warsaw-ghetto-039-038-memorial-mila-18-hoje.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/warsaw-ghetto/warsaw-ghetto-039-038-memorial-mila-18-hoje.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of the Warsaw Ghetto: The Boy With His Hands Up in Color https://www.youtube.com/watch?v=iio-ApXQJeI
+
+Memorial mila 18 hoje. A real historical photograph from the Warsaw Ghetto collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### WG-040: Fragmento muro sienna 55 hoje
+- Date: Today
+- Place: Warsaw Ghetto, Poland
+- People: not identified
+- Collection: The Warsaw Ghetto in Color: The Boy With His Hands Up
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/warsaw-ghetto-040-039-fragmento-muro-sienna-55-hoje.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/warsaw-ghetto/warsaw-ghetto-040-039-fragmento-muro-sienna-55-hoje.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of the Warsaw Ghetto: The Boy With His Hands Up in Color https://www.youtube.com/watch?v=iio-ApXQJeI
+
+Fragmento muro sienna 55 hoje. A real historical photograph from the Warsaw Ghetto collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### WG-041: Rua prozna preservada hoje
+- Date: Today
+- Place: Warsaw Ghetto, Poland
+- People: not identified
+- Collection: The Warsaw Ghetto in Color: The Boy With His Hands Up
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/warsaw-ghetto-041-040-rua-prozna-preservada-hoje.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/warsaw-ghetto/warsaw-ghetto-041-040-rua-prozna-preservada-hoje.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of the Warsaw Ghetto: The Boy With His Hands Up in Color https://www.youtube.com/watch?v=iio-ApXQJeI
+
+Rua prozna preservada hoje. A real historical photograph from the Warsaw Ghetto collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### WG-042: Marcador limite gueto hoje
+- Date: Today
+- Place: Warsaw Ghetto, Poland
+- People: not identified
+- Collection: The Warsaw Ghetto in Color: The Boy With His Hands Up
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/warsaw-ghetto-042-041-marcador-limite-gueto-hoje.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/warsaw-ghetto/warsaw-ghetto-042-041-marcador-limite-gueto-hoje.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of the Warsaw Ghetto: The Boy With His Hands Up in Color https://www.youtube.com/watch?v=iio-ApXQJeI
+
+Marcador limite gueto hoje. A real historical photograph from the Warsaw Ghetto collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### WG-043: Placa iidiche prozna hoje
+- Date: Today
+- Place: Warsaw Ghetto, Poland
+- People: not identified
+- Collection: The Warsaw Ghetto in Color: The Boy With His Hands Up
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/warsaw-ghetto-043-042-placa-iidiche-prozna-hoje.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/warsaw-ghetto/warsaw-ghetto-043-042-placa-iidiche-prozna-hoje.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of the Warsaw Ghetto: The Boy With His Hands Up in Color https://www.youtube.com/watch?v=iio-ApXQJeI
+
+Placa iidiche prozna hoje. A real historical photograph from the Warsaw Ghetto collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### B1H-001: Ruinas graffiti inside the ruins of the german reichstag build
+- Date: 1945
+- Place: Berlin, Germany
+- People: not identified
+- Collection: Berlin in Color: Who Got the Keys to 600,000 Homes
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/berlin-1945-homes-001-001-ruinas-graffiti-inside-the-ruins-of-the-german-reichstag.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/berlin-1945-homes/berlin-1945-homes-001-001-ruinas-graffiti-inside-the-ruins-of-the-german-reichstag.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of Berlin: Who Got the Keys to 600,000 Homes in Color https://www.youtube.com/watch?v=y89RXkw6jYA
+
+Ruinas graffiti inside the ruins of the german reichstag build. A real historical photograph from the Berlin: The Keys collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### B1H-002: Vida soviet memorial berlin tiergarten 02
+- Date: 1945
+- Place: Berlin, Germany
+- People: not identified
+- Collection: Berlin in Color: Who Got the Keys to 600,000 Homes
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/berlin-1945-homes-002-002-vida-soviet-memorial-berlin-tiergarten-02-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/berlin-1945-homes/berlin-1945-homes-002-002-vida-soviet-memorial-berlin-tiergarten-02-jpg.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of Berlin: Who Got the Keys to 600,000 Homes in Color https://www.youtube.com/watch?v=y89RXkw6jYA
+
+Vida soviet memorial berlin tiergarten 02. A real historical photograph from the Berlin: The Keys collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### B1H-003: Vida soviet memorial berlin tiergarten 03
+- Date: 1945
+- Place: Berlin, Germany
+- People: not identified
+- Collection: Berlin in Color: Who Got the Keys to 600,000 Homes
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/berlin-1945-homes-003-003-vida-soviet-memorial-berlin-tiergarten-03-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/berlin-1945-homes/berlin-1945-homes-003-003-vida-soviet-memorial-berlin-tiergarten-03-jpg.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of Berlin: Who Got the Keys to 600,000 Homes in Color https://www.youtube.com/watch?v=y89RXkw6jYA
+
+Vida soviet memorial berlin tiergarten 03. A real historical photograph from the Berlin: The Keys collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### B1H-004: Judeus neue synagoge berlin kuppel 140525 ako
+- Date: 1945
+- Place: Berlin, Germany
+- People: not identified
+- Collection: Berlin in Color: Who Got the Keys to 600,000 Homes
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/berlin-1945-homes-004-004-judeus-neue-synagoge-berlin-kuppel-140525-ako-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/berlin-1945-homes/berlin-1945-homes-004-004-judeus-neue-synagoge-berlin-kuppel-140525-ako-jpg.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of Berlin: Who Got the Keys to 600,000 Homes in Color https://www.youtube.com/watch?v=y89RXkw6jYA
+
+Judeus neue synagoge berlin kuppel 140525 ako. A real historical photograph from the Berlin: The Keys collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### B1H-005: Muro berlin wall 1961 11 20
+- Date: 1961
+- Place: Berlin, Germany
+- People: not identified
+- Collection: Berlin in Color: Who Got the Keys to 600,000 Homes
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/berlin-1945-homes-005-006-muro-berlin-wall-1961-11-20-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/berlin-1945-homes/berlin-1945-homes-005-006-muro-berlin-wall-1961-11-20-jpg.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of Berlin: Who Got the Keys to 600,000 Homes in Color https://www.youtube.com/watch?v=y89RXkw6jYA
+
+Muro berlin wall 1961 11 20. A real historical photograph from the Berlin: The Keys collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### B1H-006: Muro the berlin wall 1961 1989 hu99516
+- Date: 1989
+- Place: Berlin, Germany
+- People: not identified
+- Collection: Berlin in Color: Who Got the Keys to 600,000 Homes
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/berlin-1945-homes-006-007-muro-the-berlin-wall-1961-1989-hu99516-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/berlin-1945-homes/berlin-1945-homes-006-007-muro-the-berlin-wall-1961-1989-hu99516-jpg.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of Berlin: Who Got the Keys to 600,000 Homes in Color https://www.youtube.com/watch?v=y89RXkw6jYA
+
+Muro the berlin wall 1961 1989 hu99516. A real historical photograph from the Berlin: The Keys collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### B1H-007: Muro berlin karl marx allee 81 022260
+- Date: 1945
+- Place: Berlin, Germany
+- People: not identified
+- Collection: Berlin in Color: Who Got the Keys to 600,000 Homes
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/berlin-1945-homes-007-009-muro-berlin-karl-marx-allee-81-022260-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/berlin-1945-homes/berlin-1945-homes-007-009-muro-berlin-karl-marx-allee-81-022260-jpg.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of Berlin: Who Got the Keys to 600,000 Homes in Color https://www.youtube.com/watch?v=y89RXkw6jYA
+
+Muro berlin karl marx allee 81 022260. A real historical photograph from the Berlin: The Keys collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### B1H-008: Muro berlin friedrichshain zicht op de karl marx allee bij d
+- Date: 1945
+- Place: Berlin, Germany
+- People: not identified
+- Collection: Berlin in Color: Who Got the Keys to 600,000 Homes
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/berlin-1945-homes-008-010-muro-berlin-friedrichshain-zicht-op-de-karl-marx-allee-b.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/berlin-1945-homes/berlin-1945-homes-008-010-muro-berlin-friedrichshain-zicht-op-de-karl-marx-allee-b.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of Berlin: Who Got the Keys to 600,000 Homes in Color https://www.youtube.com/watch?v=y89RXkw6jYA
+
+Muro berlin friedrichshain zicht op de karl marx allee bij d. A real historical photograph from the Berlin: The Keys collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### B1H-009: Hoje denkmal f r die ermordeten juden europas
+- Date: Today
+- Place: Berlin, Germany
+- People: not identified
+- Collection: Berlin in Color: Who Got the Keys to 600,000 Homes
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/berlin-1945-homes-009-013-hoje-denkmal-f-r-die-ermordeten-juden-europas-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/berlin-1945-homes/berlin-1945-homes-009-013-hoje-denkmal-f-r-die-ermordeten-juden-europas-jpg.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of Berlin: Who Got the Keys to 600,000 Homes in Color https://www.youtube.com/watch?v=y89RXkw6jYA
+
+Hoje denkmal f r die ermordeten juden europas. A real historical photograph from the Berlin: The Keys collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### B1H-010: Hoje memorial to the murdered jews of europe narrow alley be
+- Date: Today
+- Place: Berlin, Germany
+- People: not identified
+- Collection: Berlin in Color: Who Got the Keys to 600,000 Homes
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/berlin-1945-homes-010-014-hoje-memorial-to-the-murdered-jews-of-europe-narrow-alle.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/berlin-1945-homes/berlin-1945-homes-010-014-hoje-memorial-to-the-murdered-jews-of-europe-narrow-alle.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of Berlin: Who Got the Keys to 600,000 Homes in Color https://www.youtube.com/watch?v=y89RXkw6jYA
+
+Hoje memorial to the murdered jews of europe narrow alley be. A real historical photograph from the Berlin: The Keys collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### B1H-011: Hoje berlin mitte krausenstrasse 35 36 adina apartment hotel
+- Date: Today
+- Place: Berlin, Germany
+- People: not identified
+- Collection: Berlin in Color: Who Got the Keys to 600,000 Homes
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/berlin-1945-homes-011-015-hoje-berlin-mitte-krausenstrasse-35-36-adina-apartment-h.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/berlin-1945-homes/berlin-1945-homes-011-015-hoje-berlin-mitte-krausenstrasse-35-36-adina-apartment-h.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of Berlin: Who Got the Keys to 600,000 Homes in Color https://www.youtube.com/watch?v=y89RXkw6jYA
+
+Hoje berlin mitte krausenstrasse 35 36 adina apartment hotel. A real historical photograph from the Berlin: The Keys collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### B1H-012: Hoje berlin mitte wassergasse 4 mietshaus 04
+- Date: Today
+- Place: Berlin, Germany
+- People: not identified
+- Collection: Berlin in Color: Who Got the Keys to 600,000 Homes
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/berlin-1945-homes-012-016-hoje-berlin-mitte-wassergasse-4-mietshaus-04-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/berlin-1945-homes/berlin-1945-homes-012-016-hoje-berlin-mitte-wassergasse-4-mietshaus-04-jpg.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of Berlin: Who Got the Keys to 600,000 Homes in Color https://www.youtube.com/watch?v=y89RXkw6jYA
+
+Hoje berlin mitte wassergasse 4 mietshaus 04. A real historical photograph from the Berlin: The Keys collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### B1H-013: Ruinas backwarenverteilung berlin 1945
+- Date: 1945
+- Place: Berlin, Germany
+- People: not identified
+- Collection: Berlin in Color: Who Got the Keys to 600,000 Homes
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/berlin-1945-homes-013-017-ruinas-backwarenverteilung-berlin-1945-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/berlin-1945-homes/berlin-1945-homes-013-017-ruinas-backwarenverteilung-berlin-1945-jpg.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of Berlin: Who Got the Keys to 600,000 Homes in Color https://www.youtube.com/watch?v=y89RXkw6jYA
+
+Ruinas backwarenverteilung berlin 1945. A real historical photograph from the Berlin: The Keys collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### B1H-014: Ruinas
+- Date: 1945
+- Place: Berlin, Germany
+- People: not identified
+- Collection: Berlin in Color: Who Got the Keys to 600,000 Homes
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/berlin-1945-homes-014-021-ruinas-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/berlin-1945-homes/berlin-1945-homes-014-021-ruinas-jpg.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of Berlin: Who Got the Keys to 600,000 Homes in Color https://www.youtube.com/watch?v=y89RXkw6jYA
+
+Ruinas. A real historical photograph from the Berlin: The Keys collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### B1H-015: Vida 1948 berlin airlift
+- Date: 1948
+- Place: Berlin, Germany
+- People: not identified
+- Collection: Berlin in Color: Who Got the Keys to 600,000 Homes
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/berlin-1945-homes-015-028-vida-1948-berlin-airlift-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/berlin-1945-homes/berlin-1945-homes-015-028-vida-1948-berlin-airlift-jpg.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of Berlin: Who Got the Keys to 600,000 Homes in Color https://www.youtube.com/watch?v=y89RXkw6jYA
+
+Vida 1948 berlin airlift. A real historical photograph from the Berlin: The Keys collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### B1H-016: Vida 20111110 oc amw 0015 flickr usdagov
+- Date: 1945
+- Place: Berlin, Germany
+- People: not identified
+- Collection: Berlin in Color: Who Got the Keys to 600,000 Homes
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/berlin-1945-homes-016-029-vida-20111110-oc-amw-0015-flickr-usdagov-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/berlin-1945-homes/berlin-1945-homes-016-029-vida-20111110-oc-amw-0015-flickr-usdagov-jpg.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of Berlin: Who Got the Keys to 600,000 Homes in Color https://www.youtube.com/watch?v=y89RXkw6jYA
+
+Vida 20111110 oc amw 0015 flickr usdagov. A real historical photograph from the Berlin: The Keys collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### B1H-017: Vida 20111110 oc amw 0016 flickr usdagov
+- Date: 1945
+- Place: Berlin, Germany
+- People: not identified
+- Collection: Berlin in Color: Who Got the Keys to 600,000 Homes
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/berlin-1945-homes-017-030-vida-20111110-oc-amw-0016-flickr-usdagov-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/berlin-1945-homes/berlin-1945-homes-017-030-vida-20111110-oc-amw-0016-flickr-usdagov-jpg.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of Berlin: Who Got the Keys to 600,000 Homes in Color https://www.youtube.com/watch?v=y89RXkw6jYA
+
+Vida 20111110 oc amw 0016 flickr usdagov. A real historical photograph from the Berlin: The Keys collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### B1H-018: Judeus berlin new synagogue
+- Date: 1945
+- Place: Berlin, Germany
+- People: not identified
+- Collection: Berlin in Color: Who Got the Keys to 600,000 Homes
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/berlin-1945-homes-018-032-judeus-berlin-new-synagogue-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/berlin-1945-homes/berlin-1945-homes-018-032-judeus-berlin-new-synagogue-jpg.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of Berlin: Who Got the Keys to 600,000 Homes in Color https://www.youtube.com/watch?v=y89RXkw6jYA
+
+Judeus berlin new synagogue. A real historical photograph from the Berlin: The Keys collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### B1H-019: Muro 0000388 representation 356 original
+- Date: 1945
+- Place: Berlin, Germany
+- People: not identified
+- Collection: Berlin in Color: Who Got the Keys to 600,000 Homes
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/berlin-1945-homes-019-034-muro-0000388-representation-356-original-tif.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/berlin-1945-homes/berlin-1945-homes-019-034-muro-0000388-representation-356-original-tif.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of Berlin: Who Got the Keys to 600,000 Homes in Color https://www.youtube.com/watch?v=y89RXkw6jYA
+
+Muro 0000388 representation 356 original. A real historical photograph from the Berlin: The Keys collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### B1H-020: Muro 0000389 representation 357 original
+- Date: 1945
+- Place: Berlin, Germany
+- People: not identified
+- Collection: Berlin in Color: Who Got the Keys to 600,000 Homes
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/berlin-1945-homes-020-035-muro-0000389-representation-357-original-tif.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/berlin-1945-homes/berlin-1945-homes-020-035-muro-0000389-representation-357-original-tif.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of Berlin: Who Got the Keys to 600,000 Homes in Color https://www.youtube.com/watch?v=y89RXkw6jYA
+
+Muro 0000389 representation 357 original. A real historical photograph from the Berlin: The Keys collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### B1H-021: Muro toni frissell berlin wall
+- Date: 1945
+- Place: Berlin, Germany
+- People: not identified
+- Collection: Berlin in Color: Who Got the Keys to 600,000 Homes
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/berlin-1945-homes-021-038-muro-toni-frissell-berlin-wall-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/berlin-1945-homes/berlin-1945-homes-021-038-muro-toni-frissell-berlin-wall-jpg.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of Berlin: Who Got the Keys to 600,000 Homes in Color https://www.youtube.com/watch?v=y89RXkw6jYA
+
+Muro toni frissell berlin wall. A real historical photograph from the Berlin: The Keys collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### B1H-022: Muro east germany flickr the central intelligence agency 1 j
+- Date: 1945
+- Place: Berlin, Germany
+- People: not identified
+- Collection: Berlin in Color: Who Got the Keys to 600,000 Homes
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/berlin-1945-homes-022-039-muro-east-germany-flickr-the-central-intelligence-agency.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/berlin-1945-homes/berlin-1945-homes-022-039-muro-east-germany-flickr-the-central-intelligence-agency.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of Berlin: Who Got the Keys to 600,000 Homes in Color https://www.youtube.com/watch?v=y89RXkw6jYA
+
+Muro east germany flickr the central intelligence agency 1 j. A real historical photograph from the Berlin: The Keys collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### B1H-023: Muro east germans flickr the central intelligence agency 1 j
+- Date: 1945
+- Place: Berlin, Germany
+- People: not identified
+- Collection: Berlin in Color: Who Got the Keys to 600,000 Homes
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/berlin-1945-homes-023-040-muro-east-germans-flickr-the-central-intelligence-agency.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/berlin-1945-homes/berlin-1945-homes-023-040-muro-east-germans-flickr-the-central-intelligence-agency.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of Berlin: Who Got the Keys to 600,000 Homes in Color https://www.youtube.com/watch?v=y89RXkw6jYA
+
+Muro east germans flickr the central intelligence agency 1 j. A real historical photograph from the Berlin: The Keys collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### B1H-024: Hoje 200806 berlin 480
+- Date: Today
+- Place: Berlin, Germany
+- People: not identified
+- Collection: Berlin in Color: Who Got the Keys to 600,000 Homes
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/berlin-1945-homes-024-041-hoje-200806-berlin-480-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/berlin-1945-homes/berlin-1945-homes-024-041-hoje-200806-berlin-480-jpg.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of Berlin: Who Got the Keys to 600,000 Homes in Color https://www.youtube.com/watch?v=y89RXkw6jYA
+
+Hoje 200806 berlin 480. A real historical photograph from the Berlin: The Keys collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### B1H-025: Hoje 200806 berlin 481
+- Date: Today
+- Place: Berlin, Germany
+- People: not identified
+- Collection: Berlin in Color: Who Got the Keys to 600,000 Homes
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/berlin-1945-homes-025-042-hoje-200806-berlin-481-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/berlin-1945-homes/berlin-1945-homes-025-042-hoje-200806-berlin-481-jpg.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of Berlin: Who Got the Keys to 600,000 Homes in Color https://www.youtube.com/watch?v=y89RXkw6jYA
+
+Hoje 200806 berlin 481. A real historical photograph from the Berlin: The Keys collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### B1H-026: Ruinas bundesarchiv bild 183 s94985 berlin stalinallee ruinen
+- Date: 1945
+- Place: Berlin, Germany
+- People: not identified
+- Collection: Berlin in Color: Who Got the Keys to 600,000 Homes
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/berlin-1945-homes-026-044-ruinas-bundesarchiv-bild-183-s94985-berlin-stalinallee-r.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/berlin-1945-homes/berlin-1945-homes-026-044-ruinas-bundesarchiv-bild-183-s94985-berlin-stalinallee-r.jpg
+- Original: Bundesarchiv, via Wikimedia Commons  
+- Video: Pictures of Berlin: Who Got the Keys to 600,000 Homes in Color https://www.youtube.com/watch?v=y89RXkw6jYA
+
+Ruinas bundesarchiv bild 183 s94985 berlin stalinallee ruinen. A real historical photograph from the Berlin: The Keys collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### B1H-027: Ruinas bundesarchiv bild 183 j31347 berlin ruinen und zerst rt
+- Date: 1945
+- Place: Berlin, Germany
+- People: not identified
+- Collection: Berlin in Color: Who Got the Keys to 600,000 Homes
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/berlin-1945-homes-027-045-ruinas-bundesarchiv-bild-183-j31347-berlin-ruinen-und-ze.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/berlin-1945-homes/berlin-1945-homes-027-045-ruinas-bundesarchiv-bild-183-j31347-berlin-ruinen-und-ze.jpg
+- Original: Bundesarchiv, via Wikimedia Commons  
+- Video: Pictures of Berlin: Who Got the Keys to 600,000 Homes in Color https://www.youtube.com/watch?v=y89RXkw6jYA
+
+Ruinas bundesarchiv bild 183 j31347 berlin ruinen und zerst rt. A real historical photograph from the Berlin: The Keys collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### B1H-028: Ruinas bundesarchiv bild 183 13605 0004 berlin m hlendammbr ck
+- Date: 1945
+- Place: Berlin, Germany
+- People: not identified
+- Collection: Berlin in Color: Who Got the Keys to 600,000 Homes
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/berlin-1945-homes-028-046-ruinas-bundesarchiv-bild-183-13605-0004-berlin-m-hlendam.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/berlin-1945-homes/berlin-1945-homes-028-046-ruinas-bundesarchiv-bild-183-13605-0004-berlin-m-hlendam.jpg
+- Original: Bundesarchiv, via Wikimedia Commons  
+- Video: Pictures of Berlin: Who Got the Keys to 600,000 Homes in Color https://www.youtube.com/watch?v=y89RXkw6jYA
+
+Ruinas bundesarchiv bild 183 13605 0004 berlin m hlendammbr ck. A real historical photograph from the Berlin: The Keys collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### B1H-029: Ruinas bundesarchiv bild 183 05876 0050 berlin unter den linde
+- Date: 1945
+- Place: Berlin, Germany
+- People: not identified
+- Collection: Berlin in Color: Who Got the Keys to 600,000 Homes
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/berlin-1945-homes-029-047-ruinas-bundesarchiv-bild-183-05876-0050-berlin-unter-den.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/berlin-1945-homes/berlin-1945-homes-029-047-ruinas-bundesarchiv-bild-183-05876-0050-berlin-unter-den.jpg
+- Original: Bundesarchiv, via Wikimedia Commons  
+- Video: Pictures of Berlin: Who Got the Keys to 600,000 Homes in Color https://www.youtube.com/watch?v=y89RXkw6jYA
+
+Ruinas bundesarchiv bild 183 05876 0050 berlin unter den linde. A real historical photograph from the Berlin: The Keys collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### B1H-030: Ruinas bundesarchiv bild 183 09915 0001 berlin unter den linde
+- Date: 1945
+- Place: Berlin, Germany
+- People: not identified
+- Collection: Berlin in Color: Who Got the Keys to 600,000 Homes
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/berlin-1945-homes-030-048-ruinas-bundesarchiv-bild-183-09915-0001-berlin-unter-den.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/berlin-1945-homes/berlin-1945-homes-030-048-ruinas-bundesarchiv-bild-183-09915-0001-berlin-unter-den.jpg
+- Original: Bundesarchiv, via Wikimedia Commons  
+- Video: Pictures of Berlin: Who Got the Keys to 600,000 Homes in Color https://www.youtube.com/watch?v=y89RXkw6jYA
+
+Ruinas bundesarchiv bild 183 09915 0001 berlin unter den linde. A real historical photograph from the Berlin: The Keys collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### B1H-031: Ruinas bundesarchiv bild 183 12843 0003 berlin potsdamer platz
+- Date: 1945
+- Place: Berlin, Germany
+- People: not identified
+- Collection: Berlin in Color: Who Got the Keys to 600,000 Homes
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/berlin-1945-homes-031-049-ruinas-bundesarchiv-bild-183-12843-0003-berlin-potsdamer.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/berlin-1945-homes/berlin-1945-homes-031-049-ruinas-bundesarchiv-bild-183-12843-0003-berlin-potsdamer.jpg
+- Original: Bundesarchiv, via Wikimedia Commons  
+- Video: Pictures of Berlin: Who Got the Keys to 600,000 Homes in Color https://www.youtube.com/watch?v=y89RXkw6jYA
+
+Ruinas bundesarchiv bild 183 12843 0003 berlin potsdamer platz. A real historical photograph from the Berlin: The Keys collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### B1H-032: Vida bundesarchiv bild 183 0822 520 berlin kinder spielen in
+- Date: 1945
+- Place: Berlin, Germany
+- People: not identified
+- Collection: Berlin in Color: Who Got the Keys to 600,000 Homes
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/berlin-1945-homes-032-050-vida-bundesarchiv-bild-183-0822-520-berlin-kinder-spiele.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/berlin-1945-homes/berlin-1945-homes-032-050-vida-bundesarchiv-bild-183-0822-520-berlin-kinder-spiele.jpg
+- Original: Bundesarchiv, via Wikimedia Commons  
+- Video: Pictures of Berlin: Who Got the Keys to 600,000 Homes in Color https://www.youtube.com/watch?v=y89RXkw6jYA
+
+Vida bundesarchiv bild 183 0822 520 berlin kinder spielen in. A real historical photograph from the Berlin: The Keys collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### B1H-033: Judeus berlin stolpersteine 2013 4504
+- Date: 2013
+- Place: Berlin, Germany
+- People: not identified
+- Collection: Berlin in Color: Who Got the Keys to 600,000 Homes
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/berlin-1945-homes-033-051-judeus-berlin-stolpersteine-2013-4504-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/berlin-1945-homes/berlin-1945-homes-033-051-judeus-berlin-stolpersteine-2013-4504-jpg.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of Berlin: Who Got the Keys to 600,000 Homes in Color https://www.youtube.com/watch?v=y89RXkw6jYA
+
+Judeus berlin stolpersteine 2013 4504. A real historical photograph from the Berlin: The Keys collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### B1H-034: Judeus stolpersteine berlin mitte germany 30 december 2011
+- Date: 1945
+- Place: Berlin, Germany
+- People: not identified
+- Collection: Berlin in Color: Who Got the Keys to 600,000 Homes
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/berlin-1945-homes-034-052-judeus-stolpersteine-berlin-mitte-germany-30-december-20.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/berlin-1945-homes/berlin-1945-homes-034-052-judeus-stolpersteine-berlin-mitte-germany-30-december-20.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of Berlin: Who Got the Keys to 600,000 Homes in Color https://www.youtube.com/watch?v=y89RXkw6jYA
+
+Judeus stolpersteine berlin mitte germany 30 december 2011. A real historical photograph from the Berlin: The Keys collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### B1H-035: Judeus stolpersteine berlin mitte zimmerstra e 48 50 06
+- Date: 1945
+- Place: Berlin, Germany
+- People: not identified
+- Collection: Berlin in Color: Who Got the Keys to 600,000 Homes
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/berlin-1945-homes-035-054-judeus-stolpersteine-berlin-mitte-zimmerstra-e-48-50-06.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/berlin-1945-homes/berlin-1945-homes-035-054-judeus-stolpersteine-berlin-mitte-zimmerstra-e-48-50-06.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of Berlin: Who Got the Keys to 600,000 Homes in Color https://www.youtube.com/watch?v=y89RXkw6jYA
+
+Judeus stolpersteine berlin mitte zimmerstra e 48 50 06. A real historical photograph from the Berlin: The Keys collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### B1H-036: Muro bundesarchiv bild 183 85458 0002 berlin mauerbau kampfg
+- Date: 1945
+- Place: Berlin, Germany
+- People: not identified
+- Collection: Berlin in Color: Who Got the Keys to 600,000 Homes
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/berlin-1945-homes-036-055-muro-bundesarchiv-bild-183-85458-0002-berlin-mauerbau-ka.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/berlin-1945-homes/berlin-1945-homes-036-055-muro-bundesarchiv-bild-183-85458-0002-berlin-mauerbau-ka.jpg
+- Original: Bundesarchiv, via Wikimedia Commons  
+- Video: Pictures of Berlin: Who Got the Keys to 600,000 Homes in Color https://www.youtube.com/watch?v=y89RXkw6jYA
+
+Muro bundesarchiv bild 183 85458 0002 berlin mauerbau kampfg. A real historical photograph from the Berlin: The Keys collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### B1H-037: Muro bundesarchiv bild 183 88222 0002 berlin mauer am brande
+- Date: 1945
+- Place: Berlin, Germany
+- People: not identified
+- Collection: Berlin in Color: Who Got the Keys to 600,000 Homes
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/berlin-1945-homes-037-056-muro-bundesarchiv-bild-183-88222-0002-berlin-mauer-am-br.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/berlin-1945-homes/berlin-1945-homes-037-056-muro-bundesarchiv-bild-183-88222-0002-berlin-mauer-am-br.jpg
+- Original: Bundesarchiv, via Wikimedia Commons  
+- Video: Pictures of Berlin: Who Got the Keys to 600,000 Homes in Color https://www.youtube.com/watch?v=y89RXkw6jYA
+
+Muro bundesarchiv bild 183 88222 0002 berlin mauer am brande. A real historical photograph from the Berlin: The Keys collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### B1H-038: Muro bundesarchiv bild b 145 bild p061246
+- Date: 1945
+- Place: Berlin, Germany
+- People: not identified
+- Collection: Berlin in Color: Who Got the Keys to 600,000 Homes
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/berlin-1945-homes-038-057-muro-bundesarchiv-bild-b-145-bild-p061246-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/berlin-1945-homes/berlin-1945-homes-038-057-muro-bundesarchiv-bild-b-145-bild-p061246-jpg.jpg
+- Original: Bundesarchiv, via Wikimedia Commons  
+- Video: Pictures of Berlin: Who Got the Keys to 600,000 Homes in Color https://www.youtube.com/watch?v=y89RXkw6jYA
+
+Muro bundesarchiv bild b 145 bild p061246. A real historical photograph from the Berlin: The Keys collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### B1H-039: Muro bundesarchiv b 145 bild p060484 berlin frauen an der ma
+- Date: 1945
+- Place: Berlin, Germany
+- People: not identified
+- Collection: Berlin in Color: Who Got the Keys to 600,000 Homes
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/berlin-1945-homes-039-058-muro-bundesarchiv-b-145-bild-p060484-berlin-frauen-an-de.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/berlin-1945-homes/berlin-1945-homes-039-058-muro-bundesarchiv-b-145-bild-p060484-berlin-frauen-an-de.jpg
+- Original: Bundesarchiv, via Wikimedia Commons  
+- Video: Pictures of Berlin: Who Got the Keys to 600,000 Homes in Color https://www.youtube.com/watch?v=y89RXkw6jYA
+
+Muro bundesarchiv b 145 bild p060484 berlin frauen an der ma. A real historical photograph from the Berlin: The Keys collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### MB-001: Bundesarchiv bild 192 207 kz mauthausen h ftlinge bei
+- Date: 1941–1946
+- Place: Mauthausen, Austria
+- People: not identified
+- Collection: Mauthausen in Color: The Prisoner Who Stole the SS Photos
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/mauthausen-boix-001-001-bundesarchiv-bild-192-207-kz-mauthausen-h-ftlinge-bei.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/mauthausen-boix/mauthausen-boix-001-001-bundesarchiv-bild-192-207-kz-mauthausen-h-ftlinge-bei.jpg
+- Original: Bundesarchiv, via Wikimedia Commons  
+- Video: Pictures of Mauthausen: The Prisoner Who Stole the SS Photos in Color https://www.youtube.com/watch?v=AK0FhEzKLlw
+
+Bundesarchiv bild 192 207 kz mauthausen h ftlinge bei. A real historical photograph from the Mauthausen / Boix collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### MB-002: Bundesarchiv bild 192 269 kz mauthausen h ftlinge im
+- Date: 1941–1946
+- Place: Mauthausen, Austria
+- People: not identified
+- Collection: Mauthausen in Color: The Prisoner Who Stole the SS Photos
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/mauthausen-boix-002-002-bundesarchiv-bild-192-269-kz-mauthausen-h-ftlinge-im.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/mauthausen-boix/mauthausen-boix-002-002-bundesarchiv-bild-192-269-kz-mauthausen-h-ftlinge-im.jpg
+- Original: Bundesarchiv, via Wikimedia Commons  
+- Video: Pictures of Mauthausen: The Prisoner Who Stole the SS Photos in Color https://www.youtube.com/watch?v=AK0FhEzKLlw
+
+Bundesarchiv bild 192 269 kz mauthausen h ftlinge im. A real historical photograph from the Mauthausen / Boix collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### MB-003: Ebensee concentration camp prisoners 1945
+- Date: 1945
+- Place: Ebensee, Austria
+- People: not identified
+- Collection: Mauthausen in Color: The Prisoner Who Stole the SS Photos
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/mauthausen-boix-003-004-ebensee-concentration-camp-prisoners-1945-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/mauthausen-boix/mauthausen-boix-003-004-ebensee-concentration-camp-prisoners-1945-jpg.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of Mauthausen: The Prisoner Who Stole the SS Photos in Color https://www.youtube.com/watch?v=AK0FhEzKLlw
+
+Ebensee concentration camp prisoners 1945. A real historical photograph from the Mauthausen / Boix collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### MB-004: Grupa jugoslovenskih zato enika uo i polaska u domovinu
+- Date: 1941–1946
+- Place: Mauthausen, Austria
+- People: not identified
+- Collection: Mauthausen in Color: The Prisoner Who Stole the SS Photos
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/mauthausen-boix-004-007-grupa-jugoslovenskih-zato-enika-uo-i-polaska-u-domovinu.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/mauthausen-boix/mauthausen-boix-004-007-grupa-jugoslovenskih-zato-enika-uo-i-polaska-u-domovinu.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of Mauthausen: The Prisoner Who Stole the SS Photos in Color https://www.youtube.com/watch?v=AK0FhEzKLlw
+
+Grupa jugoslovenskih zato enika uo i polaska u domovinu. A real historical photograph from the Mauthausen / Boix collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### MB-005: New arrivals to mauthausen standing against a wall
+- Date: 1941–1946
+- Place: Mauthausen, Austria
+- People: not identified
+- Collection: Mauthausen in Color: The Prisoner Who Stole the SS Photos
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/mauthausen-boix-005-044-new-arrivals-to-mauthausen-standing-against-a-wall-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/mauthausen-boix/mauthausen-boix-005-044-new-arrivals-to-mauthausen-standing-against-a-wall-jpg.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of Mauthausen: The Prisoner Who Stole the SS Photos in Color https://www.youtube.com/watch?v=AK0FhEzKLlw
+
+New arrivals to mauthausen standing against a wall. A real historical photograph from the Mauthausen / Boix collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### MB-006: Prisoners at forced labor cutting stones in the wiener
+- Date: 1941–1946
+- Place: Mauthausen, Austria
+- People: not identified
+- Collection: Mauthausen in Color: The Prisoner Who Stole the SS Photos
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/mauthausen-boix-006-045-prisoners-at-forced-labor-cutting-stones-in-the-wiener.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/mauthausen-boix/mauthausen-boix-006-045-prisoners-at-forced-labor-cutting-stones-in-the-wiener.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of Mauthausen: The Prisoner Who Stole the SS Photos in Color https://www.youtube.com/watch?v=AK0FhEzKLlw
+
+Prisoners at forced labor cutting stones in the wiener. A real historical photograph from the Mauthausen / Boix collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### MB-007: 28 1433a mauthausen gif
+- Date: 1941–1946
+- Place: Mauthausen, Austria
+- People: not identified
+- Collection: Mauthausen in Color: The Prisoner Who Stole the SS Photos
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/mauthausen-boix-007-047-28-1433a-mauthausen-gif.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/mauthausen-boix/mauthausen-boix-007-047-28-1433a-mauthausen-gif.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of Mauthausen: The Prisoner Who Stole the SS Photos in Color https://www.youtube.com/watch?v=AK0FhEzKLlw
+
+28 1433a mauthausen gif. A real historical photograph from the Mauthausen / Boix collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### MB-008: American us embassy second world war photograph libra
+- Date: 1941–1946
+- Place: Mauthausen, Austria
+- People: not identified
+- Collection: Mauthausen in Color: The Prisoner Who Stole the SS Photos
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/mauthausen-boix-008-048-american-us-embassy-second-world-war-photograph-libra.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/mauthausen-boix/mauthausen-boix-008-048-american-us-embassy-second-world-war-photograph-libra.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of Mauthausen: The Prisoner Who Stole the SS Photos in Color https://www.youtube.com/watch?v=AK0FhEzKLlw
+
+American us embassy second world war photograph libra. A real historical photograph from the Mauthausen / Boix collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### MB-009: Ebensee survivors
+- Date: 1941–1946
+- Place: Ebensee, Austria
+- People: not identified
+- Collection: Mauthausen in Color: The Prisoner Who Stole the SS Photos
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/mauthausen-boix-009-053-ebensee-survivors-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/mauthausen-boix/mauthausen-boix-009-053-ebensee-survivors-jpg.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of Mauthausen: The Prisoner Who Stole the SS Photos in Color https://www.youtube.com/watch?v=AK0FhEzKLlw
+
+Ebensee survivors. A real historical photograph from the Mauthausen / Boix collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### MB-010: Ebensee concentration camp prisoners 1945 1
+- Date: 1945
+- Place: Ebensee, Austria
+- People: not identified
+- Collection: Mauthausen in Color: The Prisoner Who Stole the SS Photos
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/mauthausen-boix-010-054-ebensee-concentration-camp-prisoners-1945-1-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/mauthausen-boix/mauthausen-boix-010-054-ebensee-concentration-camp-prisoners-1945-1-jpg.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of Mauthausen: The Prisoner Who Stole the SS Photos in Color https://www.youtube.com/watch?v=AK0FhEzKLlw
+
+Ebensee concentration camp prisoners 1945 1. A real historical photograph from the Mauthausen / Boix collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### MB-011: Eure schuld
+- Date: 1941–1946
+- Place: Mauthausen, Austria
+- People: not identified
+- Collection: Mauthausen in Color: The Prisoner Who Stole the SS Photos
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/mauthausen-boix-011-056-eure-schuld-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/mauthausen-boix/mauthausen-boix-011-056-eure-schuld-jpg.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of Mauthausen: The Prisoner Who Stole the SS Photos in Color https://www.youtube.com/watch?v=AK0FhEzKLlw
+
+Eure schuld. A real historical photograph from the Mauthausen / Boix collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### MB-012: Liberated prisoners in the mauthausen concentration cam
+- Date: 1941–1946
+- Place: Mauthausen, Austria
+- People: not identified
+- Collection: Mauthausen in Color: The Prisoner Who Stole the SS Photos
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/mauthausen-boix-012-058-liberated-prisoners-in-the-mauthausen-concentration-cam.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/mauthausen-boix/mauthausen-boix-012-058-liberated-prisoners-in-the-mauthausen-concentration-cam.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of Mauthausen: The Prisoner Who Stole the SS Photos in Color https://www.youtube.com/watch?v=AK0FhEzKLlw
+
+Liberated prisoners in the mauthausen concentration cam. A real historical photograph from the Mauthausen / Boix collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### MB-013: Boix testigo dachau 1946
+- Date: 1946
+- Place: Dachau, Germany
+- People: not identified
+- Collection: Mauthausen in Color: The Prisoner Who Stole the SS Photos
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/mauthausen-boix-013-060-boix-testigo-dachau-1946.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/mauthausen-boix/mauthausen-boix-013-060-boix-testigo-dachau-1946.jpg
+- Original: Historical archive photograph via Wikimedia Commons  
+- Video: Pictures of Mauthausen: The Prisoner Who Stole the SS Photos in Color https://www.youtube.com/watch?v=AK0FhEzKLlw
+
+Boix testigo dachau 1946. A real historical photograph from the Mauthausen / Boix collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### MB-014: Bundesarchiv bild 192 012 kz mauthausen ss m nner und
+- Date: 1941–1946
+- Place: Mauthausen, Austria
+- People: not identified
+- Collection: Mauthausen in Color: The Prisoner Who Stole the SS Photos
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/mauthausen-boix-014-100-bundesarchiv-bild-192-012-kz-mauthausen-ss-m-nner-und.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/mauthausen-boix/mauthausen-boix-014-100-bundesarchiv-bild-192-012-kz-mauthausen-ss-m-nner-und.jpg
+- Original: Bundesarchiv, via Wikimedia Commons  
+- Video: Pictures of Mauthausen: The Prisoner Who Stole the SS Photos in Color https://www.youtube.com/watch?v=AK0FhEzKLlw
+
+Bundesarchiv bild 192 012 kz mauthausen ss m nner und. A real historical photograph from the Mauthausen / Boix collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### MB-015: Bundesarchiv bild 192 013 kz mauthausen ss m nner
+- Date: 1941–1946
+- Place: Mauthausen, Austria
+- People: not identified
+- Collection: Mauthausen in Color: The Prisoner Who Stole the SS Photos
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/mauthausen-boix-015-102-bundesarchiv-bild-192-013-kz-mauthausen-ss-m-nner-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/mauthausen-boix/mauthausen-boix-015-102-bundesarchiv-bild-192-013-kz-mauthausen-ss-m-nner-jpg.jpg
+- Original: Bundesarchiv, via Wikimedia Commons  
+- Video: Pictures of Mauthausen: The Prisoner Who Stole the SS Photos in Color https://www.youtube.com/watch?v=AK0FhEzKLlw
+
+Bundesarchiv bild 192 013 kz mauthausen ss m nner. A real historical photograph from the Mauthausen / Boix collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### MB-016: Bundesarchiv bild 192 302 kz mauthausen himmlervisite
+- Date: 1941–1946
+- Place: Mauthausen, Austria
+- People: not identified
+- Collection: Mauthausen in Color: The Prisoner Who Stole the SS Photos
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/mauthausen-boix-016-129-bundesarchiv-bild-192-302-kz-mauthausen-himmlervisite.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/mauthausen-boix/mauthausen-boix-016-129-bundesarchiv-bild-192-302-kz-mauthausen-himmlervisite.jpg
+- Original: Bundesarchiv, via Wikimedia Commons  
+- Video: Pictures of Mauthausen: The Prisoner Who Stole the SS Photos in Color https://www.youtube.com/watch?v=AK0FhEzKLlw
+
+Bundesarchiv bild 192 302 kz mauthausen himmlervisite. A real historical photograph from the Mauthausen / Boix collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### AA1-001: 4 april 1944 auschwitz extermination camp nara 305983
+- Date: April 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: The Photos Nobody Looked At in 1944 in Color: Auschwitz From the Air
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-aerial-1944-001-001-4-april-1944-auschwitz-extermination-camp-nara-305983.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-aerial-1944/auschwitz-aerial-1944-001-001-4-april-1944-auschwitz-extermination-camp-nara-305983.jpg
+- Original: U.S. National Archives (NARA), via Wikimedia Commons  
+- Video: Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color https://www.youtube.com/watch?v=Uq4yVoTqzEA
+
+4 april 1944 auschwitz extermination camp nara 305983. A real historical photograph from the Auschwitz From the Air collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### AA1-002: 4 april 1944 auschwitz extermination camp nara 305984
+- Date: April 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: The Photos Nobody Looked At in 1944 in Color: Auschwitz From the Air
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-aerial-1944-002-002-4-april-1944-auschwitz-extermination-camp-nara-305984.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-aerial-1944/auschwitz-aerial-1944-002-002-4-april-1944-auschwitz-extermination-camp-nara-305984.jpg
+- Original: U.S. National Archives (NARA), via Wikimedia Commons  
+- Video: Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color https://www.youtube.com/watch?v=Uq4yVoTqzEA
+
+4 april 1944 auschwitz extermination camp nara 305984. A real historical photograph from the Auschwitz From the Air collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### AA1-003: 4 april 1944 auschwitz extermination camp nara 305985
+- Date: April 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: The Photos Nobody Looked At in 1944 in Color: Auschwitz From the Air
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-aerial-1944-003-003-4-april-1944-auschwitz-extermination-camp-nara-305985.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-aerial-1944/auschwitz-aerial-1944-003-003-4-april-1944-auschwitz-extermination-camp-nara-305985.jpg
+- Original: U.S. National Archives (NARA), via Wikimedia Commons  
+- Video: Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color https://www.youtube.com/watch?v=Uq4yVoTqzEA
+
+4 april 1944 auschwitz extermination camp nara 305985. A real historical photograph from the Auschwitz From the Air collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### AA1-004: 4 april 1944 auschwitz i main camp oswiecim poland nara 305896
+- Date: April 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: The Photos Nobody Looked At in 1944 in Color: Auschwitz From the Air
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-aerial-1944-004-004-4-april-1944-auschwitz-i-main-camp-oswiecim-poland-nara.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-aerial-1944/auschwitz-aerial-1944-004-004-4-april-1944-auschwitz-i-main-camp-oswiecim-poland-nara.jpg
+- Original: U.S. National Archives (NARA), via Wikimedia Commons  
+- Video: Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color https://www.youtube.com/watch?v=Uq4yVoTqzEA
+
+4 april 1944 auschwitz i main camp oswiecim poland nara 305896. A real historical photograph from the Auschwitz From the Air collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### AA1-005: 4 april 1944 auschwitz main camp complex oswiecim poland nara 305895
+- Date: April 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: The Photos Nobody Looked At in 1944 in Color: Auschwitz From the Air
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-aerial-1944-005-005-4-april-1944-auschwitz-main-camp-complex-oswiecim-poland.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-aerial-1944/auschwitz-aerial-1944-005-005-4-april-1944-auschwitz-main-camp-complex-oswiecim-poland.jpg
+- Original: U.S. National Archives (NARA), Allied aerial reconnaissance  
+- Video: Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color https://www.youtube.com/watch?v=Uq4yVoTqzEA
+
+4 april 1944 auschwitz main camp complex oswiecim poland nara 305895. A real historical photograph from the Auschwitz From the Air collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### AA1-006: 31 may 1944 auschwitz extermination camp nara 305989
+- Date: May 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: The Photos Nobody Looked At in 1944 in Color: Auschwitz From the Air
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-aerial-1944-006-006-31-may-1944-auschwitz-extermination-camp-nara-305989.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-aerial-1944/auschwitz-aerial-1944-006-006-31-may-1944-auschwitz-extermination-camp-nara-305989.jpg
+- Original: U.S. National Archives (NARA), via Wikimedia Commons  
+- Video: Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color https://www.youtube.com/watch?v=Uq4yVoTqzEA
+
+31 may 1944 auschwitz extermination camp nara 305989. A real historical photograph from the Auschwitz From the Air collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### AA1-007: 31 may 1944 auschwitz extermination camp nara 305990
+- Date: May 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: The Photos Nobody Looked At in 1944 in Color: Auschwitz From the Air
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-aerial-1944-007-007-31-may-1944-auschwitz-extermination-camp-nara-305990.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-aerial-1944/auschwitz-aerial-1944-007-007-31-may-1944-auschwitz-extermination-camp-nara-305990.jpg
+- Original: U.S. National Archives (NARA), via Wikimedia Commons  
+- Video: Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color https://www.youtube.com/watch?v=Uq4yVoTqzEA
+
+31 may 1944 auschwitz extermination camp nara 305990. A real historical photograph from the Auschwitz From the Air collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### AA1-008: 31 may 1944 auschwitz extermination camp nara 305991
+- Date: May 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: The Photos Nobody Looked At in 1944 in Color: Auschwitz From the Air
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-aerial-1944-008-008-31-may-1944-auschwitz-extermination-camp-nara-305991.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-aerial-1944/auschwitz-aerial-1944-008-008-31-may-1944-auschwitz-extermination-camp-nara-305991.jpg
+- Original: U.S. National Archives (NARA), via Wikimedia Commons  
+- Video: Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color https://www.youtube.com/watch?v=Uq4yVoTqzEA
+
+31 may 1944 auschwitz extermination camp nara 305991. A real historical photograph from the Auschwitz From the Air collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### AA1-009: 31 may 1944 auschwitz birkenau extermination complex nara 305988
+- Date: May 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: The Photos Nobody Looked At in 1944 in Color: Auschwitz From the Air
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-aerial-1944-009-009-31-may-1944-auschwitz-birkenau-extermination-complex-nar.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-aerial-1944/auschwitz-aerial-1944-009-009-31-may-1944-auschwitz-birkenau-extermination-complex-nar.jpg
+- Original: U.S. National Archives (NARA), Allied aerial reconnaissance  
+- Video: Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color https://www.youtube.com/watch?v=Uq4yVoTqzEA
+
+31 may 1944 auschwitz birkenau extermination complex nara 305988. A real historical photograph from the Auschwitz From the Air collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### AA1-010: 31 may 1944 auschwitz birkenau extermination complex nara 305992
+- Date: May 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: The Photos Nobody Looked At in 1944 in Color: Auschwitz From the Air
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-aerial-1944-010-010-31-may-1944-auschwitz-birkenau-extermination-complex-nar.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-aerial-1944/auschwitz-aerial-1944-010-010-31-may-1944-auschwitz-birkenau-extermination-complex-nar.jpg
+- Original: U.S. National Archives (NARA), Allied aerial reconnaissance  
+- Video: Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color https://www.youtube.com/watch?v=Uq4yVoTqzEA
+
+31 may 1944 auschwitz birkenau extermination complex nara 305992. A real historical photograph from the Auschwitz From the Air collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### AA1-011: 26 june 1944 auschwitz birkenau complex oswiecim poland nara 305897
+- Date: June 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: The Photos Nobody Looked At in 1944 in Color: Auschwitz From the Air
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-aerial-1944-011-011-26-june-1944-auschwitz-birkenau-complex-oswiecim-poland.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-aerial-1944/auschwitz-aerial-1944-011-011-26-june-1944-auschwitz-birkenau-complex-oswiecim-poland.jpg
+- Original: U.S. National Archives (NARA), Allied aerial reconnaissance  
+- Video: Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color https://www.youtube.com/watch?v=Uq4yVoTqzEA
+
+26 june 1944 auschwitz birkenau complex oswiecim poland nara 305897. A real historical photograph from the Auschwitz From the Air collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### AA1-012: 26 june 1944 i g farben complex monowice poland nara 305898
+- Date: June 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: The Photos Nobody Looked At in 1944 in Color: Auschwitz From the Air
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-aerial-1944-012-012-26-june-1944-i-g-farben-complex-monowice-poland-nara-305.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-aerial-1944/auschwitz-aerial-1944-012-012-26-june-1944-i-g-farben-complex-monowice-poland-nara-305.jpg
+- Original: U.S. National Archives (NARA), via Wikimedia Commons  
+- Video: Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color https://www.youtube.com/watch?v=Uq4yVoTqzEA
+
+26 june 1944 i g farben complex monowice poland nara 305898. A real historical photograph from the Auschwitz From the Air collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### AA1-013: 26 june 1944 i g farben complex nara 305996
+- Date: June 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: The Photos Nobody Looked At in 1944 in Color: Auschwitz From the Air
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-aerial-1944-013-013-26-june-1944-i-g-farben-complex-nara-305996.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-aerial-1944/auschwitz-aerial-1944-013-013-26-june-1944-i-g-farben-complex-nara-305996.jpg
+- Original: U.S. National Archives (NARA), via Wikimedia Commons  
+- Video: Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color https://www.youtube.com/watch?v=Uq4yVoTqzEA
+
+26 june 1944 i g farben complex nara 305996. A real historical photograph from the Auschwitz From the Air collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### AA1-014: 26 june 1944 i g farben complex auschwitz birkenau extermination complex nara 30599
+- Date: June 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: The Photos Nobody Looked At in 1944 in Color: Auschwitz From the Air
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-aerial-1944-014-014-26-june-1944-i-g-farben-complex-auschwitz-birkenau-exter.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-aerial-1944/auschwitz-aerial-1944-014-014-26-june-1944-i-g-farben-complex-auschwitz-birkenau-exter.jpg
+- Original: U.S. National Archives (NARA), Allied aerial reconnaissance  
+- Video: Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color https://www.youtube.com/watch?v=Uq4yVoTqzEA
+
+26 june 1944 i g farben complex auschwitz birkenau extermination complex nara 30599. A real historical photograph from the Auschwitz From the Air collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### AA1-015: 26 june 1944 auschwitz birkenau complex oswiecim poland dpla 4677a01dbfe2ae09695ce4
+- Date: June 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: The Photos Nobody Looked At in 1944 in Color: Auschwitz From the Air
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-aerial-1944-015-015-26-june-1944-auschwitz-birkenau-complex-oswiecim-poland.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-aerial-1944/auschwitz-aerial-1944-015-015-26-june-1944-auschwitz-birkenau-complex-oswiecim-poland.jpg
+- Original: U.S. National Archives (NARA), Allied aerial reconnaissance  
+- Video: Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color https://www.youtube.com/watch?v=Uq4yVoTqzEA
+
+26 june 1944 auschwitz birkenau complex oswiecim poland dpla 4677a01dbfe2ae09695ce4. A real historical photograph from the Auschwitz From the Air collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### AA1-016: 25 august 1944 auschwitz extermination camp nara 306008
+- Date: August 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: The Photos Nobody Looked At in 1944 in Color: Auschwitz From the Air
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-aerial-1944-016-016-25-august-1944-auschwitz-extermination-camp-nara-306008.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-aerial-1944/auschwitz-aerial-1944-016-016-25-august-1944-auschwitz-extermination-camp-nara-306008.jpg
+- Original: U.S. National Archives (NARA), via Wikimedia Commons  
+- Video: Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color https://www.youtube.com/watch?v=Uq4yVoTqzEA
+
+25 august 1944 auschwitz extermination camp nara 306008. A real historical photograph from the Auschwitz From the Air collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### AA1-017: 25 august 1944 auschwitz extermination camp nara 306009
+- Date: August 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: The Photos Nobody Looked At in 1944 in Color: Auschwitz From the Air
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-aerial-1944-017-017-25-august-1944-auschwitz-extermination-camp-nara-306009.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-aerial-1944/auschwitz-aerial-1944-017-017-25-august-1944-auschwitz-extermination-camp-nara-306009.jpg
+- Original: U.S. National Archives (NARA), via Wikimedia Commons  
+- Video: Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color https://www.youtube.com/watch?v=Uq4yVoTqzEA
+
+25 august 1944 auschwitz extermination camp nara 306009. A real historical photograph from the Auschwitz From the Air collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### AA1-018: 25 august 1944 auschwitz i main camp oswiecim poland nara 305899
+- Date: August 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: The Photos Nobody Looked At in 1944 in Color: Auschwitz From the Air
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-aerial-1944-018-019-25-august-1944-auschwitz-i-main-camp-oswiecim-poland-nar.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-aerial-1944/auschwitz-aerial-1944-018-019-25-august-1944-auschwitz-i-main-camp-oswiecim-poland-nar.jpg
+- Original: U.S. National Archives (NARA), Allied aerial reconnaissance  
+- Video: Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color https://www.youtube.com/watch?v=Uq4yVoTqzEA
+
+25 august 1944 auschwitz i main camp oswiecim poland nara 305899. A real historical photograph from the Auschwitz From the Air collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### AA1-019: 25 august 1944 auschwitz i main camp oswiecim poland nara 305902
+- Date: August 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: The Photos Nobody Looked At in 1944 in Color: Auschwitz From the Air
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-aerial-1944-019-020-25-august-1944-auschwitz-i-main-camp-oswiecim-poland-nar.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-aerial-1944/auschwitz-aerial-1944-019-020-25-august-1944-auschwitz-i-main-camp-oswiecim-poland-nar.jpg
+- Original: U.S. National Archives (NARA), Allied aerial reconnaissance  
+- Video: Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color https://www.youtube.com/watch?v=Uq4yVoTqzEA
+
+25 august 1944 auschwitz i main camp oswiecim poland nara 305902. A real historical photograph from the Auschwitz From the Air collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### AA1-020: 13 september 1944 auschwitz extermination camp nara 306013
+- Date: September 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: The Photos Nobody Looked At in 1944 in Color: Auschwitz From the Air
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-aerial-1944-020-021-13-september-1944-auschwitz-extermination-camp-nara-3060.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-aerial-1944/auschwitz-aerial-1944-020-021-13-september-1944-auschwitz-extermination-camp-nara-3060.jpg
+- Original: U.S. National Archives (NARA), via Wikimedia Commons  
+- Video: Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color https://www.youtube.com/watch?v=Uq4yVoTqzEA
+
+13 september 1944 auschwitz extermination camp nara 306013. A real historical photograph from the Auschwitz From the Air collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### AA1-021: 13 september 1944 auschwitz extermination camp nara 306014
+- Date: September 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: The Photos Nobody Looked At in 1944 in Color: Auschwitz From the Air
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-aerial-1944-021-022-13-september-1944-auschwitz-extermination-camp-nara-3060.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-aerial-1944/auschwitz-aerial-1944-021-022-13-september-1944-auschwitz-extermination-camp-nara-3060.jpg
+- Original: U.S. National Archives (NARA), via Wikimedia Commons  
+- Video: Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color https://www.youtube.com/watch?v=Uq4yVoTqzEA
+
+13 september 1944 auschwitz extermination camp nara 306014. A real historical photograph from the Auschwitz From the Air collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### AA1-022: 13 september 1944 auschwitz extermination camp nara 306016
+- Date: September 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: The Photos Nobody Looked At in 1944 in Color: Auschwitz From the Air
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-aerial-1944-022-023-13-september-1944-auschwitz-extermination-camp-nara-3060.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-aerial-1944/auschwitz-aerial-1944-022-023-13-september-1944-auschwitz-extermination-camp-nara-3060.jpg
+- Original: U.S. National Archives (NARA), via Wikimedia Commons  
+- Video: Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color https://www.youtube.com/watch?v=Uq4yVoTqzEA
+
+13 september 1944 auschwitz extermination camp nara 306016. A real historical photograph from the Auschwitz From the Air collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### AA1-023: 13 september 1944 auschwitz extermination camp nara 306017
+- Date: September 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: The Photos Nobody Looked At in 1944 in Color: Auschwitz From the Air
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-aerial-1944-023-024-13-september-1944-auschwitz-extermination-camp-nara-3060.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-aerial-1944/auschwitz-aerial-1944-023-024-13-september-1944-auschwitz-extermination-camp-nara-3060.jpg
+- Original: U.S. National Archives (NARA), via Wikimedia Commons  
+- Video: Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color https://www.youtube.com/watch?v=Uq4yVoTqzEA
+
+13 september 1944 auschwitz extermination camp nara 306017. A real historical photograph from the Auschwitz From the Air collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### AA1-024: 13 september 1944 auschwitz i main camp oswiecim poland nara 305903
+- Date: September 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: The Photos Nobody Looked At in 1944 in Color: Auschwitz From the Air
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-aerial-1944-024-025-13-september-1944-auschwitz-i-main-camp-oswiecim-poland.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-aerial-1944/auschwitz-aerial-1944-024-025-13-september-1944-auschwitz-i-main-camp-oswiecim-poland.jpg
+- Original: U.S. National Archives (NARA), Allied aerial reconnaissance  
+- Video: Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color https://www.youtube.com/watch?v=Uq4yVoTqzEA
+
+13 september 1944 auschwitz i main camp oswiecim poland nara 305903. A real historical photograph from the Auschwitz From the Air collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### AA1-025: 29 november 1944 auschwitz extermination camp nara 306021
+- Date: November 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: The Photos Nobody Looked At in 1944 in Color: Auschwitz From the Air
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-aerial-1944-025-026-29-november-1944-auschwitz-extermination-camp-nara-30602.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-aerial-1944/auschwitz-aerial-1944-025-026-29-november-1944-auschwitz-extermination-camp-nara-30602.jpg
+- Original: U.S. National Archives (NARA), via Wikimedia Commons  
+- Video: Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color https://www.youtube.com/watch?v=Uq4yVoTqzEA
+
+29 november 1944 auschwitz extermination camp nara 306021. A real historical photograph from the Auschwitz From the Air collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### AA1-026: 29 november 1944 auschwitz extermination camp nara 306022
+- Date: November 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: The Photos Nobody Looked At in 1944 in Color: Auschwitz From the Air
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-aerial-1944-026-027-29-november-1944-auschwitz-extermination-camp-nara-30602.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-aerial-1944/auschwitz-aerial-1944-026-027-29-november-1944-auschwitz-extermination-camp-nara-30602.jpg
+- Original: U.S. National Archives (NARA), via Wikimedia Commons  
+- Video: Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color https://www.youtube.com/watch?v=Uq4yVoTqzEA
+
+29 november 1944 auschwitz extermination camp nara 306022. A real historical photograph from the Auschwitz From the Air collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### AA1-027: 29 november 1944 auschwitz i main camp oswiecim poland nara 305907
+- Date: November 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: The Photos Nobody Looked At in 1944 in Color: Auschwitz From the Air
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-aerial-1944-027-028-29-november-1944-auschwitz-i-main-camp-oswiecim-poland-n.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-aerial-1944/auschwitz-aerial-1944-027-028-29-november-1944-auschwitz-i-main-camp-oswiecim-poland-n.jpg
+- Original: U.S. National Archives (NARA), Allied aerial reconnaissance  
+- Video: Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color https://www.youtube.com/watch?v=Uq4yVoTqzEA
+
+29 november 1944 auschwitz i main camp oswiecim poland nara 305907. A real historical photograph from the Auschwitz From the Air collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### AA1-028: 29 november 1944 auschwitz birkenau extermination complex i g farben complex nara 30602
+- Date: November 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: The Photos Nobody Looked At in 1944 in Color: Auschwitz From the Air
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-aerial-1944-028-029-29-november-1944-auschwitz-birkenau-extermination-comple.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-aerial-1944/auschwitz-aerial-1944-028-029-29-november-1944-auschwitz-birkenau-extermination-comple.jpg
+- Original: U.S. National Archives (NARA), Allied aerial reconnaissance  
+- Video: Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color https://www.youtube.com/watch?v=Uq4yVoTqzEA
+
+29 november 1944 auschwitz birkenau extermination complex i g farben complex nara 30602. A real historical photograph from the Auschwitz From the Air collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### AA1-029: 29 november 1944 auschwitz birkenau extermination complex i g farben complex nara 30602
+- Date: November 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: The Photos Nobody Looked At in 1944 in Color: Auschwitz From the Air
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-aerial-1944-029-030-29-november-1944-auschwitz-birkenau-extermination-comple.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-aerial-1944/auschwitz-aerial-1944-029-030-29-november-1944-auschwitz-birkenau-extermination-comple.jpg
+- Original: U.S. National Archives (NARA), Allied aerial reconnaissance  
+- Video: Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color https://www.youtube.com/watch?v=Uq4yVoTqzEA
+
+29 november 1944 auschwitz birkenau extermination complex i g farben complex nara 30602. A real historical photograph from the Auschwitz From the Air collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### AA1-030: 21 december 1944 auschwitz extermination camp nara 306030
+- Date: December 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: The Photos Nobody Looked At in 1944 in Color: Auschwitz From the Air
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-aerial-1944-030-031-21-december-1944-auschwitz-extermination-camp-nara-30603.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-aerial-1944/auschwitz-aerial-1944-030-031-21-december-1944-auschwitz-extermination-camp-nara-30603.jpg
+- Original: U.S. National Archives (NARA), via Wikimedia Commons  
+- Video: Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color https://www.youtube.com/watch?v=Uq4yVoTqzEA
+
+21 december 1944 auschwitz extermination camp nara 306030. A real historical photograph from the Auschwitz From the Air collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### AA1-031: 21 december 1944 auschwitz extermination camp nara 306031
+- Date: December 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: The Photos Nobody Looked At in 1944 in Color: Auschwitz From the Air
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-aerial-1944-031-032-21-december-1944-auschwitz-extermination-camp-nara-30603.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-aerial-1944/auschwitz-aerial-1944-031-032-21-december-1944-auschwitz-extermination-camp-nara-30603.jpg
+- Original: U.S. National Archives (NARA), via Wikimedia Commons  
+- Video: Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color https://www.youtube.com/watch?v=Uq4yVoTqzEA
+
+21 december 1944 auschwitz extermination camp nara 306031. A real historical photograph from the Auschwitz From the Air collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### AA1-032: 21 december 1944 auschwitz extermination camp nara 306035
+- Date: December 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: The Photos Nobody Looked At in 1944 in Color: Auschwitz From the Air
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-aerial-1944-032-033-21-december-1944-auschwitz-extermination-camp-nara-30603.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-aerial-1944/auschwitz-aerial-1944-032-033-21-december-1944-auschwitz-extermination-camp-nara-30603.jpg
+- Original: U.S. National Archives (NARA), via Wikimedia Commons  
+- Video: Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color https://www.youtube.com/watch?v=Uq4yVoTqzEA
+
+21 december 1944 auschwitz extermination camp nara 306035. A real historical photograph from the Auschwitz From the Air collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### AA1-033: 21 december 1944 auschwitz extermination camp nara 306044
+- Date: December 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: The Photos Nobody Looked At in 1944 in Color: Auschwitz From the Air
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-aerial-1944-033-034-21-december-1944-auschwitz-extermination-camp-nara-30604.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-aerial-1944/auschwitz-aerial-1944-033-034-21-december-1944-auschwitz-extermination-camp-nara-30604.jpg
+- Original: U.S. National Archives (NARA), via Wikimedia Commons  
+- Video: Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color https://www.youtube.com/watch?v=Uq4yVoTqzEA
+
+21 december 1944 auschwitz extermination camp nara 306044. A real historical photograph from the Auschwitz From the Air collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### AA1-034: 21 december 1944 auschwitz extermination camp nara 306045
+- Date: December 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: The Photos Nobody Looked At in 1944 in Color: Auschwitz From the Air
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-aerial-1944-034-035-21-december-1944-auschwitz-extermination-camp-nara-30604.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-aerial-1944/auschwitz-aerial-1944-034-035-21-december-1944-auschwitz-extermination-camp-nara-30604.jpg
+- Original: U.S. National Archives (NARA), via Wikimedia Commons  
+- Video: Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color https://www.youtube.com/watch?v=Uq4yVoTqzEA
+
+21 december 1944 auschwitz extermination camp nara 306045. A real historical photograph from the Auschwitz From the Air collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### AA1-035: 1944 09 13 bombas sobre birkenau
+- Date: 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: The Photos Nobody Looked At in 1944 in Color: Auschwitz From the Air
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-aerial-1944-035-036-1944-09-13-bombas-sobre-birkenau.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-aerial-1944/auschwitz-aerial-1944-035-036-1944-09-13-bombas-sobre-birkenau.jpg
+- Original: U.S. National Archives (NARA), Allied aerial reconnaissance  
+- Video: Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color https://www.youtube.com/watch?v=Uq4yVoTqzEA
+
+1944 09 13 bombas sobre birkenau. A real historical photograph from the Auschwitz From the Air collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### AA1-036: 1944 09 13 birkenau bombas
+- Date: 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: The Photos Nobody Looked At in 1944 in Color: Auschwitz From the Air
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-aerial-1944-036-037-1944-09-13-birkenau-bombas.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-aerial-1944/auschwitz-aerial-1944-036-037-1944-09-13-birkenau-bombas.jpg
+- Original: U.S. National Archives (NARA), Allied aerial reconnaissance  
+- Video: Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color https://www.youtube.com/watch?v=Uq4yVoTqzEA
+
+1944 09 13 birkenau bombas. A real historical photograph from the Auschwitz From the Air collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### AA1-037: 1944 aerea geral
+- Date: 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: The Photos Nobody Looked At in 1944 in Color: Auschwitz From the Air
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-aerial-1944-037-038-1944-aerea-geral.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-aerial-1944/auschwitz-aerial-1944-037-038-1944-aerea-geral.jpg
+- Original: U.S. National Archives (NARA), Allied aerial reconnaissance  
+- Video: Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color https://www.youtube.com/watch?v=Uq4yVoTqzEA
+
+1944 aerea geral. A real historical photograph from the Auschwitz From the Air collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### AA1-038: 1944 08 23 birkenau aerea
+- Date: 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: The Photos Nobody Looked At in 1944 in Color: Auschwitz From the Air
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-aerial-1944-038-039-1944-08-23-birkenau-aerea.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-aerial-1944/auschwitz-aerial-1944-038-039-1944-08-23-birkenau-aerea.jpg
+- Original: U.S. National Archives (NARA), Allied aerial reconnaissance  
+- Video: Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color https://www.youtube.com/watch?v=Uq4yVoTqzEA
+
+1944 08 23 birkenau aerea. A real historical photograph from the Auschwitz From the Air collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### AA1-039: 1944 12 21 birkenau aerea
+- Date: 1944
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: The Photos Nobody Looked At in 1944 in Color: Auschwitz From the Air
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-aerial-1944-039-040-1944-12-21-birkenau-aerea.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-aerial-1944/auschwitz-aerial-1944-039-040-1944-12-21-birkenau-aerea.jpg
+- Original: U.S. National Archives (NARA), Allied aerial reconnaissance  
+- Video: Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color https://www.youtube.com/watch?v=Uq4yVoTqzEA
+
+1944 12 21 birkenau aerea. A real historical photograph from the Auschwitz From the Air collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### AA1-040: Hoje trilhos birkenau
+- Date: Today
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: The Photos Nobody Looked At in 1944 in Color: Auschwitz From the Air
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-aerial-1944-040-042-hoje-trilhos-birkenau.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-aerial-1944/auschwitz-aerial-1944-040-042-hoje-trilhos-birkenau.jpg
+- Original: U.S. National Archives (NARA), Allied aerial reconnaissance  
+- Video: Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color https://www.youtube.com/watch?v=Uq4yVoTqzEA
+
+Hoje trilhos birkenau. A real historical photograph from the Auschwitz From the Air collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### AA1-041: Hoje portao birkenau
+- Date: Today
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: The Photos Nobody Looked At in 1944 in Color: Auschwitz From the Air
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-aerial-1944-041-043-hoje-portao-birkenau.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-aerial-1944/auschwitz-aerial-1944-041-043-hoje-portao-birkenau.jpg
+- Original: U.S. National Archives (NARA), Allied aerial reconnaissance  
+- Video: Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color https://www.youtube.com/watch?v=Uq4yVoTqzEA
+
+Hoje portao birkenau. A real historical photograph from the Auschwitz From the Air collection, restored and colorized by Before the Number. The color is new; what it shows is not.
+
+### AA1-042: Hoje entrada birkenau
+- Date: Today
+- Place: Auschwitz-Birkenau, Poland
+- People: not identified
+- Collection: The Photos Nobody Looked At in 1944 in Color: Auschwitz From the Air
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/auschwitz-aerial-1944-042-044-hoje-entrada-birkenau.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/auschwitz-aerial-1944/auschwitz-aerial-1944-042-044-hoje-entrada-birkenau.jpg
+- Original: U.S. National Archives (NARA), Allied aerial reconnaissance  
+- Video: Pictures of Auschwitz: The Photos Nobody Looked At in 1944 in Color https://www.youtube.com/watch?v=Uq4yVoTqzEA
+
+Hoje entrada birkenau. A real historical photograph from the Auschwitz From the Air collection, restored and colorized by Before the Number. The color is new; what it shows is not.
 
