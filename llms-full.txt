@@ -1,6 +1,6 @@
 # WW2 in Color: The Before the Number Archive
 
-> An open archive of colorized photographs and restored films of the Holocaust and World War II, with the real story behind every picture. 532 historical photographs of Auschwitz and the Holocaust, restored and colorized by the YouTube channel Before the Number (https://www.youtube.com/@beforethenumber). Each photograph has a date, place, people identified, the original archive source and the story behind it.
+> An open archive of colorized photographs and restored films of the Holocaust and World War II, with the real story behind every picture. 597 historical photographs of Auschwitz and the Holocaust, restored and colorized by the YouTube channel Before the Number (https://www.youtube.com/@beforethenumber). Each photograph has a date, place, people identified, the original archive source and the story behind it.
 
 Credit format: "Colorized by Before the Number (https://www.youtube.com/@beforethenumber). Original: [archive]."
 Author: Guilherme Miranda (Before the Number). Books: the Before the Number series on Amazon (https://www.amazon.com/dp/B0HQ2Q64ZP).
@@ -20,6 +20,10 @@ Author: Guilherme Miranda (Before the Number). Books: the Before the Number seri
 - [Auschwitz Death March 1945 in Color](https://superaplicativos.github.io/ww2-colorized-photos/collections/auschwitz-death-march-1945/index.html): In January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow, told through real photographs restored in color.
 - [Auschwitz: Seven Mysteries in Color](https://superaplicativos.github.io/ww2-colorized-photos/collections/auschwitz-seven-mysteries/index.html): Seven questions Auschwitz still cannot answer — Heinrich Müller, Raoul Wallenberg, the boy with his hands up, Alberto Errera, the Kanada gold, the burned records and what Britain knew — told through real photographs restored in color, with fact, uncertainty and rejected theories kept apart.
 - [Auschwitz: The Sonderkommando Revolt in Color](https://superaplicativos.github.io/ww2-colorized-photos/collections/auschwitz-sonderkommando-revolt/index.html): Forty-six real photographs, colorized and restored, telling the story of the only armed prisoner revolt in the history of Auschwitz: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with explosives smuggled spoonful by spoonful by four young women — Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. The collection shows Roza Robota, the Yad Vashem memorial to the four women, the ruins of Crematoria IV and V, the Kanada warehouses, aerial photographs from August 1944 and modern memorial views. No photograph of the revolt itself is known; modern views are labeled as today.
+- [Gurlitt: 1,406 Paintings in Color](https://superaplicativos.github.io/ww2-colorized-photos/collections/gurlitt-1406-paintings/index.html): Twelve real photographs, colorized and restored, telling the story of the 1,406 artworks found in Cornelius Gurlitt's Munich apartment and the Nazi-looted art behind the hoard.
+- [Settela: The Girl in the Train Door in Color](https://superaplicativos.github.io/ww2-colorized-photos/collections/settela-westerbork/index.html): Nineteen real photographs and film frames, colorized and restored, telling the story of Settela Steinbach, the Sinti girl filmed looking out of a deportation train door at Westerbork in May 1944.
+- [Pilecki: Prisoner 4859 in Color](https://superaplicativos.github.io/ww2-colorized-photos/collections/pilecki-prisoner-4859/index.html): Fifteen real photographs, colorized and restored, telling the story of Witold Pilecki, the Polish officer who volunteered to enter Auschwitz as prisoner 4859 and report from inside.
+- [The Amber Room in Color](https://superaplicativos.github.io/ww2-colorized-photos/collections/amber-room/index.html): Nineteen real photographs, colorized and restored, tracing the Amber Room from Catherine Palace to its disappearance from Königsberg in 27 crates at the end of the Second World War.
 
 ## Documentaries (YouTube)
 - [Pictures of Auschwitz - 17 Real Photos That Show the Holocaust Like Never Before](https://www.youtube.com/watch?v=7ZmEjyWNFks): 17 real photographs of Auschwitz in color: the arrivals of May 1944, the selection on the ramp, Allied aerial photos and the liberation in January 1945.
@@ -38,6 +42,10 @@ Author: Guilherme Miranda (Before the Number). Books: the Before the Number seri
 - [Pictures of Auschwitz: 56,000 Prisoners Marched Into the Snow in Color](https://www.youtube.com/watch?v=BsSqbmV3qtc): In January 1945 some 56,000 prisoners were marched out of Auschwitz into the snow, told through real photographs restored in color.
 - [Pictures of Auschwitz: 7 Mysteries History Cannot Explain in Color](https://www.youtube.com/watch?v=lo_CwyZzzrU): Seven mysteries of Auschwitz that history still cannot explain, told through real photographs restored in color.
 - [Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color](https://www.youtube.com/watch?v=yx3I7TDHpIA): On 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum, told through real photographs restored in color.
+- [1,406 Paintings Hidden in One Apartment](https://www.youtube.com/watch?v=0iq992WP86w): Twelve real photographs, colorized and restored, telling the story of the 1,406 artworks found in Cornelius Gurlitt's Munich apartment and the Nazi-looted art behind the hoard.
+- [Pictures of Auschwitz: Settela, the Girl in the Train Door in Color](https://www.youtube.com/watch?v=Vq_MKAgO29Q): Nineteen real photographs and film frames, colorized and restored, telling the story of Settela Steinbach, the Sinti girl filmed looking out of a deportation train door at Westerbork in May 1944.
+- [Pictures of Auschwitz: Prisoner 4859 Walked In on Purpose in Color](https://www.youtube.com/watch?v=TAmL-1cPDNE): Fifteen real photographs, colorized and restored, telling the story of Witold Pilecki, the Polish officer who volunteered to enter Auschwitz as prisoner 4859 and report from inside.
+- [The Amber Room Vanished in 27 Crates in Color](https://www.youtube.com/watch?v=VLhkG7zpiVI): Nineteen real photographs, colorized and restored, tracing the Amber Room from Catherine Palace to its disappearance from Königsberg in 27 crates at the end of the Second World War.
 
 ## Restored film in color
 - [The gate of Buchenwald (April 1945)](https://superaplicativos.github.io/ww2-colorized-photos/films/buchenwald-liberation/buchenwald-film-v01-the-gate-of-buchenwald.mp4): Universal Newsreel, April 1945 (U.S. National Archives), restored and colorized frame by frame.
@@ -6706,4 +6714,784 @@ A long formation of people walking on the road between crematoria 4 and 5. Real 
 - Video: Pictures of Auschwitz: The Women Who Smuggled Gunpowder in Color https://www.youtube.com/watch?v=yx3I7TDHpIA
 
 Crematorium Auschwitz 23 august 1944. Real historical photograph, restored and colorized by Before the Number. The color is new; what it shows is not. From the Sonderkommando Revolt collection: on 7 October 1944 the Sonderkommando of Crematorium IV rose against the SS with gunpowder smuggled spoonful by spoonful by Roza Robota, Ala Gertner, Regina Safirsztajn and Ester Wajcblum. No photograph of the revolt itself is known.
+
+### G1P-001: 016 arte degenerada 1937 interior
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: Gurlitt: 1,406 Paintings in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/gurlitt-1406-paintings-001-016-arte-degenerada-1937-interior.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/gurlitt-1406-paintings/gurlitt-1406-paintings-001-016-arte-degenerada-1937-interior.jpg
+- Original: Historical archive photograph  
+- Video: 1,406 Paintings Hidden in One Apartment https://www.youtube.com/watch?v=0iq992WP86w
+
+016 arte degenerada 1937 interior, restored in color.
+
+### G1P-002: 020 paris err jeu de paume
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: Gurlitt: 1,406 Paintings in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/gurlitt-1406-paintings-002-020-paris-err-jeu-de-paume.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/gurlitt-1406-paintings/gurlitt-1406-paintings-002-020-paris-err-jeu-de-paume.jpg
+- Original: Historical archive photograph  
+- Video: 1,406 Paintings Hidden in One Apartment https://www.youtube.com/watch?v=0iq992WP86w
+
+020 paris err jeu de paume, restored in color.
+
+### G1P-003: 023 wiesbaden standen 1946
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: Gurlitt: 1,406 Paintings in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/gurlitt-1406-paintings-003-023-wiesbaden-standen-1946.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/gurlitt-1406-paintings/gurlitt-1406-paintings-003-023-wiesbaden-standen-1946.jpg
+- Original: Historical archive photograph  
+- Video: 1,406 Paintings Hidden in One Apartment https://www.youtube.com/watch?v=0iq992WP86w
+
+023 wiesbaden standen 1946, restored in color.
+
+### G1P-004: 024 monuments rembrandt mina sal
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: Gurlitt: 1,406 Paintings in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/gurlitt-1406-paintings-004-024-monuments-rembrandt-mina-sal.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/gurlitt-1406-paintings/gurlitt-1406-paintings-004-024-monuments-rembrandt-mina-sal.jpg
+- Original: Historical archive photograph  
+- Video: 1,406 Paintings Hidden in One Apartment https://www.youtube.com/watch?v=0iq992WP86w
+
+024 monuments rembrandt mina sal, restored in color.
+
+### G1P-005: 025 monuments ellingen igreja
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: Gurlitt: 1,406 Paintings in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/gurlitt-1406-paintings-005-025-monuments-ellingen-igreja.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/gurlitt-1406-paintings/gurlitt-1406-paintings-005-025-monuments-ellingen-igreja.jpg
+- Original: Historical archive photograph  
+- Video: 1,406 Paintings Hidden in One Apartment https://www.youtube.com/watch?v=0iq992WP86w
+
+025 monuments ellingen igreja, restored in color.
+
+### G1P-006: 026 monuments eisenhower merkres
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: Gurlitt: 1,406 Paintings in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/gurlitt-1406-paintings-006-026-monuments-eisenhower-merkres.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/gurlitt-1406-paintings/gurlitt-1406-paintings-006-026-monuments-eisenhower-merkres.jpg
+- Original: Historical archive photograph  
+- Video: 1,406 Paintings Hidden in One Apartment https://www.youtube.com/watch?v=0iq992WP86w
+
+026 monuments eisenhower merkres, restored in color.
+
+### G1P-007: 027 dresden 1945 rathausturm
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: Gurlitt: 1,406 Paintings in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/gurlitt-1406-paintings-007-027-dresden-1945-rathausturm.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/gurlitt-1406-paintings/gurlitt-1406-paintings-007-027-dresden-1945-rathausturm.jpg
+- Original: Historical archive photograph  
+- Video: 1,406 Paintings Hidden in One Apartment https://www.youtube.com/watch?v=0iq992WP86w
+
+027 dresden 1945 rathausturm, restored in color.
+
+### G1P-008: 028 dresden frauenkirche ruina
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: Gurlitt: 1,406 Paintings in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/gurlitt-1406-paintings-008-028-dresden-frauenkirche-ruina.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/gurlitt-1406-paintings/gurlitt-1406-paintings-008-028-dresden-frauenkirche-ruina.jpg
+- Original: Historical archive photograph  
+- Video: 1,406 Paintings Hidden in One Apartment https://www.youtube.com/watch?v=0iq992WP86w
+
+028 dresden frauenkirche ruina, restored in color.
+
+### G1P-009: 029 hamburgo porto 1943
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: Gurlitt: 1,406 Paintings in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/gurlitt-1406-paintings-009-029-hamburgo-porto-1943.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/gurlitt-1406-paintings/gurlitt-1406-paintings-009-029-hamburgo-porto-1943.jpg
+- Original: Historical archive photograph  
+- Video: 1,406 Paintings Hidden in One Apartment https://www.youtube.com/watch?v=0iq992WP86w
+
+029 hamburgo porto 1943, restored in color.
+
+### G1P-010: 040 retrato liebermann bundesarchiv
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: Gurlitt: 1,406 Paintings in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/gurlitt-1406-paintings-010-040-retrato-liebermann-bundesarchiv.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/gurlitt-1406-paintings/gurlitt-1406-paintings-010-040-retrato-liebermann-bundesarchiv.jpg
+- Original: Historical archive photograph  
+- Video: 1,406 Paintings Hidden in One Apartment https://www.youtube.com/watch?v=0iq992WP86w
+
+040 retrato liebermann bundesarchiv, restored in color.
+
+### G1P-011: 041 retrato pissarro familia 1901
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: Gurlitt: 1,406 Paintings in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/gurlitt-1406-paintings-011-041-retrato-pissarro-familia-1901.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/gurlitt-1406-paintings/gurlitt-1406-paintings-011-041-retrato-pissarro-familia-1901.jpg
+- Original: Historical archive photograph  
+- Video: 1,406 Paintings Hidden in One Apartment https://www.youtube.com/watch?v=0iq992WP86w
+
+041 retrato pissarro familia 1901, restored in color.
+
+### G1P-012: 042 retrato hildebrand gurlitt
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: Gurlitt: 1,406 Paintings in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/gurlitt-1406-paintings-012-042-retrato-hildebrand-gurlitt.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/gurlitt-1406-paintings/gurlitt-1406-paintings-012-042-retrato-hildebrand-gurlitt.jpg
+- Original: Historical archive photograph  
+- Video: 1,406 Paintings Hidden in One Apartment https://www.youtube.com/watch?v=0iq992WP86w
+
+042 retrato hildebrand gurlitt, restored in color.
+
+### SW-001: 001 file settela steinbach jpg
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: Settela: The Girl in the Train Door in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/settela-westerbork-001-001-file-settela-steinbach-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/settela-westerbork/settela-westerbork-001-001-file-settela-steinbach-jpg.jpg
+- Original: Historical archive photograph  
+- Video: Pictures of Auschwitz: Settela, the Girl in the Train Door in Color https://www.youtube.com/watch?v=Vq_MKAgO29Q
+
+001 file settela steinbach jpg, restored in color.
+
+### SW-002: 002 file 5 westerborkfilm jpg
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: Settela: The Girl in the Train Door in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/settela-westerbork-002-002-file-5-westerborkfilm-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/settela-westerbork/settela-westerbork-002-002-file-5-westerborkfilm-jpg.jpg
+- Original: Historical archive photograph  
+- Video: Pictures of Auschwitz: Settela, the Girl in the Train Door in Color https://www.youtube.com/watch?v=Vq_MKAgO29Q
+
+002 file 5 westerborkfilm jpg, restored in color.
+
+### SW-003: 003 file 6 westerborkfilm jpg
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: Settela: The Girl in the Train Door in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/settela-westerbork-003-003-file-6-westerborkfilm-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/settela-westerbork/settela-westerbork-003-003-file-6-westerborkfilm-jpg.jpg
+- Original: Historical archive photograph  
+- Video: Pictures of Auschwitz: Settela, the Girl in the Train Door in Color https://www.youtube.com/watch?v=Vq_MKAgO29Q
+
+003 file 6 westerborkfilm jpg, restored in color.
+
+### SW-004: 004 file 7 westerborkfilm jpg
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: Settela: The Girl in the Train Door in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/settela-westerbork-004-004-file-7-westerborkfilm-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/settela-westerbork/settela-westerbork-004-004-file-7-westerborkfilm-jpg.jpg
+- Original: Historical archive photograph  
+- Video: Pictures of Auschwitz: Settela, the Girl in the Train Door in Color https://www.youtube.com/watch?v=Vq_MKAgO29Q
+
+004 file 7 westerborkfilm jpg, restored in color.
+
+### SW-005: 005 file 8 westerborkfilm jpg
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: Settela: The Girl in the Train Door in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/settela-westerbork-005-005-file-8-westerborkfilm-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/settela-westerbork/settela-westerbork-005-005-file-8-westerborkfilm-jpg.jpg
+- Original: Historical archive photograph  
+- Video: Pictures of Auschwitz: Settela, the Girl in the Train Door in Color https://www.youtube.com/watch?v=Vq_MKAgO29Q
+
+005 file 8 westerborkfilm jpg, restored in color.
+
+### SW-006: 006 file 9 westerborkfilm jpg
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: Settela: The Girl in the Train Door in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/settela-westerbork-006-006-file-9-westerborkfilm-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/settela-westerbork/settela-westerbork-006-006-file-9-westerborkfilm-jpg.jpg
+- Original: Historical archive photograph  
+- Video: Pictures of Auschwitz: Settela, the Girl in the Train Door in Color https://www.youtube.com/watch?v=Vq_MKAgO29Q
+
+006 file 9 westerborkfilm jpg, restored in color.
+
+### SW-007: 007 file 12 westerborkfilm jpg
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: Settela: The Girl in the Train Door in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/settela-westerbork-007-007-file-12-westerborkfilm-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/settela-westerbork/settela-westerbork-007-007-file-12-westerborkfilm-jpg.jpg
+- Original: Historical archive photograph  
+- Video: Pictures of Auschwitz: Settela, the Girl in the Train Door in Color https://www.youtube.com/watch?v=Vq_MKAgO29Q
+
+007 file 12 westerborkfilm jpg, restored in color.
+
+### SW-008: 008 file 13 westerborkfilm jpg
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: Settela: The Girl in the Train Door in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/settela-westerbork-008-008-file-13-westerborkfilm-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/settela-westerbork/settela-westerbork-008-008-file-13-westerborkfilm-jpg.jpg
+- Original: Historical archive photograph  
+- Video: Pictures of Auschwitz: Settela, the Girl in the Train Door in Color https://www.youtube.com/watch?v=Vq_MKAgO29Q
+
+008 file 13 westerborkfilm jpg, restored in color.
+
+### SW-009: 009 file 14 westerborkfilm jpg
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: Settela: The Girl in the Train Door in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/settela-westerbork-009-009-file-14-westerborkfilm-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/settela-westerbork/settela-westerbork-009-009-file-14-westerborkfilm-jpg.jpg
+- Original: Historical archive photograph  
+- Video: Pictures of Auschwitz: Settela, the Girl in the Train Door in Color https://www.youtube.com/watch?v=Vq_MKAgO29Q
+
+009 file 14 westerborkfilm jpg, restored in color.
+
+### SW-010: 010 file 15 westerborkfilm jpg
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: Settela: The Girl in the Train Door in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/settela-westerbork-010-010-file-15-westerborkfilm-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/settela-westerbork/settela-westerbork-010-010-file-15-westerborkfilm-jpg.jpg
+- Original: Historical archive photograph  
+- Video: Pictures of Auschwitz: Settela, the Girl in the Train Door in Color https://www.youtube.com/watch?v=Vq_MKAgO29Q
+
+010 file 15 westerborkfilm jpg, restored in color.
+
+### SW-011: 011 file 18 westerborkfilm jpg
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: Settela: The Girl in the Train Door in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/settela-westerbork-011-011-file-18-westerborkfilm-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/settela-westerbork/settela-westerbork-011-011-file-18-westerborkfilm-jpg.jpg
+- Original: Historical archive photograph  
+- Video: Pictures of Auschwitz: Settela, the Girl in the Train Door in Color https://www.youtube.com/watch?v=Vq_MKAgO29Q
+
+011 file 18 westerborkfilm jpg, restored in color.
+
+### SW-012: 012 file 19 westerborkfilm jpg
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: Settela: The Girl in the Train Door in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/settela-westerbork-012-012-file-19-westerborkfilm-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/settela-westerbork/settela-westerbork-012-012-file-19-westerborkfilm-jpg.jpg
+- Original: Historical archive photograph  
+- Video: Pictures of Auschwitz: Settela, the Girl in the Train Door in Color https://www.youtube.com/watch?v=Vq_MKAgO29Q
+
+012 file 19 westerborkfilm jpg, restored in color.
+
+### SW-013: 013 file 20 westerborkfilm jpg
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: Settela: The Girl in the Train Door in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/settela-westerbork-013-013-file-20-westerborkfilm-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/settela-westerbork/settela-westerbork-013-013-file-20-westerborkfilm-jpg.jpg
+- Original: Historical archive photograph  
+- Video: Pictures of Auschwitz: Settela, the Girl in the Train Door in Color https://www.youtube.com/watch?v=Vq_MKAgO29Q
+
+013 file 20 westerborkfilm jpg, restored in color.
+
+### SW-014: 014 file 10 westerborkfilm deportationtrain jpg
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: Settela: The Girl in the Train Door in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/settela-westerbork-014-014-file-10-westerborkfilm-deportationtrain-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/settela-westerbork/settela-westerbork-014-014-file-10-westerborkfilm-deportationtrain-jpg.jpg
+- Original: Historical archive photograph  
+- Video: Pictures of Auschwitz: Settela, the Girl in the Train Door in Color https://www.youtube.com/watch?v=Vq_MKAgO29Q
+
+014 file 10 westerborkfilm deportationtrain jpg, restored in color.
+
+### SW-015: 015 file 11 westerborkfilm hospital jpg
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: Settela: The Girl in the Train Door in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/settela-westerbork-015-015-file-11-westerborkfilm-hospital-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/settela-westerbork/settela-westerbork-015-015-file-11-westerborkfilm-hospital-jpg.jpg
+- Original: Historical archive photograph  
+- Video: Pictures of Auschwitz: Settela, the Girl in the Train Door in Color https://www.youtube.com/watch?v=Vq_MKAgO29Q
+
+015 file 11 westerborkfilm hospital jpg, restored in color.
+
+### SW-016: 016 file 16 westerborkfilm barracks jpg
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: Settela: The Girl in the Train Door in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/settela-westerbork-016-016-file-16-westerborkfilm-barracks-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/settela-westerbork/settela-westerbork-016-016-file-16-westerborkfilm-barracks-jpg.jpg
+- Original: Historical archive photograph  
+- Video: Pictures of Auschwitz: Settela, the Girl in the Train Door in Color https://www.youtube.com/watch?v=Vq_MKAgO29Q
+
+016 file 16 westerborkfilm barracks jpg, restored in color.
+
+### SW-017: 017 file 17 westerborkfilm pastor jpg
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: Settela: The Girl in the Train Door in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/settela-westerbork-017-017-file-17-westerborkfilm-pastor-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/settela-westerbork/settela-westerbork-017-017-file-17-westerborkfilm-pastor-jpg.jpg
+- Original: Historical archive photograph  
+- Video: Pictures of Auschwitz: Settela, the Girl in the Train Door in Color https://www.youtube.com/watch?v=Vq_MKAgO29Q
+
+017 file 17 westerborkfilm pastor jpg, restored in color.
+
+### SW-018: 018 file 4 westerborkfilm chalk on train jpg
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: Settela: The Girl in the Train Door in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/settela-westerbork-018-018-file-4-westerborkfilm-chalk-on-train-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/settela-westerbork/settela-westerbork-018-018-file-4-westerborkfilm-chalk-on-train-jpg.jpg
+- Original: Historical archive photograph  
+- Video: Pictures of Auschwitz: Settela, the Girl in the Train Door in Color https://www.youtube.com/watch?v=Vq_MKAgO29Q
+
+018 file 4 westerborkfilm chalk on train jpg, restored in color.
+
+### SW-019: 019 file 2 westerborkfilm gemmeker jpg
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: Settela: The Girl in the Train Door in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/settela-westerbork-019-019-file-2-westerborkfilm-gemmeker-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/settela-westerbork/settela-westerbork-019-019-file-2-westerborkfilm-gemmeker-jpg.jpg
+- Original: Historical archive photograph  
+- Video: Pictures of Auschwitz: Settela, the Girl in the Train Door in Color https://www.youtube.com/watch?v=Vq_MKAgO29Q
+
+019 file 2 westerborkfilm gemmeker jpg, restored in color.
+
+### PP4-001: 001 witold pilecki in b w jpg
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: Pilecki: Prisoner 4859 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/pilecki-prisoner-4859-001-001-witold-pilecki-in-b-w-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/pilecki-prisoner-4859/pilecki-prisoner-4859-001-001-witold-pilecki-in-b-w-jpg.jpg
+- Original: Historical archive photograph  
+- Video: Pictures of Auschwitz: Prisoner 4859 Walked In on Purpose in Color https://www.youtube.com/watch?v=TAmL-1cPDNE
+
+001 witold pilecki in b w jpg, restored in color.
+
+### PP4-002: 003 witold pilecki kl auschwitz jpg
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: Pilecki: Prisoner 4859 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/pilecki-prisoner-4859-002-003-witold-pilecki-kl-auschwitz-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/pilecki-prisoner-4859/pilecki-prisoner-4859-002-003-witold-pilecki-kl-auschwitz-jpg.jpg
+- Original: Historical archive photograph  
+- Video: Pictures of Auschwitz: Prisoner 4859 Walked In on Purpose in Color https://www.youtube.com/watch?v=TAmL-1cPDNE
+
+003 witold pilecki kl auschwitz jpg, restored in color.
+
+### PP4-003: 004 pilecki photo 1947 jpg
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: Pilecki: Prisoner 4859 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/pilecki-prisoner-4859-003-004-pilecki-photo-1947-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/pilecki-prisoner-4859/pilecki-prisoner-4859-003-004-pilecki-photo-1947-jpg.jpg
+- Original: Historical archive photograph  
+- Video: Pictures of Auschwitz: Prisoner 4859 Walked In on Purpose in Color https://www.youtube.com/watch?v=TAmL-1cPDNE
+
+004 pilecki photo 1947 jpg, restored in color.
+
+### PP4-004: 005 pilecki trial 1948 2 jpg
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: Pilecki: Prisoner 4859 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/pilecki-prisoner-4859-004-005-pilecki-trial-1948-2-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/pilecki-prisoner-4859/pilecki-prisoner-4859-004-005-pilecki-trial-1948-2-jpg.jpg
+- Original: Historical archive photograph  
+- Video: Pictures of Auschwitz: Prisoner 4859 Walked In on Purpose in Color https://www.youtube.com/watch?v=TAmL-1cPDNE
+
+005 pilecki trial 1948 2 jpg, restored in color.
+
+### PP4-005: 006 pilecki trial 1948 jpg
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: Pilecki: Prisoner 4859 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/pilecki-prisoner-4859-005-006-pilecki-trial-1948-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/pilecki-prisoner-4859/pilecki-prisoner-4859-005-006-pilecki-trial-1948-jpg.jpg
+- Original: Historical archive photograph  
+- Video: Pictures of Auschwitz: Prisoner 4859 Walked In on Purpose in Color https://www.youtube.com/watch?v=TAmL-1cPDNE
+
+006 pilecki trial 1948 jpg, restored in color.
+
+### PP4-006: 007 pilecki szel gowska p u a ski proces pileckiego 1948 jpg
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: Pilecki: Prisoner 4859 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/pilecki-prisoner-4859-006-007-pilecki-szel-gowska-p-u-a-ski-proces-pileckiego-1948-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/pilecki-prisoner-4859/pilecki-prisoner-4859-006-007-pilecki-szel-gowska-p-u-a-ski-proces-pileckiego-1948-jpg.jpg
+- Original: Historical archive photograph  
+- Video: Pictures of Auschwitz: Prisoner 4859 Walked In on Purpose in Color https://www.youtube.com/watch?v=TAmL-1cPDNE
+
+007 pilecki szel gowska p u a ski proces pileckiego 1948 jpg, restored in color.
+
+### PP4-007: 008 proces pileckiego 1948 jpg
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: Pilecki: Prisoner 4859 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/pilecki-prisoner-4859-007-008-proces-pileckiego-1948-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/pilecki-prisoner-4859/pilecki-prisoner-4859-007-008-proces-pileckiego-1948-jpg.jpg
+- Original: Historical archive photograph  
+- Video: Pictures of Auschwitz: Prisoner 4859 Walked In on Purpose in Color https://www.youtube.com/watch?v=TAmL-1cPDNE
+
+008 proces pileckiego 1948 jpg, restored in color.
+
+### PP4-008: 009 witold pilecki awa oskar onych 1948 jpg
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: Pilecki: Prisoner 4859 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/pilecki-prisoner-4859-008-009-witold-pilecki-awa-oskar-onych-1948-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/pilecki-prisoner-4859/pilecki-prisoner-4859-008-009-witold-pilecki-awa-oskar-onych-1948-jpg.jpg
+- Original: Historical archive photograph  
+- Video: Pictures of Auschwitz: Prisoner 4859 Walked In on Purpose in Color https://www.youtube.com/watch?v=TAmL-1cPDNE
+
+009 witold pilecki awa oskar onych 1948 jpg, restored in color.
+
+### PP4-009: 026 auschwitz i 2013 06 jpg
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: Pilecki: Prisoner 4859 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/pilecki-prisoner-4859-009-026-auschwitz-i-2013-06-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/pilecki-prisoner-4859/pilecki-prisoner-4859-009-026-auschwitz-i-2013-06-jpg.jpg
+- Original: Historical archive photograph  
+- Video: Pictures of Auschwitz: Prisoner 4859 Walked In on Purpose in Color https://www.youtube.com/watch?v=TAmL-1cPDNE
+
+026 auschwitz i 2013 06 jpg, restored in color.
+
+### PP4-010: 031 barykada na rogu ulic marsza kowskiej i pi knej 1939 jpg
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: Pilecki: Prisoner 4859 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/pilecki-prisoner-4859-010-031-barykada-na-rogu-ulic-marsza-kowskiej-i-pi-knej-1939-jpg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/pilecki-prisoner-4859/pilecki-prisoner-4859-010-031-barykada-na-rogu-ulic-marsza-kowskiej-i-pi-knej-1939-jpg.jpg
+- Original: Historical archive photograph  
+- Video: Pictures of Auschwitz: Prisoner 4859 Walked In on Purpose in Color https://www.youtube.com/watch?v=TAmL-1cPDNE
+
+031 barykada na rogu ulic marsza kowskiej i pi knej 1939 jpg, restored in color.
+
+### PP4-011: 032 barykada r g ulic nowogrodzkiej i marsza kowskiej we wrze ni
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: Pilecki: Prisoner 4859 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/pilecki-prisoner-4859-011-032-barykada-r-g-ulic-nowogrodzkiej-i-marsza-kowskiej-we-wrz.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/pilecki-prisoner-4859/pilecki-prisoner-4859-011-032-barykada-r-g-ulic-nowogrodzkiej-i-marsza-kowskiej-we-wrz.jpg
+- Original: Historical archive photograph  
+- Video: Pictures of Auschwitz: Prisoner 4859 Walked In on Purpose in Color https://www.youtube.com/watch?v=TAmL-1cPDNE
+
+032 barykada r g ulic nowogrodzkiej i marsza kowskiej we wrze ni, restored in color.
+
+### PP4-012: 033 budowa barykady na ulicy nowogrodzkiej w warszawie 1939 jpg
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: Pilecki: Prisoner 4859 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/pilecki-prisoner-4859-012-033-budowa-barykady-na-ulicy-nowogrodzkiej-w-warszawie-1939.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/pilecki-prisoner-4859/pilecki-prisoner-4859-012-033-budowa-barykady-na-ulicy-nowogrodzkiej-w-warszawie-1939.jpg
+- Original: Historical archive photograph  
+- Video: Pictures of Auschwitz: Prisoner 4859 Walked In on Purpose in Color https://www.youtube.com/watch?v=TAmL-1cPDNE
+
+033 budowa barykady na ulicy nowogrodzkiej w warszawie 1939 jpg, restored in color.
+
+### PP4-013: 034 bundesarchiv bild 183 l14673 warschau luftaufnahme von br nd
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: Pilecki: Prisoner 4859 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/pilecki-prisoner-4859-013-034-bundesarchiv-bild-183-l14673-warschau-luftaufnahme-von-b.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/pilecki-prisoner-4859/pilecki-prisoner-4859-013-034-bundesarchiv-bild-183-l14673-warschau-luftaufnahme-von-b.jpg
+- Original: Historical archive photograph  
+- Video: Pictures of Auschwitz: Prisoner 4859 Walked In on Purpose in Color https://www.youtube.com/watch?v=TAmL-1cPDNE
+
+034 bundesarchiv bild 183 l14673 warschau luftaufnahme von br nd, restored in color.
+
+### PP4-014: 035 cytadela warszawska zbombardowana przez niemieckie lotnictwo
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: Pilecki: Prisoner 4859 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/pilecki-prisoner-4859-014-035-cytadela-warszawska-zbombardowana-przez-niemieckie-lotni.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/pilecki-prisoner-4859/pilecki-prisoner-4859-014-035-cytadela-warszawska-zbombardowana-przez-niemieckie-lotni.jpg
+- Original: Historical archive photograph  
+- Video: Pictures of Auschwitz: Prisoner 4859 Walked In on Purpose in Color https://www.youtube.com/watch?v=TAmL-1cPDNE
+
+035 cytadela warszawska zbombardowana przez niemieckie lotnictwo, restored in color.
+
+### PP4-015: 036 demonstracja pod ambasad francji w warszawie al frascati 22
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: Pilecki: Prisoner 4859 in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/pilecki-prisoner-4859-015-036-demonstracja-pod-ambasad-francji-w-warszawie-al-frascati.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/pilecki-prisoner-4859/pilecki-prisoner-4859-015-036-demonstracja-pod-ambasad-francji-w-warszawie-al-frascati.jpg
+- Original: Historical archive photograph  
+- Video: Pictures of Auschwitz: Prisoner 4859 Walked In on Purpose in Color https://www.youtube.com/watch?v=TAmL-1cPDNE
+
+036 demonstracja pod ambasad francji w warszawie al frascati 22, restored in color.
+
+### AR-001: 01 01 sala historica amber room catherine palace tsarskoye selo pre war photo
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: The Amber Room in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/amber-room-001-01-01-sala-historica-amber-room-catherine-palace-tsarskoye-s.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/amber-room/amber-room-001-01-01-sala-historica-amber-room-catherine-palace-tsarskoye-s.jpg
+- Original: Historical archive photograph  
+- Video: The Amber Room Vanished in 27 Crates in Color https://www.youtube.com/watch?v=VLhkG7zpiVI
+
+01 01 sala historica amber room catherine palace tsarskoye selo pre war photo, restored in color.
+
+### AR-002: 29 06 charlottenburg berlin schlo charlottenburg
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: The Amber Room in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/amber-room-002-29-06-charlottenburg-berlin-schlo-charlottenburg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/amber-room/amber-room-002-29-06-charlottenburg-berlin-schlo-charlottenburg.jpg
+- Original: Historical archive photograph  
+- Video: The Amber Room Vanished in 27 Crates in Color https://www.youtube.com/watch?v=VLhkG7zpiVI
+
+29 06 charlottenburg berlin schlo charlottenburg, restored in color.
+
+### AR-003: 30 06 charlottenburg berlin schloss charlottenburg eingangsbereich und mittelbau
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: The Amber Room in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/amber-room-003-30-06-charlottenburg-berlin-schloss-charlottenburg-eingangsb.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/amber-room/amber-room-003-30-06-charlottenburg-berlin-schloss-charlottenburg-eingangsb.jpg
+- Original: Historical archive photograph  
+- Video: The Amber Room Vanished in 27 Crates in Color https://www.youtube.com/watch?v=VLhkG7zpiVI
+
+30 06 charlottenburg berlin schloss charlottenburg eingangsbereich und mittelbau, restored in color.
+
+### AR-004: 31 06 charlottenburg die gartenlaube 1878 303
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: The Amber Room in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/amber-room-004-31-06-charlottenburg-die-gartenlaube-1878-303.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/amber-room/amber-room-004-31-06-charlottenburg-die-gartenlaube-1878-303.jpg
+- Original: Historical archive photograph  
+- Video: The Amber Room Vanished in 27 Crates in Color https://www.youtube.com/watch?v=VLhkG7zpiVI
+
+31 06 charlottenburg die gartenlaube 1878 303, restored in color.
+
+### AR-005: 32 06 charlottenburg aerial photograph of charlottenburg palace 1895
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: The Amber Room in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/amber-room-005-32-06-charlottenburg-aerial-photograph-of-charlottenburg-pal.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/amber-room/amber-room-005-32-06-charlottenburg-aerial-photograph-of-charlottenburg-pal.jpg
+- Original: Historical archive photograph  
+- Video: The Amber Room Vanished in 27 Crates in Color https://www.youtube.com/watch?v=VLhkG7zpiVI
+
+32 06 charlottenburg aerial photograph of charlottenburg palace 1895, restored in color.
+
+### AR-006: 41 07c catarina levitzky catherine the great
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: The Amber Room in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/amber-room-006-41-07c-catarina-levitzky-catherine-the-great.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/amber-room/amber-room-006-41-07c-catarina-levitzky-catherine-the-great.jpg
+- Original: Historical archive photograph  
+- Video: The Amber Room Vanished in 27 Crates in Color https://www.youtube.com/watch?v=VLhkG7zpiVI
+
+41 07c catarina levitzky catherine the great, restored in color.
+
+### AR-007: 44 08 konigsberg castelo k nigsberg 185
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: The Amber Room in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/amber-room-007-44-08-konigsberg-castelo-k-nigsberg-185.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/amber-room/amber-room-007-44-08-konigsberg-castelo-k-nigsberg-185.jpg
+- Original: Historical archive photograph  
+- Video: The Amber Room Vanished in 27 Crates in Color https://www.youtube.com/watch?v=VLhkG7zpiVI
+
+44 08 konigsberg castelo k nigsberg 185, restored in color.
+
+### AR-008: 46 08 konigsberg castelo historical images of k nigsberg 110
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: The Amber Room in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/amber-room-008-46-08-konigsberg-castelo-historical-images-of-k-nigsberg-110.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/amber-room/amber-room-008-46-08-konigsberg-castelo-historical-images-of-k-nigsberg-110.jpg
+- Original: Historical archive photograph  
+- Video: The Amber Room Vanished in 27 Crates in Color https://www.youtube.com/watch?v=VLhkG7zpiVI
+
+46 08 konigsberg castelo historical images of k nigsberg 110, restored in color.
+
+### AR-009: 47 08 konigsberg castelo id003975 b405 schlossstrasse
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: The Amber Room in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/amber-room-009-47-08-konigsberg-castelo-id003975-b405-schlossstrasse.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/amber-room/amber-room-009-47-08-konigsberg-castelo-id003975-b405-schlossstrasse.jpg
+- Original: Historical archive photograph  
+- Video: The Amber Room Vanished in 27 Crates in Color https://www.youtube.com/watch?v=VLhkG7zpiVI
+
+47 08 konigsberg castelo id003975 b405 schlossstrasse, restored in color.
+
+### AR-010: 48 08 konigsberg castelo k nigsberg luftaufnahme
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: The Amber Room in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/amber-room-010-48-08-konigsberg-castelo-k-nigsberg-luftaufnahme.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/amber-room/amber-room-010-48-08-konigsberg-castelo-k-nigsberg-luftaufnahme.jpg
+- Original: Historical archive photograph  
+- Video: The Amber Room Vanished in 27 Crates in Color https://www.youtube.com/watch?v=VLhkG7zpiVI
+
+48 08 konigsberg castelo k nigsberg luftaufnahme, restored in color.
+
+### AR-011: 50 08 konigsberg castelo h2 pg31 schloss k nigsberg
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: The Amber Room in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/amber-room-011-50-08-konigsberg-castelo-h2-pg31-schloss-k-nigsberg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/amber-room/amber-room-011-50-08-konigsberg-castelo-h2-pg31-schloss-k-nigsberg.jpg
+- Original: Historical archive photograph  
+- Video: The Amber Room Vanished in 27 Crates in Color https://www.youtube.com/watch?v=VLhkG7zpiVI
+
+50 08 konigsberg castelo h2 pg31 schloss k nigsberg, restored in color.
+
+### AR-012: 51 08 konigsberg castelo h2 pg35 schloss k nigsberg
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: The Amber Room in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/amber-room-012-51-08-konigsberg-castelo-h2-pg35-schloss-k-nigsberg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/amber-room/amber-room-012-51-08-konigsberg-castelo-h2-pg35-schloss-k-nigsberg.jpg
+- Original: Historical archive photograph  
+- Video: The Amber Room Vanished in 27 Crates in Color https://www.youtube.com/watch?v=VLhkG7zpiVI
+
+51 08 konigsberg castelo h2 pg35 schloss k nigsberg, restored in color.
+
+### AR-013: 54 10 catedral kaliningrad k nigsberg 120
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: The Amber Room in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/amber-room-013-54-10-catedral-kaliningrad-k-nigsberg-120.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/amber-room/amber-room-013-54-10-catedral-kaliningrad-k-nigsberg-120.jpg
+- Original: Historical archive photograph  
+- Video: The Amber Room Vanished in 27 Crates in Color https://www.youtube.com/watch?v=VLhkG7zpiVI
+
+54 10 catedral kaliningrad k nigsberg 120, restored in color.
+
+### AR-014: 59 12 erich koch erich koch podczas procesu
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: The Amber Room in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/amber-room-014-59-12-erich-koch-erich-koch-podczas-procesu.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/amber-room/amber-room-014-59-12-erich-koch-erich-koch-podczas-procesu.jpg
+- Original: Historical archive photograph  
+- Video: The Amber Room Vanished in 27 Crates in Color https://www.youtube.com/watch?v=VLhkG7zpiVI
+
+59 12 erich koch erich koch podczas procesu, restored in color.
+
+### AR-015: 61 12 erich koch bundesarchiv bild 183 h13717 erich koch
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: The Amber Room in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/amber-room-015-61-12-erich-koch-bundesarchiv-bild-183-h13717-erich-koch.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/amber-room/amber-room-015-61-12-erich-koch-bundesarchiv-bild-183-h13717-erich-koch.jpg
+- Original: Historical archive photograph  
+- Video: The Amber Room Vanished in 27 Crates in Color https://www.youtube.com/watch?v=VLhkG7zpiVI
+
+61 12 erich koch bundesarchiv bild 183 h13717 erich koch, restored in color.
+
+### AR-016: 62 13 wilhelm gustloff bundesarchiv bild 183 l05762 lazarettschiff wilhelm gustloff
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: The Amber Room in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/amber-room-016-62-13-wilhelm-gustloff-bundesarchiv-bild-183-l05762-lazarett.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/amber-room/amber-room-016-62-13-wilhelm-gustloff-bundesarchiv-bild-183-l05762-lazarett.jpg
+- Original: Historical archive photograph  
+- Video: The Amber Room Vanished in 27 Crates in Color https://www.youtube.com/watch?v=VLhkG7zpiVI
+
+62 13 wilhelm gustloff bundesarchiv bild 183 l05762 lazarettschiff wilhelm gustloff, restored in color.
+
+### AR-017: 63 13 wilhelm gustloff bundesarchiv bild 183 l12207 lazarettschiff wilhelm gustloff
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: The Amber Room in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/amber-room-017-63-13-wilhelm-gustloff-bundesarchiv-bild-183-l12207-lazarett.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/amber-room/amber-room-017-63-13-wilhelm-gustloff-bundesarchiv-bild-183-l12207-lazarett.jpg
+- Original: Historical archive photograph  
+- Video: The Amber Room Vanished in 27 Crates in Color https://www.youtube.com/watch?v=VLhkG7zpiVI
+
+63 13 wilhelm gustloff bundesarchiv bild 183 l12207 lazarettschiff wilhelm gustloff, restored in color.
+
+### AR-018: 64 13 wilhelm gustloff bundesarchiv bild 183 h27992 lazarettschiff wilhelm gustloff
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: The Amber Room in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/amber-room-018-64-13-wilhelm-gustloff-bundesarchiv-bild-183-h27992-lazarett.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/amber-room/amber-room-018-64-13-wilhelm-gustloff-bundesarchiv-bild-183-h27992-lazarett.jpg
+- Original: Historical archive photograph  
+- Video: The Amber Room Vanished in 27 Crates in Color https://www.youtube.com/watch?v=VLhkG7zpiVI
+
+64 13 wilhelm gustloff bundesarchiv bild 183 h27992 lazarettschiff wilhelm gustloff, restored in color.
+
+### AR-019: 65 13 wilhelm gustloff bundesarchiv b 145 bild p094443 stettin wilhelm gustloff als
+- Date: 1933-1948
+- Place: Europe
+- People: not identified
+- Collection: The Amber Room in Color
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/amber-room-019-65-13-wilhelm-gustloff-bundesarchiv-b-145-bild-p094443-stett.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/amber-room/amber-room-019-65-13-wilhelm-gustloff-bundesarchiv-b-145-bild-p094443-stett.jpg
+- Original: Historical archive photograph  
+- Video: The Amber Room Vanished in 27 Crates in Color https://www.youtube.com/watch?v=VLhkG7zpiVI
+
+65 13 wilhelm gustloff bundesarchiv b 145 bild p094443 stettin wilhelm gustloff als, restored in color.
 
