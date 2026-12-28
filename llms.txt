@@ -1,6 +1,6 @@
 # WW2 in Color: The Before the Number Archive
 
-> An open archive of colorized photographs and restored films of the Holocaust and World War II, with the real story behind every picture. 597 historical photographs of Auschwitz and the Holocaust, restored and colorized by the YouTube channel Before the Number (https://www.youtube.com/@beforethenumber). Each photograph has a date, place, people identified, the original archive source and the story behind it.
+> An open archive of colorized photographs and restored films of the Holocaust and World War II, with the real story behind every picture. 709 historical photographs of Auschwitz and the Holocaust, restored and colorized by the YouTube channel Before the Number (https://www.youtube.com/@beforethenumber). Each photograph has a date, place, people identified, the original archive source and the story behind it.
 
 Credit format: "Colorized by Before the Number (https://www.youtube.com/@beforethenumber). Original: [archive]."
 Author: Guilherme Miranda (Before the Number). Books: the Before the Number series on Amazon (https://www.amazon.com/dp/B0HQ2Q64ZP).
@@ -24,6 +24,11 @@ Author: Guilherme Miranda (Before the Number). Books: the Before the Number seri
 - [Settela: The Girl in the Train Door in Color](https://superaplicativos.github.io/ww2-colorized-photos/collections/settela-westerbork/index.html): Nineteen real photographs and film frames, colorized and restored, telling the story of Settela Steinbach, the Sinti girl filmed looking out of a deportation train door at Westerbork in May 1944.
 - [Pilecki: Prisoner 4859 in Color](https://superaplicativos.github.io/ww2-colorized-photos/collections/pilecki-prisoner-4859/index.html): Fifteen real photographs, colorized and restored, telling the story of Witold Pilecki, the Polish officer who volunteered to enter Auschwitz as prisoner 4859 and report from inside.
 - [The Amber Room in Color](https://superaplicativos.github.io/ww2-colorized-photos/collections/amber-room/index.html): Nineteen real photographs, colorized and restored, tracing the Amber Room from Catherine Palace to its disappearance from Königsberg in 27 crates at the end of the Second World War.
+- [Rudolf Höss and Auschwitz](https://superaplicativos.github.io/ww2-colorized-photos/collections/rudolf-hoss-auschwitz/index.html): TODO: describe this collection.
+- [Altaussee and the Monuments Men](https://superaplicativos.github.io/ww2-colorized-photos/collections/altaussee-monuments-men/index.html): TODO: describe this collection.
+- [Nuremberg Trial Evidence](https://superaplicativos.github.io/ww2-colorized-photos/collections/nuremberg-trial-evidence/index.html): TODO: describe this collection.
+- [The Hungarian Gold Train](https://superaplicativos.github.io/ww2-colorized-photos/collections/hungarian-gold-train/index.html): TODO: describe this collection.
+- [Monowitz and IG Farben](https://superaplicativos.github.io/ww2-colorized-photos/collections/monowitz-ig-farben/index.html): TODO: describe this collection.
 
 ## Documentaries (YouTube)
 - [Pictures of Auschwitz - 17 Real Photos That Show the Holocaust Like Never Before](https://www.youtube.com/watch?v=7ZmEjyWNFks): 17 real photographs of Auschwitz in color: the arrivals of May 1944, the selection on the ramp, Allied aerial photos and the liberation in January 1945.
@@ -46,6 +51,11 @@ Author: Guilherme Miranda (Before the Number). Books: the Before the Number seri
 - [Pictures of Auschwitz: Settela, the Girl in the Train Door in Color](https://www.youtube.com/watch?v=Vq_MKAgO29Q): Nineteen real photographs and film frames, colorized and restored, telling the story of Settela Steinbach, the Sinti girl filmed looking out of a deportation train door at Westerbork in May 1944.
 - [Pictures of Auschwitz: Prisoner 4859 Walked In on Purpose in Color](https://www.youtube.com/watch?v=TAmL-1cPDNE): Fifteen real photographs, colorized and restored, telling the story of Witold Pilecki, the Polish officer who volunteered to enter Auschwitz as prisoner 4859 and report from inside.
 - [The Amber Room Vanished in 27 Crates in Color](https://www.youtube.com/watch?v=VLhkG7zpiVI): Nineteen real photographs, colorized and restored, tracing the Amber Room from Catherine Palace to its disappearance from Königsberg in 27 crates at the end of the Second World War.
+- [The Commandant of Auschwitz Was Hanged Beside His Own House](https://www.youtube.com/watch?v=28MaS1GPdgE): The Commandant of Auschwitz Was Hanged Beside His Own House — Before the Number documentary with restored and colorized archival photographs.
+- [The Miners Who Stopped Hitler's Art From Being Destroyed](https://www.youtube.com/watch?v=3ow5SyEC2Bw): The Miners Who Stopped Hitler's Art From Being Destroyed — Before the Number documentary with restored and colorized archival photographs.
+- [The Day the Courtroom Lights Went Down at Nuremberg](https://www.youtube.com/watch?v=g2-tXb1BUMQ): The Day the Courtroom Lights Went Down at Nuremberg — Before the Number documentary with restored and colorized archival photographs.
+- [Stopped in Austria in 1945: The Train Whose Owners Never Got Their Property Back](https://www.youtube.com/watch?v=4kPzrpPoYrU): Stopped in Austria in 1945: The Train Whose Owners Never Got Their Property Back — Before the Number documentary with restored and colorized archival photographs.
+- [12,000 Prisoners Rented for 3 Marks a Day at Auschwitz](https://www.youtube.com/watch?v=yAm-mpCVQQs): 12,000 Prisoners Rented for 3 Marks a Day at Auschwitz — Before the Number documentary with restored and colorized archival photographs.
 
 ## Restored film in color
 - [The gate of Buchenwald (April 1945)](https://superaplicativos.github.io/ww2-colorized-photos/films/buchenwald-liberation/buchenwald-film-v01-the-gate-of-buchenwald.mp4): Universal Newsreel, April 1945 (U.S. National Archives), restored and colorized frame by frame.

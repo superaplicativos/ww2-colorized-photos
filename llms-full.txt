@@ -1,6 +1,6 @@
 # WW2 in Color: The Before the Number Archive
 
-> An open archive of colorized photographs and restored films of the Holocaust and World War II, with the real story behind every picture. 597 historical photographs of Auschwitz and the Holocaust, restored and colorized by the YouTube channel Before the Number (https://www.youtube.com/@beforethenumber). Each photograph has a date, place, people identified, the original archive source and the story behind it.
+> An open archive of colorized photographs and restored films of the Holocaust and World War II, with the real story behind every picture. 709 historical photographs of Auschwitz and the Holocaust, restored and colorized by the YouTube channel Before the Number (https://www.youtube.com/@beforethenumber). Each photograph has a date, place, people identified, the original archive source and the story behind it.
 
 Credit format: "Colorized by Before the Number (https://www.youtube.com/@beforethenumber). Original: [archive]."
 Author: Guilherme Miranda (Before the Number). Books: the Before the Number series on Amazon (https://www.amazon.com/dp/B0HQ2Q64ZP).
@@ -24,6 +24,11 @@ Author: Guilherme Miranda (Before the Number). Books: the Before the Number seri
 - [Settela: The Girl in the Train Door in Color](https://superaplicativos.github.io/ww2-colorized-photos/collections/settela-westerbork/index.html): Nineteen real photographs and film frames, colorized and restored, telling the story of Settela Steinbach, the Sinti girl filmed looking out of a deportation train door at Westerbork in May 1944.
 - [Pilecki: Prisoner 4859 in Color](https://superaplicativos.github.io/ww2-colorized-photos/collections/pilecki-prisoner-4859/index.html): Fifteen real photographs, colorized and restored, telling the story of Witold Pilecki, the Polish officer who volunteered to enter Auschwitz as prisoner 4859 and report from inside.
 - [The Amber Room in Color](https://superaplicativos.github.io/ww2-colorized-photos/collections/amber-room/index.html): Nineteen real photographs, colorized and restored, tracing the Amber Room from Catherine Palace to its disappearance from Königsberg in 27 crates at the end of the Second World War.
+- [Rudolf Höss and Auschwitz](https://superaplicativos.github.io/ww2-colorized-photos/collections/rudolf-hoss-auschwitz/index.html): TODO: describe this collection.
+- [Altaussee and the Monuments Men](https://superaplicativos.github.io/ww2-colorized-photos/collections/altaussee-monuments-men/index.html): TODO: describe this collection.
+- [Nuremberg Trial Evidence](https://superaplicativos.github.io/ww2-colorized-photos/collections/nuremberg-trial-evidence/index.html): TODO: describe this collection.
+- [The Hungarian Gold Train](https://superaplicativos.github.io/ww2-colorized-photos/collections/hungarian-gold-train/index.html): TODO: describe this collection.
+- [Monowitz and IG Farben](https://superaplicativos.github.io/ww2-colorized-photos/collections/monowitz-ig-farben/index.html): TODO: describe this collection.
 
 ## Documentaries (YouTube)
 - [Pictures of Auschwitz - 17 Real Photos That Show the Holocaust Like Never Before](https://www.youtube.com/watch?v=7ZmEjyWNFks): 17 real photographs of Auschwitz in color: the arrivals of May 1944, the selection on the ramp, Allied aerial photos and the liberation in January 1945.
@@ -46,6 +51,11 @@ Author: Guilherme Miranda (Before the Number). Books: the Before the Number seri
 - [Pictures of Auschwitz: Settela, the Girl in the Train Door in Color](https://www.youtube.com/watch?v=Vq_MKAgO29Q): Nineteen real photographs and film frames, colorized and restored, telling the story of Settela Steinbach, the Sinti girl filmed looking out of a deportation train door at Westerbork in May 1944.
 - [Pictures of Auschwitz: Prisoner 4859 Walked In on Purpose in Color](https://www.youtube.com/watch?v=TAmL-1cPDNE): Fifteen real photographs, colorized and restored, telling the story of Witold Pilecki, the Polish officer who volunteered to enter Auschwitz as prisoner 4859 and report from inside.
 - [The Amber Room Vanished in 27 Crates in Color](https://www.youtube.com/watch?v=VLhkG7zpiVI): Nineteen real photographs, colorized and restored, tracing the Amber Room from Catherine Palace to its disappearance from Königsberg in 27 crates at the end of the Second World War.
+- [The Commandant of Auschwitz Was Hanged Beside His Own House](https://www.youtube.com/watch?v=28MaS1GPdgE): The Commandant of Auschwitz Was Hanged Beside His Own House — Before the Number documentary with restored and colorized archival photographs.
+- [The Miners Who Stopped Hitler's Art From Being Destroyed](https://www.youtube.com/watch?v=3ow5SyEC2Bw): The Miners Who Stopped Hitler's Art From Being Destroyed — Before the Number documentary with restored and colorized archival photographs.
+- [The Day the Courtroom Lights Went Down at Nuremberg](https://www.youtube.com/watch?v=g2-tXb1BUMQ): The Day the Courtroom Lights Went Down at Nuremberg — Before the Number documentary with restored and colorized archival photographs.
+- [Stopped in Austria in 1945: The Train Whose Owners Never Got Their Property Back](https://www.youtube.com/watch?v=4kPzrpPoYrU): Stopped in Austria in 1945: The Train Whose Owners Never Got Their Property Back — Before the Number documentary with restored and colorized archival photographs.
+- [12,000 Prisoners Rented for 3 Marks a Day at Auschwitz](https://www.youtube.com/watch?v=yAm-mpCVQQs): 12,000 Prisoners Rented for 3 Marks a Day at Auschwitz — Before the Number documentary with restored and colorized archival photographs.
 
 ## Restored film in color
 - [The gate of Buchenwald (April 1945)](https://superaplicativos.github.io/ww2-colorized-photos/films/buchenwald-liberation/buchenwald-film-v01-the-gate-of-buchenwald.mp4): Universal Newsreel, April 1945 (U.S. National Archives), restored and colorized frame by frame.
@@ -91,7 +101,7 @@ Author: Guilherme Miranda (Before the Number). Books: the Before the Number seri
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-075-ss-officers-and-enlisted-men-march-to-shooting-practice-two.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-075-ss-officers-and-enlisted-men-march-to-shooting-practice-two.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34771 https://collections.ushmm.org/search/catalog/pa1163701
-- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc&t=99s
+- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc
 
 SS officers and enlisted men march to shooting practice. Two civilians walk in the opposite direction.
 
@@ -105,7 +115,7 @@ A column of SS men marches down a country road, rifles on their shoulders. Two c
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-076-ss-officers-gather-for-shooting-practice-on-the-far-left-is.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-076-ss-officers-gather-for-shooting-practice-on-the-far-left-is.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34772 https://collections.ushmm.org/search/catalog/pa1163702
-- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc&t=114s
+- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc
 
 SS officers gather for shooting practice. On the far left is Karl Hoecker(with his back to camera).
 
@@ -119,7 +129,7 @@ The men are going to a shooting range. Wooden tables in an open field, under a c
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-077-ss-officers-gather-for-shooting-practice-on-the-far-left-is.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-077-ss-officers-gather-for-shooting-practice-on-the-far-left-is.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34773 https://collections.ushmm.org/search/catalog/pa1163703
-- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc&t=129s
+- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc
 
 SS officers gather for shooting practice. On the far left is Karl Hoecker.
 
@@ -133,7 +143,7 @@ Officers check the papers. Soldiers wait their turn. It looks like a sports day.
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-078-german-troops-gather-for-target-practice.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-078-german-troops-gather-for-target-practice.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34774 https://collections.ushmm.org/search/catalog/pa1163704
-- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc&t=173s
+- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc
 
 German troops gather for target practice.
 
@@ -147,7 +157,7 @@ Because by now, everyone in this picture knew the war was being lost. In the eas
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-079-german-troops-gather-for-target-practice.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-079-german-troops-gather-for-target-practice.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34775 https://collections.ushmm.org/search/catalog/pa1163706
-- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc&t=137s
+- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc
 
 German troops gather for target practice.
 
@@ -161,7 +171,7 @@ Even a dog came along. A German shepherd, resting at the feet of its handler.
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-080-karl-hoecker-shoots-his-rifle-while-lying-on-a-wooden-table.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-080-karl-hoecker-shoots-his-rifle-while-lying-on-a-wooden-table.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34776 https://collections.ushmm.org/search/catalog/pa1163708
-- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc&t=153s
+- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc
 
 Karl Hoecker shoots his rifle while lying on a wooden table during target practice.
 
@@ -175,7 +185,7 @@ And here is Höcker himself, lying on a wooden table, aiming his rifle at a targ
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-081-karl-hoecker-shoots-his-rifle-while-lying-on-a-wooden-table.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-081-karl-hoecker-shoots-his-rifle-while-lying-on-a-wooden-table.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34777 https://collections.ushmm.org/search/catalog/pa1163709
-- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc&t=161s
+- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc
 
 Karl Hoecker shoots his rifle while lying on a wooden table during target practice.
 
@@ -189,7 +199,7 @@ Shooting practice was part of the routine. The guards had to stay ready. Ready f
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-082-ss-officers-gather-for-drinks-in-a-hunting-lodge.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-082-ss-officers-gather-for-drinks-in-a-hunting-lodge.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34778 https://collections.ushmm.org/search/catalog/pa1163710
-- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc&t=206s
+- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc
 
 SS officers gather for drinks in a hunting lodge.
 
@@ -203,7 +213,7 @@ Now we go inside. A hunting lodge, with checked curtains and white tablecloths. 
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-083-ss-officers-gather-for-drinks-in-a-hunting-lodge.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-083-ss-officers-gather-for-drinks-in-a-hunting-lodge.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34779 https://collections.ushmm.org/search/catalog/pa1163711
-- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc&t=219s
+- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc
 
 SS officers gather for drinks in a hunting lodge.
 
@@ -217,7 +227,7 @@ Some wear uniforms. Others wear civilian suits. Their names are not written unde
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-084-an-ss-officer-and-an-air-force-officer-from-the-africa-korps.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-084-an-ss-officer-and-an-air-force-officer-from-the-africa-korps.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34780 https://collections.ushmm.org/search/catalog/pa1163712
-- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc&t=233s
+- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc
 
 An SS officer and an Air Force officer from the Africa Korps gather for drinks in a hunting lodge.
 
@@ -231,7 +241,7 @@ Look at the sleeve of the man in the blue uniform. A band with the word Afrika. 
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-085-three-ss-officers-gather-for-drinks-in-a-hunting-lodge.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-085-three-ss-officers-gather-for-drinks-in-a-hunting-lodge.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34781 https://collections.ushmm.org/search/catalog/pa1163713
-- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc&t=251s
+- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc
 
 Three SS officers gather for drinks in a hunting lodge.
 
@@ -245,7 +255,7 @@ Three SS officers. One of them smokes. Beer, wine, conversation. It could be any
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-086-two-germans-converse-at-a-table-at-a-hunting-lodge.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-086-two-germans-converse-at-a-table-at-a-hunting-lodge.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34782 https://collections.ushmm.org/search/catalog/pa1163715
-- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc&t=262s
+- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc
 
 Two Germans converse at a table at a hunting lodge.
 
@@ -273,7 +283,7 @@ Look at this man. A glass of wine, a warm room, a relaxed smile. It is the winte
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-090-two-men-gather-for-drinks-in-a-hunting-lodge.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-090-two-men-gather-for-drinks-in-a-hunting-lodge.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34786 https://collections.ushmm.org/search/catalog/pa1163720
-- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc&t=272s
+- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc
 
 Two men gather for drinks in a hunting lodge.
 
@@ -287,7 +297,7 @@ Two men laugh at a joke we will never hear.
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-092-four-ss-officers-gather-for-drinks-in-a-hunting-lodge.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-092-four-ss-officers-gather-for-drinks-in-a-hunting-lodge.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34788 https://collections.ushmm.org/search/catalog/pa1163722
-- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc&t=22s
+- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc
 
 Four SS officers gather for drinks in a hunting lodge.
 
@@ -301,7 +311,7 @@ His friends sit around the table. SS officers, bottles of wine, cigarettes. A hu
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-095-ss-officers-gather-for-drinks-in-a-hunting-lodge.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-095-ss-officers-gather-for-drinks-in-a-hunting-lodge.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34790 https://collections.ushmm.org/search/catalog/pa1163724
-- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc&t=304s
+- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc
 
 SS officers gather for drinks in a hunting lodge.
 
@@ -315,7 +325,7 @@ A long table. Bottles everywhere. Höcker glued these pictures into his album, n
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-096-three-rows-of-german-soldiers-stand-at-attention-and-salute.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-096-three-rows-of-german-soldiers-stand-at-attention-and-salute.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34791 https://collections.ushmm.org/search/catalog/pa1163725
-- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc&t=389s
+- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc
 
 Three rows of German soldiers stand at attention and salute during a military funeral in Auschwitz.
 
@@ -329,7 +339,7 @@ Snow again, at Auschwitz. Three rows of German soldiers stand at attention, arms
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-097-germans-troops-in-three-long-columns-march-along-with-rifles.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-097-germans-troops-in-three-long-columns-march-along-with-rifles.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34792 https://collections.ushmm.org/search/catalog/pa1163726
-- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc&t=400s
+- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc
 
 Germans troops in three long columns march along with rifles shouldered during a military funeral near Auschwitz.
 
@@ -343,7 +353,7 @@ A military funeral. Troops march in long columns, rifles on their shoulders, beh
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-098-german-troops-stand-at-attention-alongside-a-row-of-coffins.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-098-german-troops-stand-at-attention-alongside-a-row-of-coffins.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34793 https://collections.ushmm.org/search/catalog/pa1163727
-- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc&t=410s
+- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc
 
 German troops stand at attention alongside a row of coffins during a military funeral near Auschwitz.
 
@@ -357,7 +367,7 @@ And here are the coffins. A long row of them, each one covered with a flag beari
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-100-auschwitz-personnel-including-many-physicians-enjoy-drinks-a.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-100-auschwitz-personnel-including-many-physicians-enjoy-drinks-a.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34795 https://collections.ushmm.org/search/catalog/pa1163729
-- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI&t=304s
+- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI
 
 Auschwitz personnel, including many physicians, enjoy drinks at an outdoor table drinking following a visit to a coal mine.
 
@@ -371,7 +381,7 @@ Another day, another table. Outside this time, in the sun, behind a brick buildi
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-101-ss-officers-including-several-ss-physicians-enjoy-drinks-aro.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-101-ss-officers-including-several-ss-physicians-enjoy-drinks-aro.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34796 https://collections.ushmm.org/search/catalog/pa1163730
-- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI&t=321s
+- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI
 
 SS officers, including several SS physicians, enjoy drinks around a table drinking following a visit to a coal mine.
 
@@ -385,7 +395,7 @@ Shirts open, jackets off, cigarettes. They look like workers on a lunch break.
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-105-ss-officer-karl-hoecker-stands-in-front-of-a-truck-with-a-do.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-105-ss-officer-karl-hoecker-stands-in-front-of-a-truck-with-a-do.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34799 https://collections.ushmm.org/search/catalog/pa1163733
-- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc&t=49s
+- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc
 
 SS officer Karl Hoecker stands in front of a truck with a double barreled shotgun during a hunting excursion.
 
@@ -399,7 +409,7 @@ In part one, you saw the summer pages of the Höcker Album. Now we open the last
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-106-ss-officers-carry-shotguns-during-a-winter-hunting-trip.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-106-ss-officers-carry-shotguns-during-a-winter-hunting-trip.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34800 https://collections.ushmm.org/search/catalog/pa1163735
-- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc&t=338s
+- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc
 
 SS officers carry shotguns during a winter hunting trip.
 
@@ -413,7 +423,7 @@ His companions wear hunting jackets and leather boots. They carry their guns lik
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-107-several-ss-officers-with-their-shotguns-gather-together-duri.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-107-several-ss-officers-with-their-shotguns-gather-together-duri.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34801 https://collections.ushmm.org/search/catalog/pa1163736
-- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc&t=349s
+- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc
 
 Several SS officers with their shotguns gather together during a winter hunting excursion.
 
@@ -427,7 +437,7 @@ They gather around the truck before the hunt. Backpacks, rifles, cigarettes in t
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-108-several-ss-officers-stand-with-their-shotguns-during-a-winte.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-108-several-ss-officers-stand-with-their-shotguns-during-a-winte.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34802 https://collections.ushmm.org/search/catalog/pa1163737
-- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc&t=358s
+- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc
 
 Several SS officers stand with their shotguns during a winter hunting excursion.
 
@@ -441,7 +451,7 @@ And here they stand in a line in the snow. On the ground in front of them lie th
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-109-nazi-officers-watch-as-commandant-richard-baer-exchanges-doc.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-109-nazi-officers-watch-as-commandant-richard-baer-exchanges-doc.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34803 https://collections.ushmm.org/search/catalog/pa1163738
-- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI&t=117s
+- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI
 
 Nazi officers watch as Commandant Richard Baer exchanges documents with Karl Bischoff during the dedication of the new SS hospital in Auschwitz.
 
@@ -455,7 +465,7 @@ In the center, Commandant Richard Baer exchanges the documents of the new buildi
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-111-nazi-officers-walk-towards-the-dedication-of-the-new-ss-hosp.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-111-nazi-officers-walk-towards-the-dedication-of-the-new-ss-hosp.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34805 https://collections.ushmm.org/search/catalog/pa1163740
-- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI&t=91s
+- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI
 
 Nazi officers walk towards the dedication of the new SS hospital in Auschwitz.
 
@@ -469,7 +479,7 @@ The first of September, nineteen forty four. A group of SS officers walks down a
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-112-nazi-officers-walk-towards-the-dedication-of-the-new-ss-hosp.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-112-nazi-officers-walk-towards-the-dedication-of-the-new-ss-hosp.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34806 https://collections.ushmm.org/search/catalog/pa1163741
-- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI&t=103s
+- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI
 
 Nazi officers walk towards the dedication of the new SS hospital in Auschwitz.
 
@@ -483,7 +493,7 @@ Officers, doctors, engineers. Polished boots, peaked caps, medals. Today the SS 
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-113-three-ss-officers-study-a-document-during-the-dedication-of.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-113-three-ss-officers-study-a-document-during-the-dedication-of.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34807 https://collections.ushmm.org/search/catalog/pa1163742
-- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI&t=158s
+- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI
 
 Three SS officers study a document during the dedication of the new SS hospital.
 
@@ -497,7 +507,7 @@ Three officers study a document together. Paperwork, signatures, approvals. This
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-117-three-ss-officers-stand-next-to-an-automobile-during-the-ded.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-117-three-ss-officers-stand-next-to-an-automobile-during-the-ded.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34811 https://collections.ushmm.org/search/catalog/pa1163747
-- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI&t=179s
+- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI
 
 Three SS officers stand next to an automobile during the dedication ceremonies of the new SS hospital.
 
@@ -511,7 +521,7 @@ An officer smiles at the camera, medals on his chest, next to a black car. The n
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-118-ss-officers-gather-for-the-dedication-ceremonies-of-the-new.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-118-ss-officers-gather-for-the-dedication-ceremonies-of-the-new.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34812 https://collections.ushmm.org/search/catalog/pa1163748
-- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI&t=196s
+- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI
 
 SS officers gather for the dedication ceremonies of the new SS hospital.
 
@@ -525,7 +535,7 @@ Officers stroll along the paths between the buildings, waiting for the speeches 
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-120-ss-officers-gather-for-the-dedication-ceremonies-of-the-new.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-120-ss-officers-gather-for-the-dedication-ceremonies-of-the-new.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34814 https://collections.ushmm.org/search/catalog/pa1163750
-- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI&t=203s
+- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI
 
 SS officers gather for the dedication ceremonies of the new SS hospital.
 
@@ -539,7 +549,7 @@ They talk in small groups. Among the guests that day were the most powerful doct
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-122-ss-officers-and-german-nurses-gather-during-the-dedication-c.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-122-ss-officers-and-german-nurses-gather-during-the-dedication-c.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34816 https://collections.ushmm.org/search/catalog/pa1163753
-- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI&t=225s
+- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI
 
 SS officers and German nurses gather during the dedication ceremony of the new SS hospital in Auschwitz.
 
@@ -553,7 +563,7 @@ And here are the German nurses. White aprons, dark dresses, smiles. They would w
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-123-ss-officers-and-german-nurses-attend-the-dedication-ceremony.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-123-ss-officers-and-german-nurses-attend-the-dedication-ceremony.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34817 https://collections.ushmm.org/search/catalog/pa1163754
-- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI&t=237s
+- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI
 
 SS officers and German nurses attend the dedication ceremony of the new SS hospital in Auschwitz.
 
@@ -567,7 +577,7 @@ They walk beside the officers, like guests at a wedding.
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-124-ss-officers-gather-for-drinks-following-the-dedication-of-th.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-124-ss-officers-gather-for-drinks-following-the-dedication-of-th.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34818 https://collections.ushmm.org/search/catalog/pa1163755
-- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI&t=276s
+- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI
 
 SS officers gather for drinks following the dedication of the new SS hospital in Auschwitz.
 
@@ -581,7 +591,7 @@ After the speeches, a party. Wine, beer, a wooden hall decorated with green bran
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-125-ss-officer-karl-hoecker-visits-a-coal-mine-near-auschwitz.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-125-ss-officer-karl-hoecker-visits-a-coal-mine-near-auschwitz.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34819 https://collections.ushmm.org/search/catalog/pa1163756
-- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI&t=351s
+- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI
 
 SS officer Karl Hoecker visits a coal mine near Auschwitz.
 
@@ -595,7 +605,7 @@ Here he is again, with his lamp and a walking stick, ready to go underground. A 
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-126-ss-officer-karl-hoecker-visits-a-coal-mine-in-jawischowitz-n.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-126-ss-officer-karl-hoecker-visits-a-coal-mine-in-jawischowitz-n.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34820 https://collections.ushmm.org/search/catalog/pa1163757
-- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI&t=335s
+- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI
 
 SS officer Karl Hoecker visits a coal mine in Jawischowitz near Auschwitz.
 
@@ -609,7 +619,7 @@ This is Höcker, sitting on a bench at the coal mine of Jawischowitz, a few kilo
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-127-a-large-group-of-ss-medical-personnel-visit-a-coal-mine-near.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-127-a-large-group-of-ss-medical-personnel-visit-a-coal-mine-near.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34826 https://collections.ushmm.org/search/catalog/pa1163758
-- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI&t=46s
+- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI
 
 A large group of SS medical personnel visit a coal mine near Auschwitz following the dedication of the SS Lazerette.
 
@@ -623,7 +633,7 @@ This is part three of the Höcker Album. The SS opens a new hospital for itself,
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-128-a-large-group-of-ss-officers-visit-a-coal-mine-near-auschwit.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-128-a-large-group-of-ss-officers-visit-a-coal-mine-near-auschwit.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34827 https://collections.ushmm.org/search/catalog/pa1163759
-- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI&t=13s
+- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI
 
 A large group of SS officers visit a coal mine near Auschwitz.
 
@@ -637,7 +647,7 @@ They are not miners. They are SS doctors and officers from Auschwitz, on a visit
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-129-two-ss-officers-visit-a-coal-mine-near-auschwitz.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-129-two-ss-officers-visit-a-coal-mine-near-auschwitz.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34828 https://collections.ushmm.org/search/catalog/pa1163760
-- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI&t=390s
+- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI
 
 Two SS officers visit a coal mine near Auschwitz.
 
@@ -665,7 +675,7 @@ Look at these men. Miner's helmets, lamps on their belts, big smiles. They look 
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-001-group-portrait-of-nazi-officers-standing-in-front-of-a-build.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-001-group-portrait-of-nazi-officers-standing-in-front-of-a-build.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34578 https://collections.ushmm.org/search/catalog/pa1163633
-- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=401s
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q
 
 Group portrait of Nazi officers standing in front of a building in Solahutte, the SS retreat outside of Auschwitz. Among those pictured are Franz Hoessler (front) and Karl Hoecker (third from the right). Also pictured on the far right is SS-Obersturmführer Max Sell (served from 1943 to1945 first Arbeitseinsatzführer in Auschwitz and afterwards in Mittelbau-Dora.) Also pictured in the back center is scha. Hermann Baltasar Buch (30.12.1896-10.07.1959). From 1943 until September 1944 Buch was in charge of the crematory IV in Birkenau. [Based on the officers visiting Solahutte, we surmise that the photographs were taken to honor Rudolf Hoess who completed his tenure as garrison senior on July 29.]
 
@@ -679,7 +689,7 @@ In this group stands Hermann Buch. Until September nineteen forty four, he was i
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-006-ss-officer-karl-hoecker-relaxes-with-women-in-lounge-chairs.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-006-ss-officer-karl-hoecker-relaxes-with-women-in-lounge-chairs.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34582 https://collections.ushmm.org/search/catalog/pa1163582
-- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=259s
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q
 
 SS officer Karl Hoecker relaxes with women in lounge chairs on the deck of the retreat in Solahuette. The original caption reads "On the terrace of the lodge".
 
@@ -693,7 +703,7 @@ And here is Höcker, on the terrace of the lodge, stretched out in a deck chair,
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-007-ss-officers-together-with-women-and-a-baby-relax-on-lounge-c.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-007-ss-officers-together-with-women-and-a-baby-relax-on-lounge-c.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34583 https://collections.ushmm.org/search/catalog/pa1163583
-- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=272s
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q
 
 SS officers together with women and a baby relax on lounge chairs on a deck in Solahuette. The original caption reads "On the terrace of the lodge".
 
@@ -721,7 +731,7 @@ Look at their faces. They are laughing. Young women, officers in uniform, a man 
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-011-nazi-officers-and-female-auxiliaries-helferinnen-run-down-a.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-011-nazi-officers-and-female-auxiliaries-helferinnen-run-down-a.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34586 https://collections.ushmm.org/search/catalog/pa1163586
-- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=17s
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q
 
 Nazi officers and female auxiliaries (Helferinnen) run down a wooden bridge in Solahuette. The man on the right carries an accordion. Karl Hoecker is pictured in the center. The original caption "Regen aus heiteren Himmel" [Suddenly, it started to rain.]
 
@@ -735,7 +745,7 @@ It looks like a holiday picture. A company trip. Something you could find in you
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-013-nazi-officers-and-female-auxiliaries-helferinnen-run-down-a.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-013-nazi-officers-and-female-auxiliaries-helferinnen-run-down-a.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34587 https://collections.ushmm.org/search/catalog/pa1163587
-- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=42s
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q
 
 Nazi officers and female auxiliaries (Helferinnen) run down a wooden bridge in Solahuette. The man on the right carries an accordion. Karl Hoecker is pictured in the center. The original caption "Regen aus heiteren Himmel" [Suddenly, it started to rain.]
 
@@ -749,7 +759,7 @@ This is the Höcker Album. One hundred and sixteen photographs taken by the SS, 
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-015-ss-officers-oswald-pohl-left-and-ernst-schmauser-center-visi.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-015-ss-officers-oswald-pohl-left-and-ernst-schmauser-center-visi.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34589 https://collections.ushmm.org/search/catalog/pa1163589
-- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=440s
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q
 
 SS officers Oswald Pohl (left) and Ernst Schmauser (center) visit Auschwitz. Josef Kramer is pictured on the far left partially obscured. The original caption reads: "SS Ogrupf. Pohl and Schmauser in Auschwitz, 1944."
 
@@ -763,7 +773,7 @@ Oswald Pohl came too. He ran the SS office that managed every concentration camp
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-016-ss-general-oswald-pohl-pays-an-official-visit-to-auschwitz.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-016-ss-general-oswald-pohl-pays-an-official-visit-to-auschwitz.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34590 https://collections.ushmm.org/search/catalog/pa1163590
-- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=128s
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q
 
 SS General Oswald Pohl pays an official visit to Auschwitz. He is talking to Auschwitz Commandant Richard Baer who had previously served as Pohl's adjutant.
 
@@ -777,7 +787,7 @@ The adjutant was the commandant's right hand. He handled the orders, the paperwo
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-018-ss-general-oswald-pohl-pays-an-official-visit-to-auschwitz.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-018-ss-general-oswald-pohl-pays-an-official-visit-to-auschwitz.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34592 https://collections.ushmm.org/search/catalog/pa1163592
-- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=448s
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q
 
 SS General Oswald Pohl pays an official visit to Auschwitz.
 
@@ -791,8 +801,8 @@ For Pohl, the camps were a business: the slave labor of the prisoners, and the m
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-019-portrait-of-ss-officer-karl-hoecker-with-his-sleeves-rolled.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-019-portrait-of-ss-officer-karl-hoecker-with-his-sleeves-rolled.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34593 https://collections.ushmm.org/search/catalog/pa1163593
-- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=93s
-- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc&t=525s
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q
+- Video: The Last Pictures of the Auschwitz SS: Christmas 1944 in Color (Höcker Album Part 2) https://www.youtube.com/watch?v=TAFBzIv7pFc
 
 Portrait of SS officer Karl Hoecker with his sleeves rolled up standing in front of an air-raid shelter.
 
@@ -806,7 +816,7 @@ This is the man who made the album. Karl Höcker. Thirty two years old. Before t
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-021-air-force-general-erich-quade-visits-auschwitz-to-deliver-a.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-021-air-force-general-erich-quade-visits-auschwitz-to-deliver-a.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34594 https://collections.ushmm.org/search/catalog/pa1163594
-- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=422s
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q
 
 Air Force General Erich Quade visits Auschwitz to deliver a lecture entitled "Germany's Aerial Warfare Leadership". Also pictured are SS officers Richard Baer, Karl Hoecker and Rudolf Hoess. Picture taken at the Fuehrerheim in Auschwitz.
 
@@ -820,7 +830,7 @@ The album also shows the official life of the camp. On the first of June, ninete
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-027-nazi-troops-stand-at-attention-during-the-dedication-of-the.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-027-nazi-troops-stand-at-attention-during-the-dedication-of-the.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34600 https://collections.ushmm.org/search/catalog/pa1163600
-- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=457s
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q
 
 Nazi troops stand at attention during the dedication of the new SS hospital in Auschwitz. The official caption reads "Einweihung des SS-Lazarettes in Auschwitz" (Dedication of the SS Hospital in Auschwitz). Pictured is the entrance to the SS hospital with gate, gate house and flag posts.
 
@@ -834,7 +844,7 @@ On the first of September, nineteen forty four, the SS opened a brand new hospit
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-030-nazi-officers-and-ss-physicians-arrive-for-the-dedication-of.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-030-nazi-officers-and-ss-physicians-arrive-for-the-dedication-of.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34650 https://collections.ushmm.org/search/catalog/pa1163603
-- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=469s
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q
 
 Nazi officers and SS physicians arrive for the dedication of a new SS hospital in Auschwitz. The official caption reads "Einweihung des SS-Lazarettes in Auschwitz" (Dedication of the SS Hospital in Auschwitz).
 
@@ -848,7 +858,7 @@ Officers and SS doctors arrived for the ceremony. Flags. Troops standing at atte
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-031-nazi-officers-stand-in-a-row-as-two-officers-salute-each-oth.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-031-nazi-officers-stand-in-a-row-as-two-officers-salute-each-oth.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34657 https://collections.ushmm.org/search/catalog/pa1163604
-- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=507s
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q
 
 Nazi officers stand in a row as two officers salute each other during the dedication of the new SS hospital in Auschwitz. The original caption reads "Die Ubergabe" (the handover).
 
@@ -862,8 +872,8 @@ Speeches. Salutes. A handshake.
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-032-nazi-officers-watch-the-presentation-of-a-document-during-th.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-032-nazi-officers-watch-the-presentation-of-a-document-during-th.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34658 https://collections.ushmm.org/search/catalog/pa1163605
-- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=477s
-- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI&t=260s
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q
+- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI
 
 Nazi officers watch the presentation of a document during the dedication of the new SS hospital in Auschwitz. The original caption reads "Die Ubergabe" (the handover). The ceremony marks the transfer of documents and authority from the construction department to the camp upon completion of the project. Commandant Richard Baer stands on the far left. Karl Bischoff, head of construction in Silesia, is receiving the official documents from (most probably Werner Jothann) in preparation for handing them to Baer. Karl Moeckel is looking down at the exchange of documents. Also pictured are Drs. Enno Lolling, Eduard Wirths and Carl Clauberg. Heinz Baumkoetter is in the back looking up slightly.
 
@@ -877,7 +887,7 @@ Here the documents of the new building are handed over. Among the men watching a
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-034-ss-officer-karl-hoecker-pets-his-dog.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-034-ss-officer-karl-hoecker-pets-his-dog.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34737 https://collections.ushmm.org/search/catalog/pa1163607
-- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=108s
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q
 
 SS officer Karl Hoecker pets his dog. The original caption reads "Mein Schaeferhund ,Favorit'" [My Shephard dog ,Favorit'].
 
@@ -891,7 +901,7 @@ He joined the SS in nineteen thirty three. He served at Neuengamme, then at Majd
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-037-an-accordionist-leads-a-sing-along-for-ss-officers-at-their.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-037-an-accordionist-leads-a-sing-along-for-ss-officers-at-their.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34739 https://collections.ushmm.org/search/catalog/pa1163609
-- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=315s
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q
 
 An accordionist leads a sing-along for SS officers at their retreat at Solahuette outside Auschwitz. Pictured in the front row are Karl Hoecker, Otto Moll, Rudolf Hoess, Richard Baer, Josef Kramer (standing slightly behind Hoessler and partially obscured), Franz Hoessler, Josef Mengele, Anton Thumann, and Walter Schmidetzki. Hermann Buch is in the center. Konrad Wiegand, head of the Fahrbereitschaft (car and truck pool) is in the middle. [Based on the officers visiting Solahutte, we surmise that the photographs were taken to honor Rudolf Hoess who completed his tenure as garrison senior on July 29.]
 
@@ -905,7 +915,7 @@ This may be the most important photograph in the album. Dozens of SS officers on
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-039-a-group-of-nazi-officers-stand-in-front-of-a-building-in-sol.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-039-a-group-of-nazi-officers-stand-in-front-of-a-building-in-sol.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34740 https://collections.ushmm.org/search/catalog/pa1163610
-- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=382s
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q
 
 A group of Nazi officers stand in front of a building in Solahuette, the SS retreat outside of Auschwitz. Pictured facing the camera, second from the left, is Karl Hoecker. Next to him is SS-Obersturmführer Max Sell, between 1943 and 1945 first Arbeitseinsatzführer in Auschwitz and afterwards in Mittelbau-Dora. [Based on the officers visiting Solahutte, we surmise that the photographs were taken to honor Rudolf Hoess who completed his tenure as garrison senior on July 29.]
 
@@ -919,7 +929,7 @@ Why were they all there? The museum believes these photos were taken to honor Ru
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-040-nazi-officers-stand-on-a-terrace-of-solahuette-the-ss-retrea.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-040-nazi-officers-stand-on-a-terrace-of-solahuette-the-ss-retrea.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34741 https://collections.ushmm.org/search/catalog/pa1163611
-- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=350s
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q
 
 Nazi officers stand on a terrace of Solahuette, the SS retreat outside of Auschwitz. Pictured on the far left if Dr. Josef Mengele. Pictured on the right are Commandant Richard Baer and his adjutant Karl Hoecker. [Based on the officers visiting Solahutte, we surmise that the photographs were taken to honor Rudolf Hoess who completed his tenure as garrison senior on July 29.]
 
@@ -933,7 +943,7 @@ Here is Mengele again, on the far left, on the terrace of the lodge. Before this
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-041-nazi-officers-stand-on-a-terrace-of-solahuette-the-ss-retrea.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-041-nazi-officers-stand-on-a-terrace-of-solahuette-the-ss-retrea.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34742 https://collections.ushmm.org/search/catalog/pa1163613
-- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=367s
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q
 
 Nazi officers stand on a terrace of Solahuette, the SS retreat outside of Auschwitz. Pictured on the far left is Josef Kramer (back to camera) and Dr. Josef Mengele, Commandant Richard Baer, his adjutant Karl Hoecker and Walter Schmidetzki. [Based on the officers visiting Solahutte, we surmise that the photographs were taken to honor Rudolf Hoess who completed his tenure as garrison senior on July 29.]
 
@@ -947,7 +957,7 @@ He stands with Baer and Höcker, relaxed, at ease. At the ramp of Birkenau, this
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-042-dedication-of-the-new-ss-hospital-in-auschwitz.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-042-dedication-of-the-new-ss-hospital-in-auschwitz.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34744 https://collections.ushmm.org/search/catalog/pa1163615
-- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=512s
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q
 
 Dedication of the new SS hospital in Auschwitz. The original caption reads "Die Ubergabe" (the handover). The ceremony marks the transfer of documents and authority from the construction department to the camp upon completion of the project.
 
@@ -961,8 +971,8 @@ Under these pictures, Höcker wrote two words: The handover. On the other side o
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-043-dr-lolling-shakes-the-hand-of-dr-eduard-wirths-during-the-de.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-043-dr-lolling-shakes-the-hand-of-dr-eduard-wirths-during-the-de.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34745 https://collections.ushmm.org/search/catalog/pa1163616
-- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=493s
-- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI&t=212s
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q
+- Video: The SS Photo Album Pictures of Auschwitz Part 3: The Doctors and the Coal Mine https://www.youtube.com/watch?v=FRiUiwj_unI
 
 Dr. Lolling shakes the hand of Dr. Eduard Wirths during the dedication of the new SS hospital in Auschwitz. The original caption reads "Die Ubergabe" (the handover). The ceremony marks the transfer of documents and authority from the construction department to the camp upon completion of the project. Next to Dr. Wirths is Karl Bischoff, head of construction in Silesia. Standing in the background, between the doctors, (is probably August Harbaum, adjutant to Richard Gluecks). Standing on the left with his back to the camera is Rudolf Hoess. Dr. Wirths also received his promotion to Sturmbannfuehrer and decorated with the War Service Cross 1st Class at the same time and this might be what is being portrayed here.
 
@@ -976,7 +986,7 @@ Doctor Lolling shakes hands with Doctor Wirths, the chief physician of Auschwitz
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-046-ss-officer-karl-hoecker-shakes-hands-with-his-dog-favorit.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-046-ss-officer-karl-hoecker-shakes-hands-with-his-dog-favorit.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34747B https://collections.ushmm.org/search/catalog/pa1166322
-- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=154s
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q
 
 SS officer Karl Hoecker shakes hands with his dog Favorit.
 
@@ -990,7 +1000,7 @@ Under pictures like this one, he wrote: My shepherd dog, Favorit.
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-047-ss-officer-karl-hoecker-pets-his-dog-favorit.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-047-ss-officer-karl-hoecker-pets-his-dog-favorit.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34747 https://collections.ushmm.org/search/catalog/pa1163620
-- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=160s
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q
 
 SS officer Karl Hoecker pets his dog, Favorit.
 
@@ -1004,7 +1014,7 @@ A man playing with his dog in the sun. A normal picture. And that is exactly wha
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-049-a-view-from-above-of-a-building-and-surrounding-grounds-of-s.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-049-a-view-from-above-of-a-building-and-surrounding-grounds-of-s.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34749 https://collections.ushmm.org/search/catalog/pa1163622
-- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=187s
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q
 
 A view from above of a building and surrounding grounds of Solahuette, the SS retreat outside of Auschwitz.
 
@@ -1018,7 +1028,7 @@ Look at this place. A wooden lodge in the mountains, by the Sola river, surround
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-064-members-of-the-ss-helferinnen-female-auxiliaries-arrive-by-b.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-064-members-of-the-ss-helferinnen-female-auxiliaries-arrive-by-b.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34763 https://collections.ushmm.org/search/catalog/pa1163639
-- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=200s
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q
 
 Members of the SS Helferinnen (female auxiliaries) arrive by bus at Solahuette, the SS retreat near Auschwitz. The original caption reads "Mit den SS Maiden auf der Solahuette 22.7.44" [with the SS maiden in Solahuette 22.7.44].
 
@@ -1032,7 +1042,7 @@ It was a retreat for the men and women of the Auschwitz garrison. A reward. A pl
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hoecker-album-065-members-of-the-ss-helferinnen-female-auxiliaries-arrive-by-b.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hoecker-album/hoecker-album-065-members-of-the-ss-helferinnen-female-auxiliaries-arrive-by-b.jpg
 - Original: United States Holocaust Memorial Museum (USHMM), Höcker Album USHMM photograph #34764 https://collections.ushmm.org/search/catalog/pa1163640
-- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q&t=216s
+- Video: Pictures of Auschwitz the SS Took of Themselves: The Höcker Album in Color https://www.youtube.com/watch?v=6RboXS6ld_Q
 
 Members of the SS Helferinnen (female auxiliaries) arrive by bus at Solahuette, the SS retreat near Auschwitz. Karl Hoecker is pictured in the second row, left. The original caption reads "Mit den SS Maiden auf der Solahuette 22.7.44" [with the SS maiden in Solahuette 22.7.44].
 
@@ -2268,7 +2278,7 @@ One of the young officers was Ivan Martynushkin, a twenty-year-old lieutenant. D
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-001-general-dwight-eisenhower-and-general-troy-middleton-tour-th.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-001-general-dwight-eisenhower-and-general-troy-middleton-tour-th.jpg
 - Original: United States Holocaust Memorial Museum, Photograph 73714 Buchenwald Eisenhower 73714.jpg https://commons.wikimedia.org/wiki/File:Buchenwald_Eisenhower_73714.jpg
-- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=202s
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY
 
 General Dwight Eisenhower and General Troy Middleton tour the newly liberated Ohrdruf concentration camp. General Troy Middleton is commanding general of the VIII Corps, Third U.S. Army.
 
@@ -2282,7 +2292,7 @@ He walked through every part of the camp. He wanted to see everything, so that n
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-002-an-american-soldier-poses-next-to-an-effigy-of-hitler-hangin.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-002-an-american-soldier-poses-next-to-an-effigy-of-hitler-hangin.jpg
 - Original: United States Holocaust Memorial Museum, Photograph 74975 Buchenwald Hitler Effigy 74975.jpg https://commons.wikimedia.org/wiki/File:Buchenwald_Hitler_Effigy_74975.jpg
-- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=312s
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY
 
 An American soldier poses next to an effigy of Hitler hanging in front of a barracks in the Buchenwald concentration camp. Grafitti on the side of a barracks reads "Hitler must die for Germany to live".
 
@@ -2296,7 +2306,7 @@ Someone hung an effigy of Hitler in front of a barracks. On the wall, the prison
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-003-view-through-the-barbed-wire-fence-of-survivors-gathered-out.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-003-view-through-the-barbed-wire-fence-of-survivors-gathered-out.jpg
 - Original: United States Holocaust Memorial Museum, Photograph 60627 Buchenwald Survivors 60627.jpg https://commons.wikimedia.org/wiki/File:Buchenwald_Survivors_60627.jpg
-- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=34s
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY
 
 View through the barbed wire fence of survivors gathered outside a row of barracks in the newly liberated Buchenwald concentration camp.
 
@@ -2310,7 +2320,7 @@ These are the real pictures of Buchenwald, and the original film of its liberati
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-004-patients-in-a-hospital-at-the-buchenwald-concentration-camp.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-004-patients-in-a-hospital-at-the-buchenwald-concentration-camp.jpg
 - Original: Wikimedia Commons Hospital at Buchenwald concentration camp 2.png https://commons.wikimedia.org/wiki/File:Hospital_at_Buchenwald_concentration_camp_2.png
-- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=323s
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY
 
 Patients in a hospital at the Buchenwald concentration camp near Weimar, Germany, after the camp was liberated by the Allies.
 
@@ -2324,7 +2334,7 @@ The sick were taken to the camp hospital. Even after liberation, many were too w
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-005-margaret-bourke-white-shortly-after-the-liberation-of-buchen.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-005-margaret-bourke-white-shortly-after-the-liberation-of-buchen.jpg
 - Original: Wikimedia Commons Margaret Bourke-White 2.png https://commons.wikimedia.org/wiki/File:Margaret_Bourke-White_2.png
-- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=449s
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY
 
 Margaret Bourke-White shortly after the liberation of Buchenwald concentration camp.
 
@@ -2338,7 +2348,7 @@ Photographers and reporters came. Margaret Bourke-White of Life magazine photogr
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-006-american-soldiers-with-a-stockpile-of-german-arms-and-ammuni.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-006-american-soldiers-with-a-stockpile-of-german-arms-and-ammuni.jpg
 - Original: United States Holocaust Memorial Museum, Photograph 62133 Buchenwald Ammunition 62133.jpg https://commons.wikimedia.org/wiki/File:Buchenwald_Ammunition_62133.jpg
-- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=499s
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY
 
 American soldiers with a stockpile of German arms and ammunition at the gate to Buchenwald. The ammunition was part of a cache of arms taken from SS guards. Survivors in the background are being transported to a DP camp, where they will be segregated according to nationality, and await repatriation.
 
@@ -2352,7 +2362,7 @@ By June, the survivors were being taken to camps for displaced persons, to wait 
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-007-five-handicapped-jewish-prisoners-photographed-for-propagand.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-007-five-handicapped-jewish-prisoners-photographed-for-propagand.jpg
 - Original: United States Holocaust Memorial Museum, Photograph 13132 Buchenwald Disabled Jews 13132.jpg https://commons.wikimedia.org/wiki/File:Buchenwald_Disabled_Jews_13132.jpg
-- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=122s
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY
 
 Five handicapped Jewish prisoners, photographed for propaganda purposes, who arrived in Buchenwald after Kristallnacht.
 
@@ -2366,7 +2376,7 @@ After Kristallnacht, in November nineteen thirty-eight, nearly ten thousand Jewi
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-008-survivors-look-out-the-window-of-the-hospital-barracks-of-th.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-008-survivors-look-out-the-window-of-the-hospital-barracks-of-th.jpg
 - Original: United States Holocaust Memorial Museum, Photograph 75026 Buchenwald Hospital 75026.jpg https://commons.wikimedia.org/wiki/File:Buchenwald_Hospital_75026.jpg
-- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=331s
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY
 
 Survivors look out the window of the hospital barracks of the Buchenwald concentration camp. William B. Duff served in the 117th Infantry Medical Detachment as a surgical technician. He participated in the invasion of Normandy and the fighting in Northern France, the Rhineland, Central Europe, and
 
@@ -2380,7 +2390,7 @@ From the hospital windows, the survivors watched the soldiers who had set them f
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-009-the-prisoners-orchestra-in-buchenwald-concentration-camp.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-009-the-prisoners-orchestra-in-buchenwald-concentration-camp.jpg
 - Original: United States Holocaust Memorial Museum, Photograph 85881 Buchenwald Orchestra 85881.jpg https://commons.wikimedia.org/wiki/File:Buchenwald_Orchestra_85881.jpg
-- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=134s
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY
 
 The prisoners' orchestra in Buchenwald concentration camp.
 
@@ -2394,7 +2404,7 @@ The camp had a prisoners' orchestra. It played while the work columns marched ou
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-010-newly-arrived-polish-prisoners-lined-up-for-registration-in.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-010-newly-arrived-polish-prisoners-lined-up-for-registration-in.jpg
 - Original: United States Holocaust Memorial Museum, Photograph 13127 Buchenwald Prisoners Arrival 13127.jpg https://commons.wikimedia.org/wiki/File:Buchenwald_Prisoners_Arrival_13127.jpg
-- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=112s
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY
 
 Newly arrived Polish prisoners lined up for registration in Buchenwald concentration camp.
 
@@ -2408,7 +2418,7 @@ These Polish prisoners were photographed on arrival, lined up for registration, 
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-011-8-year-old-israel-meir-lau-leaving-the-buchenwald-nazi-conce.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-011-8-year-old-israel-meir-lau-leaving-the-buchenwald-nazi-conce.jpg
 - Original: Wikimedia Commons 8 YEAR OLD ISRAEL MEIR LAU LEAVING THE "BUCHENWALD" NAZI CONCENTRATION CAMP, AFTER ITS LIBERATION. IN THE BACKGROUND, HIS BROTHER, NAFTALI LAVIE. ישראD608-037.jpg https://commons.wikimedia.org/wiki/File:8_YEAR_OLD_ISRAEL_MEIR_LAU_LEAVING_THE_"BUCHENWALD"_NAZI_CONCENTRATION_CAMP,_AFTER_ITS_LIBERATION._IN_THE_BACKGROUND,_HIS_BROTHER,_NAFTALI_LAVIE._ישראD608-037.jpg
-- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=357s
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY
 
 Eight-year-old Israel Meir Lau leaving the Buchenwald concentration camp after the liberation. He later became Chief Rabbi of Israel.
 
@@ -2422,7 +2432,7 @@ This is Israel Meir Lau. He was not yet eight years old, one of the youngest. Ye
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-012-the-american-flag-flying-at-half-mast-in-buchenwald-thuringi.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-012-the-american-flag-flying-at-half-mast-in-buchenwald-thuringi.jpg
 - Original: United States Holocaust Memorial Museum, Photograph 23060 Buchenwald American Flag 23060.jpg https://commons.wikimedia.org/wiki/File:Buchenwald_American_Flag_23060.jpg
-- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=467s
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY
 
 The American flag flying at half mast in Buchenwald, Thuringia, Germany.
 
@@ -2447,7 +2457,7 @@ Three American soldiers from the 6th Armored Division pose in front of a buildin
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-014-american-chaplain-rabbi-hershel-schaecter-conducts-the-servi.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-014-american-chaplain-rabbi-hershel-schaecter-conducts-the-servi.jpg
 - Original: United States Holocaust Memorial Museum, Photograph 26278 Buchenwald Religious Services 26278.jpg https://commons.wikimedia.org/wiki/File:Buchenwald_Religious_Services_26278.jpg
-- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=489s
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY
 
 American chaplain Rabbi Hershel Schaecter conducts the service of the first day of Shavuoth,for Buchenwald survivors shortly after liberation. Pictured in the first row wearing shorts is Robert Buechler, while the youth sitting in front of the lecturn, looking back at the camera, is Stefan Jakubowi
 
@@ -2461,7 +2471,7 @@ In May, an American Army chaplain, Rabbi Herschel Schacter, held a Shavuot servi
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-015-buchenwald-the-sign-says-the-german-political-prisoners-welc.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-015-buchenwald-the-sign-says-the-german-political-prisoners-welc.jpg
 - Original: German Federal Archives (Bundesarchiv) Bundesarchiv Bild 146-1978-134-25A, Buchenwald, Konzentrationslager.jpg https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1978-134-25A,_Buchenwald,_Konzentrationslager.jpg
-- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=252s
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY
 
 Buchenwald. The sign says "The German political prisoners welcome their American friends
 
@@ -2475,7 +2485,7 @@ A banner went up. The German political prisoners welcome their American friends.
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-016-buchenwald-a-view-of-the-camp.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-016-buchenwald-a-view-of-the-camp.jpg
 - Original: German Federal Archives (Bundesarchiv) Bundesarchiv Bild 146-1988-001-27, Buchenwald, Konzentrationslager.jpg https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1988-001-27,_Buchenwald,_Konzentrationslager.jpg
-- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=90s
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY
 
 Buchenwald. A view of the camp.
 
@@ -2489,7 +2499,7 @@ It became one of the largest concentration camps inside Germany. More than a qua
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-017-ilse-koch-wife-of-karl-koch-who-was-commandant-of-the-concen.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-017-ilse-koch-wife-of-karl-koch-who-was-commandant-of-the-concen.jpg
 - Original: Stiftung Gedenkstätten Buchenwald und Mittelbau-Dora Ilse Koch.jpg https://commons.wikimedia.org/wiki/File:Ilse_Koch.jpg
-- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=144s
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY
 
 Ilse Koch, wife of Karl Koch who was commandant of the concentration camp at Buchenwald
 
@@ -2503,7 +2513,7 @@ Its first commandant, Karl Koch, and his wife Ilse became infamous for their cru
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-018-liberated-inmates-talking-to-american-soldiers.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-018-liberated-inmates-talking-to-american-soldiers.jpg
 - Original: Wikimedia Commons Liberated inmates talking to American soldiers.jpg https://commons.wikimedia.org/wiki/File:Liberated_inmates_talking_to_American_soldiers.jpg
-- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=547s
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY
 
 Liberated inmates talking to American soldiers
 
@@ -2517,7 +2527,7 @@ The soldiers who opened the gate never forgot what they saw. And the survivors m
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-019-survivors-of-buchenwald.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-019-survivors-of-buchenwald.jpg
 - Original: U.S. Army Signal Corps P31 SURVIVORS OF BUCHENWALD.jpg https://commons.wikimedia.org/wiki/File:P31_SURVIVORS_OF_BUCHENWALD.jpg
-- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=556s
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY
 
 SURVIVORS OF BUCHENWALD
 
@@ -2531,7 +2541,7 @@ These are the pictures of Buchenwald. These were the people. Every number was on
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-020-colonel-hayden-sears-right-poses-with-a-group-of-survivors-i.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-020-colonel-hayden-sears-right-poses-with-a-group-of-survivors-i.jpg
 - Original: United States Holocaust Memorial Museum, Photograph 45049 Buchenwald Ohrdruf Survivors 45049.jpg https://commons.wikimedia.org/wiki/File:Buchenwald_Ohrdruf_Survivors_45049.jpg
-- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=181s
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY
 
 Colonel Hayden Sears (right) poses with a group of survivors in the newly liberated Ohrdruf concentration camp.
 
@@ -2545,7 +2555,7 @@ It was the first Nazi camp liberated by the United States Army. Colonel Hayden S
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-021-a-survivor-of-the-buchenwald-concentration-camp-displays-his.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-021-a-survivor-of-the-buchenwald-concentration-camp-displays-his.jpg
 - Original: United States Holocaust Memorial Museum, Photograph 59963 Buchenwald Survivor Tattoo 59963.jpg https://commons.wikimedia.org/wiki/File:Buchenwald_Survivor_Tattoo_59963.jpg
-- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=286s
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY
 
 A survivor of the Buchenwald concentration camp displays his tattooed arm. "During the Holocaust, concentration camp prisoners received tattoos only at one location, the Auschwitz concentration camp complex," not at Buchenwald or other concentration camps, according to the Holocaust Encyclopedia.
 
@@ -2559,7 +2569,7 @@ This survivor showed the number on his arm. It came from Auschwitz. In January, 
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-022-portrait-of-four-young-survivors-in-buchenwald-concentration.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-022-portrait-of-four-young-survivors-in-buchenwald-concentration.jpg
 - Original: United States Holocaust Memorial Museum, Photograph 04464 Buchenwald Survivors 04464.jpg https://commons.wikimedia.org/wiki/File:Buchenwald_Survivors_04464.jpg
-- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=369s
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY
 
 Portrait of four young survivors in Buchenwald concentration camp.
 
@@ -2573,7 +2583,7 @@ Among the older boys was a sixteen-year-old from Romania named Elie Wiesel. His 
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-023-survivors-sit-in-multi-tiered-bunks-in-a-barracks-in-the-new.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-023-survivors-sit-in-multi-tiered-bunks-in-a-barracks-in-the-new.jpg
 - Original: United States Holocaust Memorial Museum, Photograph 04585 Buchenwald Survivors 04585.jpg https://commons.wikimedia.org/wiki/File:Buchenwald_Survivors_04585.jpg
-- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=267s
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY
 
 Survivors sit in multi-tiered bunks in a barracks in the newly liberated Buchenwald concentration camp.
 
@@ -2587,7 +2597,7 @@ In the barracks, the survivors lay on wooden bunks, stacked one above the other.
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-024-newly-liberated-inmates-crowd-into-a-barracks-in-buchenwald.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-024-newly-liberated-inmates-crowd-into-a-barracks-in-buchenwald.jpg
 - Original: United States Holocaust Memorial Museum, Photograph 09763 Buchenwald Survivors 09763.jpg https://commons.wikimedia.org/wiki/File:Buchenwald_Survivors_09763.jpg
-- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=274s
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY
 
 Newly liberated inmates crowd into a barracks in Buchenwald. Original caption reads, "Photograph of a barracks in the German prison camp at Weimar, Germany, shows the crowded living conditions of the prisoners. The building, which would normally house 50 people, was occupied by about 350. The camp
 
@@ -2601,7 +2611,7 @@ A barracks built for fifty men held about three hundred and fifty.
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-025-survivors-in-a-barracks-enjoy-bowls-of-soup-given-to-them-by.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-025-survivors-in-a-barracks-enjoy-bowls-of-soup-given-to-them-by.jpg
 - Original: United States Holocaust Memorial Museum, Photograph 12074 Buchenwald Survivors 12074.jpg https://commons.wikimedia.org/wiki/File:Buchenwald_Survivors_12074.jpg
-- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=279s
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY
 
 Survivors in a barracks enjoy bowls of soup given to them by the U.S. Army after the liberation of the Buchenwald concentration camp.
 
@@ -2615,7 +2625,7 @@ The soldiers brought soup. For many, it was the first real meal in months.
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-026-general-notes-use-war-and-conflict-number-1262-when-ordering.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-026-general-notes-use-war-and-conflict-number-1262-when-ordering.jpg
 - Original: U.S. National Archives and Records Administration These Jewish children are on their way to Palestine after having been released from the Buchenwald Concentration... - NARA - 531300.tif https://commons.wikimedia.org/wiki/File:These_Jewish_children_are_on_their_way_to_Palestine_after_having_been_released_from_the_Buchenwald_Concentration..._-_NARA_-_531300.tif
-- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=406s
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY
 
 Jewish children, survivors of Buchenwald, on their way to Palestine, 5 June 1945.
 
@@ -2629,7 +2639,7 @@ These Jewish children were on their way to Palestine.
 - Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/buchenwald-liberation-027-25133-25245.html
 - Image: https://superaplicativos.github.io/ww2-colorized-photos/images/buchenwald-liberation/buchenwald-liberation-027-25133-25245.jpg
 - Original: Government Press Office (Israel), photograph by Zoltan Kluger על סיפון האונייה "מטארואה" - פליטים מבוכנוואלד משחקים דומינו-ZKlugerPhotos-00132qa-0907170685138bbf.jpg https://commons.wikimedia.org/wiki/File:על_סיפון_האונייה_"מטארואה"_-_פליטים_מבוכנוואלד_משחקים_דומינו-ZKlugerPhotos-00132qa-0907170685138bbf.jpg
-- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY&t=411s
+- Video: Pictures of Buchenwald: The Liberation Film (April 1945) Restored in Color https://www.youtube.com/watch?v=smgrIJKPPWY
 
 Young refugees from Buchenwald on the deck of the ship Mataroa, arriving in Haifa in July 1945. Photograph by Zoltan Kluger.
 
@@ -7494,4 +7504,1348 @@ Crematorium Auschwitz 23 august 1944. Real historical photograph, restored and c
 - Video: The Amber Room Vanished in 27 Crates in Color https://www.youtube.com/watch?v=VLhkG7zpiVI
 
 65 13 wilhelm gustloff bundesarchiv b 145 bild p094443 stettin wilhelm gustloff als, restored in color.
+
+### RHA-001: 02 rudolf h
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Rudolf Höss and Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/rudolf-hoss-auschwitz-001-02-rudolf-h.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/rudolf-hoss-auschwitz/rudolf-hoss-auschwitz-001-02-rudolf-h.jpg
+- Original:   
+- Video: The Commandant of Auschwitz Was Hanged Beside His Own House https://www.youtube.com/watch?v=28MaS1GPdgE
+
+RHA-001
+
+### RHA-002: 03 moments before rudolf h was put to death for his crimes at auschwitz
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Rudolf Höss and Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/rudolf-hoss-auschwitz-002-03-moments-before-rudolf-h-was-put-to-death-for-his-crimes-a.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/rudolf-hoss-auschwitz/rudolf-hoss-auschwitz-002-03-moments-before-rudolf-h-was-put-to-death-for-his-crimes-a.jpg
+- Original:   
+- Video: The Commandant of Auschwitz Was Hanged Beside His Own House https://www.youtube.com/watch?v=28MaS1GPdgE
+
+RHA-002
+
+### RHA-003: 04 rudolf hoess with executioners
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Rudolf Höss and Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/rudolf-hoss-auschwitz-003-04-rudolf-hoess-with-executioners.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/rudolf-hoss-auschwitz/rudolf-hoss-auschwitz-003-04-rudolf-hoess-with-executioners.jpg
+- Original:   
+- Video: The Commandant of Auschwitz Was Hanged Beside His Own House https://www.youtube.com/watch?v=28MaS1GPdgE
+
+RHA-003
+
+### RHA-004: 05 h ss hinrichtung full
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Rudolf Höss and Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/rudolf-hoss-auschwitz-004-05-h-ss-hinrichtung-full.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/rudolf-hoss-auschwitz/rudolf-hoss-auschwitz-004-05-h-ss-hinrichtung-full.jpg
+- Original:   
+- Video: The Commandant of Auschwitz Was Hanged Beside His Own House https://www.youtube.com/watch?v=28MaS1GPdgE
+
+RHA-004
+
+### RHA-005: 10 rudolf ho in the polish court
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Rudolf Höss and Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/rudolf-hoss-auschwitz-005-10-rudolf-ho-in-the-polish-court.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/rudolf-hoss-auschwitz/rudolf-hoss-auschwitz-005-10-rudolf-ho-in-the-polish-court.jpg
+- Original:   
+- Video: The Commandant of Auschwitz Was Hanged Beside His Own House https://www.youtube.com/watch?v=28MaS1GPdgE
+
+RHA-005
+
+### RHA-006: 11 the crowd awaiting the execution of rudolf ho
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Rudolf Höss and Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/rudolf-hoss-auschwitz-006-11-the-crowd-awaiting-the-execution-of-rudolf-ho.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/rudolf-hoss-auschwitz/rudolf-hoss-auschwitz-006-11-the-crowd-awaiting-the-execution-of-rudolf-ho.jpg
+- Original:   
+- Video: The Commandant of Auschwitz Was Hanged Beside His Own House https://www.youtube.com/watch?v=28MaS1GPdgE
+
+RHA-006
+
+### RHA-007: 12 extradition of rudolf ho to poland
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Rudolf Höss and Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/rudolf-hoss-auschwitz-007-12-extradition-of-rudolf-ho-to-poland.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/rudolf-hoss-auschwitz/rudolf-hoss-auschwitz-007-12-extradition-of-rudolf-ho-to-poland.jpg
+- Original:   
+- Video: The Commandant of Auschwitz Was Hanged Beside His Own House https://www.youtube.com/watch?v=28MaS1GPdgE
+
+RHA-007
+
+### RHA-008: 13 extradition ho to poland
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Rudolf Höss and Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/rudolf-hoss-auschwitz-008-13-extradition-ho-to-poland.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/rudolf-hoss-auschwitz/rudolf-hoss-auschwitz-008-13-extradition-ho-to-poland.jpg
+- Original:   
+- Video: The Commandant of Auschwitz Was Hanged Beside His Own House https://www.youtube.com/watch?v=28MaS1GPdgE
+
+RHA-008
+
+### RHA-009: 14 rudolf ho immediately after his arrest in march 1946
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Rudolf Höss and Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/rudolf-hoss-auschwitz-009-14-rudolf-ho-immediately-after-his-arrest-in-march-1946.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/rudolf-hoss-auschwitz/rudolf-hoss-auschwitz-009-14-rudolf-ho-immediately-after-his-arrest-in-march-1946.jpg
+- Original:   
+- Video: The Commandant of Auschwitz Was Hanged Beside His Own House https://www.youtube.com/watch?v=28MaS1GPdgE
+
+RHA-009
+
+### RHA-010: 15 rudolf ho appointment order as commandant of auschwitz
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Rudolf Höss and Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/rudolf-hoss-auschwitz-010-15-rudolf-ho-appointment-order-as-commandant-of-auschwitz.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/rudolf-hoss-auschwitz/rudolf-hoss-auschwitz-010-15-rudolf-ho-appointment-order-as-commandant-of-auschwitz.jpg
+- Original:   
+- Video: The Commandant of Auschwitz Was Hanged Beside His Own House https://www.youtube.com/watch?v=28MaS1GPdgE
+
+RHA-010
+
+### RHA-011: 16 application for approval of the witness rudolf ho 26 03 1946 1of2
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Rudolf Höss and Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/rudolf-hoss-auschwitz-011-16-application-for-approval-of-the-witness-rudolf-ho-26-03-1.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/rudolf-hoss-auschwitz/rudolf-hoss-auschwitz-011-16-application-for-approval-of-the-witness-rudolf-ho-26-03-1.jpg
+- Original:   
+- Video: The Commandant of Auschwitz Was Hanged Beside His Own House https://www.youtube.com/watch?v=28MaS1GPdgE
+
+RHA-011
+
+### RHA-012: 17 application for approval of the witness rudolf ho 26 03 1946 2 of 2
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Rudolf Höss and Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/rudolf-hoss-auschwitz-012-17-application-for-approval-of-the-witness-rudolf-ho-26-03-1.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/rudolf-hoss-auschwitz/rudolf-hoss-auschwitz-012-17-application-for-approval-of-the-witness-rudolf-ho-26-03-1.jpg
+- Original:   
+- Video: The Commandant of Auschwitz Was Hanged Beside His Own House https://www.youtube.com/watch?v=28MaS1GPdgE
+
+RHA-012
+
+### RHA-013: 19 rudolf ho testimony at nuremberg 1946 page2
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Rudolf Höss and Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/rudolf-hoss-auschwitz-013-19-rudolf-ho-testimony-at-nuremberg-1946-page2.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/rudolf-hoss-auschwitz/rudolf-hoss-auschwitz-013-19-rudolf-ho-testimony-at-nuremberg-1946-page2.jpg
+- Original:   
+- Video: The Commandant of Auschwitz Was Hanged Beside His Own House https://www.youtube.com/watch?v=28MaS1GPdgE
+
+RHA-013
+
+### RHA-014: 20 rudolf ho testimony at nuremberg 1946 page3
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Rudolf Höss and Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/rudolf-hoss-auschwitz-014-20-rudolf-ho-testimony-at-nuremberg-1946-page3.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/rudolf-hoss-auschwitz/rudolf-hoss-auschwitz-014-20-rudolf-ho-testimony-at-nuremberg-1946-page3.jpg
+- Original:   
+- Video: The Commandant of Auschwitz Was Hanged Beside His Own House https://www.youtube.com/watch?v=28MaS1GPdgE
+
+RHA-014
+
+### RHA-015: 21 rudof hoss depondo no tribunal de nuremberg
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Rudolf Höss and Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/rudolf-hoss-auschwitz-015-21-rudof-hoss-depondo-no-tribunal-de-nuremberg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/rudolf-hoss-auschwitz/rudolf-hoss-auschwitz-015-21-rudof-hoss-depondo-no-tribunal-de-nuremberg.jpg
+- Original:   
+- Video: The Commandant of Auschwitz Was Hanged Beside His Own House https://www.youtube.com/watch?v=28MaS1GPdgE
+
+RHA-015
+
+### RHA-016: 31 rudolf ho s artamanen membership card 1928
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Rudolf Höss and Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/rudolf-hoss-auschwitz-016-31-rudolf-ho-s-artamanen-membership-card-1928.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/rudolf-hoss-auschwitz/rudolf-hoss-auschwitz-016-31-rudolf-ho-s-artamanen-membership-card-1928.jpg
+- Original:   
+- Video: The Commandant of Auschwitz Was Hanged Beside His Own House https://www.youtube.com/watch?v=28MaS1GPdgE
+
+RHA-016
+
+### RHA-017: 32 copy of rudolf ho s birth certificate 25 11 1901
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Rudolf Höss and Auschwitz
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/rudolf-hoss-auschwitz-017-32-copy-of-rudolf-ho-s-birth-certificate-25-11-1901.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/rudolf-hoss-auschwitz/rudolf-hoss-auschwitz-017-32-copy-of-rudolf-ho-s-birth-certificate-25-11-1901.jpg
+- Original:   
+- Video: The Commandant of Auschwitz Was Hanged Beside His Own House https://www.youtube.com/watch?v=28MaS1GPdgE
+
+RHA-017
+
+### AMM-001: 01 altaussee mina 01
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Altaussee and the Monuments Men
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/altaussee-monuments-men-001-01-altaussee-mina-01.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/altaussee-monuments-men/altaussee-monuments-men-001-01-altaussee-mina-01.jpg
+- Original:   
+- Video: The Miners Who Stopped Hitler's Art From Being Destroyed https://www.youtube.com/watch?v=3ow5SyEC2Bw
+
+AMM-001
+
+### AMM-002: 02 altaussee mina 02
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Altaussee and the Monuments Men
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/altaussee-monuments-men-002-02-altaussee-mina-02.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/altaussee-monuments-men/altaussee-monuments-men-002-02-altaussee-mina-02.jpg
+- Original:   
+- Video: The Miners Who Stopped Hitler's Art From Being Destroyed https://www.youtube.com/watch?v=3ow5SyEC2Bw
+
+AMM-002
+
+### AMM-003: 03 altaussee mina 03
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Altaussee and the Monuments Men
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/altaussee-monuments-men-003-03-altaussee-mina-03.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/altaussee-monuments-men/altaussee-monuments-men-003-03-altaussee-mina-03.jpg
+- Original:   
+- Video: The Miners Who Stopped Hitler's Art From Being Destroyed https://www.youtube.com/watch?v=3ow5SyEC2Bw
+
+AMM-003
+
+### AMM-004: 04 altaussee mina 04
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Altaussee and the Monuments Men
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/altaussee-monuments-men-004-04-altaussee-mina-04.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/altaussee-monuments-men/altaussee-monuments-men-004-04-altaussee-mina-04.jpg
+- Original:   
+- Video: The Miners Who Stopped Hitler's Art From Being Destroyed https://www.youtube.com/watch?v=3ow5SyEC2Bw
+
+AMM-004
+
+### AMM-005: 05 altaussee mina 05
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Altaussee and the Monuments Men
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/altaussee-monuments-men-005-05-altaussee-mina-05.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/altaussee-monuments-men/altaussee-monuments-men-005-05-altaussee-mina-05.jpg
+- Original:   
+- Video: The Miners Who Stopped Hitler's Art From Being Destroyed https://www.youtube.com/watch?v=3ow5SyEC2Bw
+
+AMM-005
+
+### AMM-006: 06 altaussee mina 06
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Altaussee and the Monuments Men
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/altaussee-monuments-men-006-06-altaussee-mina-06.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/altaussee-monuments-men/altaussee-monuments-men-006-06-altaussee-mina-06.jpg
+- Original:   
+- Video: The Miners Who Stopped Hitler's Art From Being Destroyed https://www.youtube.com/watch?v=3ow5SyEC2Bw
+
+AMM-006
+
+### AMM-007: 07 altaussee bombas removidas 1945
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Altaussee and the Monuments Men
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/altaussee-monuments-men-007-07-altaussee-bombas-removidas-1945.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/altaussee-monuments-men/altaussee-monuments-men-007-07-altaussee-bombas-removidas-1945.jpg
+- Original:   
+- Video: The Miners Who Stopped Hitler's Art From Being Destroyed https://www.youtube.com/watch?v=3ow5SyEC2Bw
+
+AMM-007
+
+### AMM-008: 09 ghent altarpiece altaussee
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Altaussee and the Monuments Men
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/altaussee-monuments-men-008-09-ghent-altarpiece-altaussee.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/altaussee-monuments-men/altaussee-monuments-men-008-09-ghent-altarpiece-altaussee.jpg
+- Original:   
+- Video: The Miners Who Stopped Hitler's Art From Being Destroyed https://www.youtube.com/watch?v=3ow5SyEC2Bw
+
+AMM-008
+
+### AMM-009: 10 kern sieber ghent 1945
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Altaussee and the Monuments Men
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/altaussee-monuments-men-009-10-kern-sieber-ghent-1945.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/altaussee-monuments-men/altaussee-monuments-men-009-10-kern-sieber-ghent-1945.jpg
+- Original:   
+- Video: The Miners Who Stopped Hitler's Art From Being Destroyed https://www.youtube.com/watch?v=3ow5SyEC2Bw
+
+AMM-009
+
+### AMM-010: 11 madonna bruges recuperacao
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Altaussee and the Monuments Men
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/altaussee-monuments-men-010-11-madonna-bruges-recuperacao.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/altaussee-monuments-men/altaussee-monuments-men-010-11-madonna-bruges-recuperacao.jpg
+- Original:   
+- Video: The Miners Who Stopped Hitler's Art From Being Destroyed https://www.youtube.com/watch?v=3ow5SyEC2Bw
+
+AMM-010
+
+### AMM-011: 12 vermeer astronomo encontrado
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Altaussee and the Monuments Men
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/altaussee-monuments-men-011-12-vermeer-astronomo-encontrado.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/altaussee-monuments-men/altaussee-monuments-men-011-12-vermeer-astronomo-encontrado.jpg
+- Original:   
+- Video: The Miners Who Stopped Hitler's Art From Being Destroyed https://www.youtube.com/watch?v=3ow5SyEC2Bw
+
+AMM-011
+
+### AMM-012: 13 bruegel bauerhochzeit altaussee
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Altaussee and the Monuments Men
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/altaussee-monuments-men-012-13-bruegel-bauerhochzeit-altaussee.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/altaussee-monuments-men/altaussee-monuments-men-012-13-bruegel-bauerhochzeit-altaussee.jpg
+- Original:   
+- Video: The Miners Who Stopped Hitler's Art From Being Destroyed https://www.youtube.com/watch?v=3ow5SyEC2Bw
+
+AMM-012
+
+### AMM-013: 15 err arquivos nara
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Altaussee and the Monuments Men
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/altaussee-monuments-men-013-15-err-arquivos-nara.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/altaussee-monuments-men/altaussee-monuments-men-013-15-err-arquivos-nara.jpg
+- Original:   
+- Video: The Miners Who Stopped Hitler's Art From Being Destroyed https://www.youtube.com/watch?v=3ow5SyEC2Bw
+
+AMM-013
+
+### AMM-014: 16 rubens err nara
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Altaussee and the Monuments Men
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/altaussee-monuments-men-014-16-rubens-err-nara.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/altaussee-monuments-men/altaussee-monuments-men-014-16-rubens-err-nara.jpg
+- Original:   
+- Video: The Miners Who Stopped Hitler's Art From Being Destroyed https://www.youtube.com/watch?v=3ow5SyEC2Bw
+
+AMM-014
+
+### AMM-015: 17 monuments neuschwanstein 1945
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Altaussee and the Monuments Men
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/altaussee-monuments-men-015-17-monuments-neuschwanstein-1945.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/altaussee-monuments-men/altaussee-monuments-men-015-17-monuments-neuschwanstein-1945.jpg
+- Original:   
+- Video: The Miners Who Stopped Hitler's Art From Being Destroyed https://www.youtube.com/watch?v=3ow5SyEC2Bw
+
+AMM-015
+
+### AMM-016: 18 rorimer parede mona lisa 1944
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Altaussee and the Monuments Men
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/altaussee-monuments-men-016-18-rorimer-parede-mona-lisa-1944.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/altaussee-monuments-men/altaussee-monuments-men-016-18-rorimer-parede-mona-lisa-1944.jpg
+- Original:   
+- Video: The Miners Who Stopped Hitler's Art From Being Destroyed https://www.youtube.com/watch?v=3ow5SyEC2Bw
+
+AMM-016
+
+### AMM-017: 19 retorno dama arminho
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Altaussee and the Monuments Men
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/altaussee-monuments-men-017-19-retorno-dama-arminho.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/altaussee-monuments-men/altaussee-monuments-men-017-19-retorno-dama-arminho.jpg
+- Original:   
+- Video: The Miners Who Stopped Hitler's Art From Being Destroyed https://www.youtube.com/watch?v=3ow5SyEC2Bw
+
+AMM-017
+
+### AMM-018: 20 standen kelleher coroa 1946
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Altaussee and the Monuments Men
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/altaussee-monuments-men-018-20-standen-kelleher-coroa-1946.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/altaussee-monuments-men/altaussee-monuments-men-018-20-standen-kelleher-coroa-1946.jpg
+- Original:   
+- Video: The Miners Who Stopped Hitler's Art From Being Destroyed https://www.youtube.com/watch?v=3ow5SyEC2Bw
+
+AMM-018
+
+### AMM-019: 21 bruegel retorno viena
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Altaussee and the Monuments Men
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/altaussee-monuments-men-019-21-bruegel-retorno-viena.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/altaussee-monuments-men/altaussee-monuments-men-019-21-bruegel-retorno-viena.jpg
+- Original:   
+- Video: The Miners Who Stopped Hitler's Art From Being Destroyed https://www.youtube.com/watch?v=3ow5SyEC2Bw
+
+AMM-019
+
+### AMM-020: 34 altaussee trisselwand 1920 1940
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Altaussee and the Monuments Men
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/altaussee-monuments-men-020-34-altaussee-trisselwand-1920-1940.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/altaussee-monuments-men/altaussee-monuments-men-020-34-altaussee-trisselwand-1920-1940.jpg
+- Original:   
+- Video: The Miners Who Stopped Hitler's Art From Being Destroyed https://www.youtube.com/watch?v=3ow5SyEC2Bw
+
+AMM-020
+
+### NTE-001: 03 us army 51612 a fitting venue
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Nuremberg Trial Evidence
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/nuremberg-trial-evidence-001-03-us-army-51612-a-fitting-venue.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/nuremberg-trial-evidence/nuremberg-trial-evidence-001-03-us-army-51612-a-fitting-venue.jpg
+- Original:   
+- Video: The Day the Courtroom Lights Went Down at Nuremberg https://www.youtube.com/watch?v=g2-tXb1BUMQ
+
+NTE-001
+
+### NTE-002: 04 palace of justice courtroom before renovations
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Nuremberg Trial Evidence
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/nuremberg-trial-evidence-002-04-palace-of-justice-courtroom-before-renovations.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/nuremberg-trial-evidence/nuremberg-trial-evidence-002-04-palace-of-justice-courtroom-before-renovations.jpg
+- Original:   
+- Video: The Day the Courtroom Lights Went Down at Nuremberg https://www.youtube.com/watch?v=g2-tXb1BUMQ
+
+NTE-002
+
+### NTE-003: 05 prosecutor robert jackson at nuremberg trials
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Nuremberg Trial Evidence
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/nuremberg-trial-evidence-003-05-prosecutor-robert-jackson-at-nuremberg-trials.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/nuremberg-trial-evidence/nuremberg-trial-evidence-003-05-prosecutor-robert-jackson-at-nuremberg-trials.jpg
+- Original:   
+- Video: The Day the Courtroom Lights Went Down at Nuremberg https://www.youtube.com/watch?v=g2-tXb1BUMQ
+
+NTE-003
+
+### NTE-004: 09 lord justice lawrence at nuremberg 72 867
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Nuremberg Trial Evidence
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/nuremberg-trial-evidence-004-09-lord-justice-lawrence-at-nuremberg-72-867.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/nuremberg-trial-evidence/nuremberg-trial-evidence-004-09-lord-justice-lawrence-at-nuremberg-72-867.jpg
+- Original:   
+- Video: The Day the Courtroom Lights Went Down at Nuremberg https://www.youtube.com/watch?v=g2-tXb1BUMQ
+
+NTE-004
+
+### NTE-005: 10 interpreters section
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Nuremberg Trial Evidence
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/nuremberg-trial-evidence-005-10-interpreters-section.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/nuremberg-trial-evidence/nuremberg-trial-evidence-005-10-interpreters-section.jpg
+- Original:   
+- Video: The Day the Courtroom Lights Went Down at Nuremberg https://www.youtube.com/watch?v=g2-tXb1BUMQ
+
+NTE-005
+
+### NTE-006: 11 evidence in nuremberg trials
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Nuremberg Trial Evidence
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/nuremberg-trial-evidence-006-11-evidence-in-nuremberg-trials.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/nuremberg-trial-evidence/nuremberg-trial-evidence-006-11-evidence-in-nuremberg-trials.jpg
+- Original:   
+- Video: The Day the Courtroom Lights Went Down at Nuremberg https://www.youtube.com/watch?v=g2-tXb1BUMQ
+
+NTE-006
+
+### NTE-007: 13 nuremberg 11356 photo ray d addario
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Nuremberg Trial Evidence
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/nuremberg-trial-evidence-007-13-nuremberg-11356-photo-ray-d-addario.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/nuremberg-trial-evidence/nuremberg-trial-evidence-007-13-nuremberg-11356-photo-ray-d-addario.jpg
+- Original:   
+- Video: The Day the Courtroom Lights Went Down at Nuremberg https://www.youtube.com/watch?v=g2-tXb1BUMQ
+
+NTE-007
+
+### NTE-008: 14 presenting evidence of gestapo structure at imt
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Nuremberg Trial Evidence
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/nuremberg-trial-evidence-008-14-presenting-evidence-of-gestapo-structure-at-imt.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/nuremberg-trial-evidence/nuremberg-trial-evidence-008-14-presenting-evidence-of-gestapo-structure-at-imt.jpg
+- Original:   
+- Video: The Day the Courtroom Lights Went Down at Nuremberg https://www.youtube.com/watch?v=g2-tXb1BUMQ
+
+NTE-008
+
+### NTE-009: 16 defendants gring dnitz and hess conferring nuremberg trials
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Nuremberg Trial Evidence
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/nuremberg-trial-evidence-009-16-defendants-gring-dnitz-and-hess-conferring-nuremberg-tria.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/nuremberg-trial-evidence/nuremberg-trial-evidence-009-16-defendants-gring-dnitz-and-hess-conferring-nuremberg-tria.jpg
+- Original:   
+- Video: The Day the Courtroom Lights Went Down at Nuremberg https://www.youtube.com/watch?v=g2-tXb1BUMQ
+
+NTE-009
+
+### NTE-010: 17 frick streicher funk papen sey inquart speer neurath
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Nuremberg Trial Evidence
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/nuremberg-trial-evidence-010-17-frick-streicher-funk-papen-sey-inquart-speer-neurath.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/nuremberg-trial-evidence/nuremberg-trial-evidence-010-17-frick-streicher-funk-papen-sey-inquart-speer-neurath.jpg
+- Original:   
+- Video: The Day the Courtroom Lights Went Down at Nuremberg https://www.youtube.com/watch?v=g2-tXb1BUMQ
+
+NTE-010
+
+### NTE-011: 18 view of the courtroom dpla b0fdb683cbd8c491844a01efc99efd13
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Nuremberg Trial Evidence
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/nuremberg-trial-evidence-011-18-view-of-the-courtroom-dpla-b0fdb683cbd8c491844a01efc99efd.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/nuremberg-trial-evidence/nuremberg-trial-evidence-011-18-view-of-the-courtroom-dpla-b0fdb683cbd8c491844a01efc99efd.jpg
+- Original:   
+- Video: The Day the Courtroom Lights Went Down at Nuremberg https://www.youtube.com/watch?v=g2-tXb1BUMQ
+
+NTE-011
+
+### NTE-012: 19 defendants dock during a court recess dpla 158640913c6d6ac400683d23b0c
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Nuremberg Trial Evidence
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/nuremberg-trial-evidence-012-19-defendants-dock-during-a-court-recess-dpla-158640913c6d6a.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/nuremberg-trial-evidence/nuremberg-trial-evidence-012-19-defendants-dock-during-a-court-recess-dpla-158640913c6d6a.jpg
+- Original:   
+- Video: The Day the Courtroom Lights Went Down at Nuremberg https://www.youtube.com/watch?v=g2-tXb1BUMQ
+
+NTE-012
+
+### NTE-013: 20 defendants being led from the prison to the courtroom dpla bf2791bf490
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Nuremberg Trial Evidence
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/nuremberg-trial-evidence-013-20-defendants-being-led-from-the-prison-to-the-courtroom-dpl.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/nuremberg-trial-evidence/nuremberg-trial-evidence-013-20-defendants-being-led-from-the-prison-to-the-courtroom-dpl.jpg
+- Original:   
+- Video: The Day the Courtroom Lights Went Down at Nuremberg https://www.youtube.com/watch?v=g2-tXb1BUMQ
+
+NTE-013
+
+### NTE-014: 21 german war crimes trials nuernberg dachau nara 292601
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Nuremberg Trial Evidence
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/nuremberg-trial-evidence-014-21-german-war-crimes-trials-nuernberg-dachau-nara-292601.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/nuremberg-trial-evidence/nuremberg-trial-evidence-014-21-german-war-crimes-trials-nuernberg-dachau-nara-292601.jpg
+- Original:   
+- Video: The Day the Courtroom Lights Went Down at Nuremberg https://www.youtube.com/watch?v=g2-tXb1BUMQ
+
+NTE-014
+
+### NTE-015: 22 einsatzgruppen commander otto ohlendorf testifies at the international
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Nuremberg Trial Evidence
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/nuremberg-trial-evidence-015-22-einsatzgruppen-commander-otto-ohlendorf-testifies-at-the.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/nuremberg-trial-evidence/nuremberg-trial-evidence-015-22-einsatzgruppen-commander-otto-ohlendorf-testifies-at-the.jpg
+- Original:   
+- Video: The Day the Courtroom Lights Went Down at Nuremberg https://www.youtube.com/watch?v=g2-tXb1BUMQ
+
+NTE-015
+
+### NTE-016: 30 german war crimes trials nuernberg dachau nara 292605
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Nuremberg Trial Evidence
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/nuremberg-trial-evidence-016-30-german-war-crimes-trials-nuernberg-dachau-nara-292605.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/nuremberg-trial-evidence/nuremberg-trial-evidence-016-30-german-war-crimes-trials-nuernberg-dachau-nara-292605.jpg
+- Original:   
+- Video: The Day the Courtroom Lights Went Down at Nuremberg https://www.youtube.com/watch?v=g2-tXb1BUMQ
+
+NTE-016
+
+### NTE-017: 34 rudenko chief soviet prosecutor nuremberg
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Nuremberg Trial Evidence
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/nuremberg-trial-evidence-017-34-rudenko-chief-soviet-prosecutor-nuremberg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/nuremberg-trial-evidence/nuremberg-trial-evidence-017-34-rudenko-chief-soviet-prosecutor-nuremberg.jpg
+- Original:   
+- Video: The Day the Courtroom Lights Went Down at Nuremberg https://www.youtube.com/watch?v=g2-tXb1BUMQ
+
+NTE-017
+
+### NTE-018: 35 hoellenreiner doctors trial witness 1946
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Nuremberg Trial Evidence
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/nuremberg-trial-evidence-018-35-hoellenreiner-doctors-trial-witness-1946.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/nuremberg-trial-evidence/nuremberg-trial-evidence-018-35-hoellenreiner-doctors-trial-witness-1946.jpg
+- Original:   
+- Video: The Day the Courtroom Lights Went Down at Nuremberg https://www.youtube.com/watch?v=g2-tXb1BUMQ
+
+NTE-018
+
+### NTE-019: 36 defendants dock front rows nuremberg
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Nuremberg Trial Evidence
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/nuremberg-trial-evidence-019-36-defendants-dock-front-rows-nuremberg.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/nuremberg-trial-evidence/nuremberg-trial-evidence-019-36-defendants-dock-front-rows-nuremberg.jpg
+- Original:   
+- Video: The Day the Courtroom Lights Went Down at Nuremberg https://www.youtube.com/watch?v=g2-tXb1BUMQ
+
+NTE-019
+
+### HGT-001: 06 jews wait for protective passports budapest
+- Date: 
+- Place: 
+- People: not identified
+- Collection: The Hungarian Gold Train
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hungarian-gold-train-001-06-jews-wait-for-protective-passports-budapest.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hungarian-gold-train/hungarian-gold-train-001-06-jews-wait-for-protective-passports-budapest.jpg
+- Original:   
+- Video: Stopped in Austria in 1945: The Train Whose Owners Never Got Their Property Back https://www.youtube.com/watch?v=4kPzrpPoYrU
+
+HGT-001
+
+### HGT-002: 07 budapest v vadasz utca 29 cop standing in line yellow star fortepan 10
+- Date: 
+- Place: 
+- People: not identified
+- Collection: The Hungarian Gold Train
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hungarian-gold-train-002-07-budapest-v-vadasz-utca-29-cop-standing-in-line-yellow-sta.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hungarian-gold-train/hungarian-gold-train-002-07-budapest-v-vadasz-utca-29-cop-standing-in-line-yellow-sta.jpg
+- Original:   
+- Video: Stopped in Austria in 1945: The Train Whose Owners Never Got Their Property Back https://www.youtube.com/watch?v=4kPzrpPoYrU
+
+HGT-002
+
+### HGT-003: 08 decree of regulating the food supply of jews 1944 hungary fortepan 726
+- Date: 
+- Place: 
+- People: not identified
+- Collection: The Hungarian Gold Train
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hungarian-gold-train-003-08-decree-of-regulating-the-food-supply-of-jews-1944-hungary.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hungarian-gold-train/hungarian-gold-train-003-08-decree-of-regulating-the-food-supply-of-jews-1944-hungary.jpg
+- Original:   
+- Video: Stopped in Austria in 1945: The Train Whose Owners Never Got Their Property Back https://www.youtube.com/watch?v=4kPzrpPoYrU
+
+HGT-003
+
+### HGT-004: 09 hirdetmeny a zsido tulajdonban levo radiokeszulekek beszolgaltatasarol
+- Date: 
+- Place: 
+- People: not identified
+- Collection: The Hungarian Gold Train
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hungarian-gold-train-004-09-hirdetmeny-a-zsido-tulajdonban-levo-radiokeszulekek-beszo.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hungarian-gold-train/hungarian-gold-train-004-09-hirdetmeny-a-zsido-tulajdonban-levo-radiokeszulekek-beszo.jpg
+- Original:   
+- Video: Stopped in Austria in 1945: The Train Whose Owners Never Got Their Property Back https://www.youtube.com/watch?v=4kPzrpPoYrU
+
+HGT-004
+
+### HGT-005: 10 kivetelezett zsidok elemiszerjegyeinek beszolgaltatasa 1944 10 23 fort
+- Date: 
+- Place: 
+- People: not identified
+- Collection: The Hungarian Gold Train
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hungarian-gold-train-005-10-kivetelezett-zsidok-elemiszerjegyeinek-beszolgaltatasa-19.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hungarian-gold-train/hungarian-gold-train-005-10-kivetelezett-zsidok-elemiszerjegyeinek-beszolgaltatasa-19.jpg
+- Original:   
+- Video: Stopped in Austria in 1945: The Train Whose Owners Never Got Their Property Back https://www.youtube.com/watch?v=4kPzrpPoYrU
+
+HGT-005
+
+### HGT-006: 11 szalasi ferenc hadparancsa 1944 fortepan 72892
+- Date: 
+- Place: 
+- People: not identified
+- Collection: The Hungarian Gold Train
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hungarian-gold-train-006-11-szalasi-ferenc-hadparancsa-1944-fortepan-72892.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hungarian-gold-train/hungarian-gold-train-006-11-szalasi-ferenc-hadparancsa-1944-fortepan-72892.jpg
+- Original:   
+- Video: Stopped in Austria in 1945: The Train Whose Owners Never Got Their Property Back https://www.youtube.com/watch?v=4kPzrpPoYrU
+
+HGT-006
+
+### HGT-007: 12 bundesarchiv bild 101i 680 8285a 07 budapest festnahme von juden
+- Date: 
+- Place: 
+- People: not identified
+- Collection: The Hungarian Gold Train
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hungarian-gold-train-007-12-bundesarchiv-bild-101i-680-8285a-07-budapest-festnahme-vo.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hungarian-gold-train/hungarian-gold-train-007-12-bundesarchiv-bild-101i-680-8285a-07-budapest-festnahme-vo.jpg
+- Original:   
+- Video: Stopped in Austria in 1945: The Train Whose Owners Never Got Their Property Back https://www.youtube.com/watch?v=4kPzrpPoYrU
+
+HGT-007
+
+### HGT-008: 13 bundesarchiv bild 101i 680 8285a 15 budapest festnahme von juden
+- Date: 
+- Place: 
+- People: not identified
+- Collection: The Hungarian Gold Train
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hungarian-gold-train-008-13-bundesarchiv-bild-101i-680-8285a-15-budapest-festnahme-vo.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hungarian-gold-train/hungarian-gold-train-008-13-bundesarchiv-bild-101i-680-8285a-15-budapest-festnahme-vo.jpg
+- Original:   
+- Video: Stopped in Austria in 1945: The Train Whose Owners Never Got Their Property Back https://www.youtube.com/watch?v=4kPzrpPoYrU
+
+HGT-008
+
+### HGT-009: 14 bundesarchiv bild 101i 680 8283a 13a budapest marschierende pfeilkreuz
+- Date: 
+- Place: 
+- People: not identified
+- Collection: The Hungarian Gold Train
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hungarian-gold-train-009-14-bundesarchiv-bild-101i-680-8283a-13a-budapest-marschieren.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hungarian-gold-train/hungarian-gold-train-009-14-bundesarchiv-bild-101i-680-8283a-13a-budapest-marschieren.jpg
+- Original:   
+- Video: Stopped in Austria in 1945: The Train Whose Owners Never Got Their Property Back https://www.youtube.com/watch?v=4kPzrpPoYrU
+
+HGT-009
+
+### HGT-010: 17 telephone booth 1944 budapest fortepan 72847
+- Date: 
+- Place: 
+- People: not identified
+- Collection: The Hungarian Gold Train
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hungarian-gold-train-010-17-telephone-booth-1944-budapest-fortepan-72847.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hungarian-gold-train/hungarian-gold-train-010-17-telephone-booth-1944-budapest-fortepan-72847.jpg
+- Original:   
+- Video: Stopped in Austria in 1945: The Train Whose Owners Never Got Their Property Back https://www.youtube.com/watch?v=4kPzrpPoYrU
+
+HGT-010
+
+### HGT-011: 18 csoportkep 1944 budapest fortepan 58226
+- Date: 
+- Place: 
+- People: not identified
+- Collection: The Hungarian Gold Train
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hungarian-gold-train-011-18-csoportkep-1944-budapest-fortepan-58226.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hungarian-gold-train/hungarian-gold-train-011-18-csoportkep-1944-budapest-fortepan-58226.jpg
+- Original:   
+- Video: Stopped in Austria in 1945: The Train Whose Owners Never Got Their Property Back https://www.youtube.com/watch?v=4kPzrpPoYrU
+
+HGT-011
+
+### HGT-012: 29 salzburg marshalling yards electric engines may 1945
+- Date: 
+- Place: 
+- People: not identified
+- Collection: The Hungarian Gold Train
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hungarian-gold-train-012-29-salzburg-marshalling-yards-electric-engines-may-1945.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hungarian-gold-train/hungarian-gold-train-012-29-salzburg-marshalling-yards-electric-engines-may-1945.jpg
+- Original:   
+- Video: Stopped in Austria in 1945: The Train Whose Owners Never Got Their Property Back https://www.youtube.com/watch?v=4kPzrpPoYrU
+
+HGT-012
+
+### HGT-013: 30 salzburg 3rd infantry division 4 may 1945
+- Date: 
+- Place: 
+- People: not identified
+- Collection: The Hungarian Gold Train
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hungarian-gold-train-013-30-salzburg-3rd-infantry-division-4-may-1945.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hungarian-gold-train/hungarian-gold-train-013-30-salzburg-3rd-infantry-division-4-may-1945.jpg
+- Original:   
+- Video: Stopped in Austria in 1945: The Train Whose Owners Never Got Their Property Back https://www.youtube.com/watch?v=4kPzrpPoYrU
+
+HGT-013
+
+### HGT-014: 31 salzburg civilians liberated prisoners may 1945
+- Date: 
+- Place: 
+- People: not identified
+- Collection: The Hungarian Gold Train
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hungarian-gold-train-014-31-salzburg-civilians-liberated-prisoners-may-1945.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hungarian-gold-train/hungarian-gold-train-014-31-salzburg-civilians-liberated-prisoners-may-1945.jpg
+- Original:   
+- Video: Stopped in Austria in 1945: The Train Whose Owners Never Got Their Property Back https://www.youtube.com/watch?v=4kPzrpPoYrU
+
+HGT-014
+
+### HGT-015: 32 budapest taban ruins royal palace 1945 fortepan 2066
+- Date: 
+- Place: 
+- People: not identified
+- Collection: The Hungarian Gold Train
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hungarian-gold-train-015-32-budapest-taban-ruins-royal-palace-1945-fortepan-2066.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hungarian-gold-train/hungarian-gold-train-015-32-budapest-taban-ruins-royal-palace-1945-fortepan-2066.jpg
+- Original:   
+- Video: Stopped in Austria in 1945: The Train Whose Owners Never Got Their Property Back https://www.youtube.com/watch?v=4kPzrpPoYrU
+
+HGT-015
+
+### HGT-016: 33 budapest firewood cart ruined street 1945 fortepan 52048
+- Date: 
+- Place: 
+- People: not identified
+- Collection: The Hungarian Gold Train
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hungarian-gold-train-016-33-budapest-firewood-cart-ruined-street-1945-fortepan-52048.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hungarian-gold-train/hungarian-gold-train-016-33-budapest-firewood-cart-ruined-street-1945-fortepan-52048.jpg
+- Original:   
+- Video: Stopped in Austria in 1945: The Train Whose Owners Never Got Their Property Back https://www.youtube.com/watch?v=4kPzrpPoYrU
+
+HGT-016
+
+### HGT-017: 34 szolnok railway station bombing 1944 fortepan 15899
+- Date: 
+- Place: 
+- People: not identified
+- Collection: The Hungarian Gold Train
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hungarian-gold-train-017-34-szolnok-railway-station-bombing-1944-fortepan-15899.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hungarian-gold-train/hungarian-gold-train-017-34-szolnok-railway-station-bombing-1944-fortepan-15899.jpg
+- Original:   
+- Video: Stopped in Austria in 1945: The Train Whose Owners Never Got Their Property Back https://www.youtube.com/watch?v=4kPzrpPoYrU
+
+HGT-017
+
+### HGT-018: 36 rakoskeresztur budapest szolnok railway embankment fortepan 72811
+- Date: 
+- Place: 
+- People: not identified
+- Collection: The Hungarian Gold Train
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hungarian-gold-train-018-36-rakoskeresztur-budapest-szolnok-railway-embankment-fortep.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hungarian-gold-train/hungarian-gold-train-018-36-rakoskeresztur-budapest-szolnok-railway-embankment-fortep.jpg
+- Original:   
+- Video: Stopped in Austria in 1945: The Train Whose Owners Never Got Their Property Back https://www.youtube.com/watch?v=4kPzrpPoYrU
+
+HGT-018
+
+### HGT-019: 38 budapest summary judgment decree 1944 fortepan 72654
+- Date: 
+- Place: 
+- People: not identified
+- Collection: The Hungarian Gold Train
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hungarian-gold-train-019-38-budapest-summary-judgment-decree-1944-fortepan-72654.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hungarian-gold-train/hungarian-gold-train-019-38-budapest-summary-judgment-decree-1944-fortepan-72654.jpg
+- Original:   
+- Video: Stopped in Austria in 1945: The Train Whose Owners Never Got Their Property Back https://www.youtube.com/watch?v=4kPzrpPoYrU
+
+HGT-019
+
+### HGT-020: 39 carl lutz letter of protection budapest 1944
+- Date: 
+- Place: 
+- People: not identified
+- Collection: The Hungarian Gold Train
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hungarian-gold-train-020-39-carl-lutz-letter-of-protection-budapest-1944.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hungarian-gold-train/hungarian-gold-train-020-39-carl-lutz-letter-of-protection-budapest-1944.jpg
+- Original:   
+- Video: Stopped in Austria in 1945: The Train Whose Owners Never Got Their Property Back https://www.youtube.com/watch?v=4kPzrpPoYrU
+
+HGT-020
+
+### HGT-021: 40 budapest aprod utca ruins 1945 fortepan 52034
+- Date: 
+- Place: 
+- People: not identified
+- Collection: The Hungarian Gold Train
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hungarian-gold-train-021-40-budapest-aprod-utca-ruins-1945-fortepan-52034.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hungarian-gold-train/hungarian-gold-train-021-40-budapest-aprod-utca-ruins-1945-fortepan-52034.jpg
+- Original:   
+- Video: Stopped in Austria in 1945: The Train Whose Owners Never Got Their Property Back https://www.youtube.com/watch?v=4kPzrpPoYrU
+
+HGT-021
+
+### MIF-001: 01 monowitz prisoners unload cement from trains for ig farben
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Monowitz and IG Farben
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/monowitz-ig-farben-001-01-monowitz-prisoners-unload-cement-from-trains-for-ig-farbe.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/monowitz-ig-farben/monowitz-ig-farben-001-01-monowitz-prisoners-unload-cement-from-trains-for-ig-farbe.jpg
+- Original:   
+- Video: 12,000 Prisoners Rented for 3 Marks a Day at Auschwitz https://www.youtube.com/watch?v=yAm-mpCVQQs
+
+MIF-001
+
+### MIF-002: 02 bundesarchiv bild 146 2007 0068 ig farbenwerke auschwitz
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Monowitz and IG Farben
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/monowitz-ig-farben-002-02-bundesarchiv-bild-146-2007-0068-ig-farbenwerke-auschwitz.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/monowitz-ig-farben/monowitz-ig-farben-002-02-bundesarchiv-bild-146-2007-0068-ig-farbenwerke-auschwitz.jpg
+- Original:   
+- Video: 12,000 Prisoners Rented for 3 Marks a Day at Auschwitz https://www.youtube.com/watch?v=yAm-mpCVQQs
+
+MIF-002
+
+### MIF-003: 03 bundesarchiv bild 146 2007 0069 ig farbenwerke auschwitz
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Monowitz and IG Farben
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/monowitz-ig-farben-003-03-bundesarchiv-bild-146-2007-0069-ig-farbenwerke-auschwitz.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/monowitz-ig-farben/monowitz-ig-farben-003-03-bundesarchiv-bild-146-2007-0069-ig-farbenwerke-auschwitz.jpg
+- Original:   
+- Video: 12,000 Prisoners Rented for 3 Marks a Day at Auschwitz https://www.youtube.com/watch?v=yAm-mpCVQQs
+
+MIF-003
+
+### MIF-004: 04 bundesarchiv bild 146 2007 0052 ig farbenwerke auschwitz
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Monowitz and IG Farben
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/monowitz-ig-farben-004-04-bundesarchiv-bild-146-2007-0052-ig-farbenwerke-auschwitz.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/monowitz-ig-farben/monowitz-ig-farben-004-04-bundesarchiv-bild-146-2007-0052-ig-farbenwerke-auschwitz.jpg
+- Original:   
+- Video: 12,000 Prisoners Rented for 3 Marks a Day at Auschwitz https://www.youtube.com/watch?v=yAm-mpCVQQs
+
+MIF-004
+
+### MIF-005: 05 bundesarchiv bild 146 2007 0055 ig farbenwerke auschwitz
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Monowitz and IG Farben
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/monowitz-ig-farben-005-05-bundesarchiv-bild-146-2007-0055-ig-farbenwerke-auschwitz.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/monowitz-ig-farben/monowitz-ig-farben-005-05-bundesarchiv-bild-146-2007-0055-ig-farbenwerke-auschwitz.jpg
+- Original:   
+- Video: 12,000 Prisoners Rented for 3 Marks a Day at Auschwitz https://www.youtube.com/watch?v=yAm-mpCVQQs
+
+MIF-005
+
+### MIF-006: 06 bundesarchiv bild 146 2007 0056 ig farbenwerke auschwitz
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Monowitz and IG Farben
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/monowitz-ig-farben-006-06-bundesarchiv-bild-146-2007-0056-ig-farbenwerke-auschwitz.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/monowitz-ig-farben/monowitz-ig-farben-006-06-bundesarchiv-bild-146-2007-0056-ig-farbenwerke-auschwitz.jpg
+- Original:   
+- Video: 12,000 Prisoners Rented for 3 Marks a Day at Auschwitz https://www.youtube.com/watch?v=yAm-mpCVQQs
+
+MIF-006
+
+### MIF-007: 07 bundesarchiv bild 146 2007 0057 ig farbenwerke auschwitz
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Monowitz and IG Farben
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/monowitz-ig-farben-007-07-bundesarchiv-bild-146-2007-0057-ig-farbenwerke-auschwitz.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/monowitz-ig-farben/monowitz-ig-farben-007-07-bundesarchiv-bild-146-2007-0057-ig-farbenwerke-auschwitz.jpg
+- Original:   
+- Video: 12,000 Prisoners Rented for 3 Marks a Day at Auschwitz https://www.youtube.com/watch?v=yAm-mpCVQQs
+
+MIF-007
+
+### MIF-008: 08 bundesarchiv bild 146 2007 0058 ig farbenwerke auschwitz
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Monowitz and IG Farben
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/monowitz-ig-farben-008-08-bundesarchiv-bild-146-2007-0058-ig-farbenwerke-auschwitz.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/monowitz-ig-farben/monowitz-ig-farben-008-08-bundesarchiv-bild-146-2007-0058-ig-farbenwerke-auschwitz.jpg
+- Original:   
+- Video: 12,000 Prisoners Rented for 3 Marks a Day at Auschwitz https://www.youtube.com/watch?v=yAm-mpCVQQs
+
+MIF-008
+
+### MIF-009: 09 bundesarchiv bild 146 2007 0059 ig farbenwerke auschwitz
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Monowitz and IG Farben
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/monowitz-ig-farben-009-09-bundesarchiv-bild-146-2007-0059-ig-farbenwerke-auschwitz.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/monowitz-ig-farben/monowitz-ig-farben-009-09-bundesarchiv-bild-146-2007-0059-ig-farbenwerke-auschwitz.jpg
+- Original:   
+- Video: 12,000 Prisoners Rented for 3 Marks a Day at Auschwitz https://www.youtube.com/watch?v=yAm-mpCVQQs
+
+MIF-009
+
+### MIF-010: 10 bundesarchiv bild 146 2007 0060 ig farbenwerke auschwitz
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Monowitz and IG Farben
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/monowitz-ig-farben-010-10-bundesarchiv-bild-146-2007-0060-ig-farbenwerke-auschwitz.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/monowitz-ig-farben/monowitz-ig-farben-010-10-bundesarchiv-bild-146-2007-0060-ig-farbenwerke-auschwitz.jpg
+- Original:   
+- Video: 12,000 Prisoners Rented for 3 Marks a Day at Auschwitz https://www.youtube.com/watch?v=yAm-mpCVQQs
+
+MIF-010
+
+### MIF-011: 11 bundesarchiv bild 146 2007 0061 ig farbenwerke auschwitz
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Monowitz and IG Farben
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/monowitz-ig-farben-011-11-bundesarchiv-bild-146-2007-0061-ig-farbenwerke-auschwitz.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/monowitz-ig-farben/monowitz-ig-farben-011-11-bundesarchiv-bild-146-2007-0061-ig-farbenwerke-auschwitz.jpg
+- Original:   
+- Video: 12,000 Prisoners Rented for 3 Marks a Day at Auschwitz https://www.youtube.com/watch?v=yAm-mpCVQQs
+
+MIF-011
+
+### MIF-012: 12 bundesarchiv bild 146 2007 0062 ig farbenwerke auschwitz
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Monowitz and IG Farben
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/monowitz-ig-farben-012-12-bundesarchiv-bild-146-2007-0062-ig-farbenwerke-auschwitz.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/monowitz-ig-farben/monowitz-ig-farben-012-12-bundesarchiv-bild-146-2007-0062-ig-farbenwerke-auschwitz.jpg
+- Original:   
+- Video: 12,000 Prisoners Rented for 3 Marks a Day at Auschwitz https://www.youtube.com/watch?v=yAm-mpCVQQs
+
+MIF-012
+
+### MIF-013: 13 bundesarchiv bild 146 2007 0063 ig farbenwerke auschwitz
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Monowitz and IG Farben
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/monowitz-ig-farben-013-13-bundesarchiv-bild-146-2007-0063-ig-farbenwerke-auschwitz.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/monowitz-ig-farben/monowitz-ig-farben-013-13-bundesarchiv-bild-146-2007-0063-ig-farbenwerke-auschwitz.jpg
+- Original:   
+- Video: 12,000 Prisoners Rented for 3 Marks a Day at Auschwitz https://www.youtube.com/watch?v=yAm-mpCVQQs
+
+MIF-013
+
+### MIF-014: 14 bundesarchiv bild 146 2007 0073 ig farbenwerke auschwitz
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Monowitz and IG Farben
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/monowitz-ig-farben-014-14-bundesarchiv-bild-146-2007-0073-ig-farbenwerke-auschwitz.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/monowitz-ig-farben/monowitz-ig-farben-014-14-bundesarchiv-bild-146-2007-0073-ig-farbenwerke-auschwitz.jpg
+- Original:   
+- Video: 12,000 Prisoners Rented for 3 Marks a Day at Auschwitz https://www.youtube.com/watch?v=yAm-mpCVQQs
+
+MIF-014
+
+### MIF-015: 15 bundesarchiv bild 146 2007 0074 ig farbenwerke auschwitz
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Monowitz and IG Farben
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/monowitz-ig-farben-015-15-bundesarchiv-bild-146-2007-0074-ig-farbenwerke-auschwitz.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/monowitz-ig-farben/monowitz-ig-farben-015-15-bundesarchiv-bild-146-2007-0074-ig-farbenwerke-auschwitz.jpg
+- Original:   
+- Video: 12,000 Prisoners Rented for 3 Marks a Day at Auschwitz https://www.youtube.com/watch?v=yAm-mpCVQQs
+
+MIF-015
+
+### MIF-016: 16 bundesarchiv bild 146 2007 0076 ig farbenwerke auschwitz
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Monowitz and IG Farben
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/monowitz-ig-farben-016-16-bundesarchiv-bild-146-2007-0076-ig-farbenwerke-auschwitz.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/monowitz-ig-farben/monowitz-ig-farben-016-16-bundesarchiv-bild-146-2007-0076-ig-farbenwerke-auschwitz.jpg
+- Original:   
+- Video: 12,000 Prisoners Rented for 3 Marks a Day at Auschwitz https://www.youtube.com/watch?v=yAm-mpCVQQs
+
+MIF-016
+
+### MIF-017: 17 bundesarchiv bild 146 2007 0078 ig farbenwerke auschwitz
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Monowitz and IG Farben
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/monowitz-ig-farben-017-17-bundesarchiv-bild-146-2007-0078-ig-farbenwerke-auschwitz.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/monowitz-ig-farben/monowitz-ig-farben-017-17-bundesarchiv-bild-146-2007-0078-ig-farbenwerke-auschwitz.jpg
+- Original:   
+- Video: 12,000 Prisoners Rented for 3 Marks a Day at Auschwitz https://www.youtube.com/watch?v=yAm-mpCVQQs
+
+MIF-017
+
+### MIF-018: 18 bundesarchiv bild 146 2007 0080 ig farbenwerke auschwitz
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Monowitz and IG Farben
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/monowitz-ig-farben-018-18-bundesarchiv-bild-146-2007-0080-ig-farbenwerke-auschwitz.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/monowitz-ig-farben/monowitz-ig-farben-018-18-bundesarchiv-bild-146-2007-0080-ig-farbenwerke-auschwitz.jpg
+- Original:   
+- Video: 12,000 Prisoners Rented for 3 Marks a Day at Auschwitz https://www.youtube.com/watch?v=yAm-mpCVQQs
+
+MIF-018
+
+### MIF-019: 19 bundesarchiv bild 146 2007 0085 ig farbenwerke auschwitz
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Monowitz and IG Farben
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/monowitz-ig-farben-019-19-bundesarchiv-bild-146-2007-0085-ig-farbenwerke-auschwitz.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/monowitz-ig-farben/monowitz-ig-farben-019-19-bundesarchiv-bild-146-2007-0085-ig-farbenwerke-auschwitz.jpg
+- Original:   
+- Video: 12,000 Prisoners Rented for 3 Marks a Day at Auschwitz https://www.youtube.com/watch?v=yAm-mpCVQQs
+
+MIF-019
+
+### MIF-020: 20 heinrich himmler ig farben auschwitz plant july 1942
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Monowitz and IG Farben
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/monowitz-ig-farben-020-20-heinrich-himmler-ig-farben-auschwitz-plant-july-1942.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/monowitz-ig-farben/monowitz-ig-farben-020-20-heinrich-himmler-ig-farben-auschwitz-plant-july-1942.jpg
+- Original:   
+- Video: 12,000 Prisoners Rented for 3 Marks a Day at Auschwitz https://www.youtube.com/watch?v=yAm-mpCVQQs
+
+MIF-020
+
+### MIF-021: 21 i g farben complex monowice poland nara 305898
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Monowitz and IG Farben
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/monowitz-ig-farben-021-21-i-g-farben-complex-monowice-poland-nara-305898.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/monowitz-ig-farben/monowitz-ig-farben-021-21-i-g-farben-complex-monowice-poland-nara-305898.jpg
+- Original:   
+- Video: 12,000 Prisoners Rented for 3 Marks a Day at Auschwitz https://www.youtube.com/watch?v=yAm-mpCVQQs
+
+MIF-021
+
+### MIF-022: 22 i g farben complex monowice poland nara 305911
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Monowitz and IG Farben
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/monowitz-ig-farben-022-22-i-g-farben-complex-monowice-poland-nara-305911.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/monowitz-ig-farben/monowitz-ig-farben-022-22-i-g-farben-complex-monowice-poland-nara-305911.jpg
+- Original:   
+- Video: 12,000 Prisoners Rented for 3 Marks a Day at Auschwitz https://www.youtube.com/watch?v=yAm-mpCVQQs
+
+MIF-022
+
+### MIF-023: 23 i g farben auschwitz plant
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Monowitz and IG Farben
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/monowitz-ig-farben-023-23-i-g-farben-auschwitz-plant.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/monowitz-ig-farben/monowitz-ig-farben-023-23-i-g-farben-auschwitz-plant.jpg
+- Original:   
+- Video: 12,000 Prisoners Rented for 3 Marks a Day at Auschwitz https://www.youtube.com/watch?v=yAm-mpCVQQs
+
+MIF-023
+
+### MIF-024: 24 primo levi 1942 1943
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Monowitz and IG Farben
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/monowitz-ig-farben-024-24-primo-levi-1942-1943.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/monowitz-ig-farben/monowitz-ig-farben-024-24-primo-levi-1942-1943.jpg
+- Original:   
+- Video: 12,000 Prisoners Rented for 3 Marks a Day at Auschwitz https://www.youtube.com/watch?v=yAm-mpCVQQs
+
+MIF-024
+
+### MIF-025: 25 primo levi 1960
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Monowitz and IG Farben
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/monowitz-ig-farben-025-25-primo-levi-1960.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/monowitz-ig-farben/monowitz-ig-farben-025-25-primo-levi-1960.jpg
+- Original:   
+- Video: 12,000 Prisoners Rented for 3 Marks a Day at Auschwitz https://www.youtube.com/watch?v=yAm-mpCVQQs
+
+MIF-025
+
+### MIF-026: 26 ig farben defendants
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Monowitz and IG Farben
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/monowitz-ig-farben-026-26-ig-farben-defendants.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/monowitz-ig-farben/monowitz-ig-farben-026-26-ig-farben-defendants.jpg
+- Original:   
+- Video: 12,000 Prisoners Rented for 3 Marks a Day at Auschwitz https://www.youtube.com/watch?v=yAm-mpCVQQs
+
+MIF-026
+
+### MIF-027: 27 telford taylor opens the case against ig farben defendants
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Monowitz and IG Farben
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/monowitz-ig-farben-027-27-telford-taylor-opens-the-case-against-ig-farben-defendant.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/monowitz-ig-farben/monowitz-ig-farben-027-27-telford-taylor-opens-the-case-against-ig-farben-defendant.jpg
+- Original:   
+- Video: 12,000 Prisoners Rented for 3 Marks a Day at Auschwitz https://www.youtube.com/watch?v=yAm-mpCVQQs
+
+MIF-027
+
+### MIF-028: 28 fritz ter meer during sentencing at ig farben trial
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Monowitz and IG Farben
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/monowitz-ig-farben-028-28-fritz-ter-meer-during-sentencing-at-ig-farben-trial.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/monowitz-ig-farben/monowitz-ig-farben-028-28-fritz-ter-meer-during-sentencing-at-ig-farben-trial.jpg
+- Original:   
+- Video: 12,000 Prisoners Rented for 3 Marks a Day at Auschwitz https://www.youtube.com/watch?v=yAm-mpCVQQs
+
+MIF-028
+
+### MIF-029: 31 bundesarchiv bild 146 2007 0065 ig farbenwerke auschwitz
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Monowitz and IG Farben
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/monowitz-ig-farben-029-31-bundesarchiv-bild-146-2007-0065-ig-farbenwerke-auschwitz.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/monowitz-ig-farben/monowitz-ig-farben-029-31-bundesarchiv-bild-146-2007-0065-ig-farbenwerke-auschwitz.jpg
+- Original:   
+- Video: 12,000 Prisoners Rented for 3 Marks a Day at Auschwitz https://www.youtube.com/watch?v=yAm-mpCVQQs
+
+MIF-029
+
+### MIF-030: 32 bundesarchiv bild 146 2007 0066 ig farbenwerke auschwitz
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Monowitz and IG Farben
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/monowitz-ig-farben-030-32-bundesarchiv-bild-146-2007-0066-ig-farbenwerke-auschwitz.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/monowitz-ig-farben/monowitz-ig-farben-030-32-bundesarchiv-bild-146-2007-0066-ig-farbenwerke-auschwitz.jpg
+- Original:   
+- Video: 12,000 Prisoners Rented for 3 Marks a Day at Auschwitz https://www.youtube.com/watch?v=yAm-mpCVQQs
+
+MIF-030
+
+### MIF-031: 33 bundesarchiv bild 146 2007 0075 ig farbenwerke auschwitz
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Monowitz and IG Farben
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/monowitz-ig-farben-031-33-bundesarchiv-bild-146-2007-0075-ig-farbenwerke-auschwitz.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/monowitz-ig-farben/monowitz-ig-farben-031-33-bundesarchiv-bild-146-2007-0075-ig-farbenwerke-auschwitz.jpg
+- Original:   
+- Video: 12,000 Prisoners Rented for 3 Marks a Day at Auschwitz https://www.youtube.com/watch?v=yAm-mpCVQQs
+
+MIF-031
+
+### MIF-032: 34 bundesarchiv bild 146 2007 0077 ig farbenwerke auschwitz
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Monowitz and IG Farben
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/monowitz-ig-farben-032-34-bundesarchiv-bild-146-2007-0077-ig-farbenwerke-auschwitz.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/monowitz-ig-farben/monowitz-ig-farben-032-34-bundesarchiv-bild-146-2007-0077-ig-farbenwerke-auschwitz.jpg
+- Original:   
+- Video: 12,000 Prisoners Rented for 3 Marks a Day at Auschwitz https://www.youtube.com/watch?v=yAm-mpCVQQs
+
+MIF-032
+
+### MIF-033: 35 bundesarchiv bild 146 2007 0082 ig farbenwerke auschwitz
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Monowitz and IG Farben
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/monowitz-ig-farben-033-35-bundesarchiv-bild-146-2007-0082-ig-farbenwerke-auschwitz.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/monowitz-ig-farben/monowitz-ig-farben-033-35-bundesarchiv-bild-146-2007-0082-ig-farbenwerke-auschwitz.jpg
+- Original:   
+- Video: 12,000 Prisoners Rented for 3 Marks a Day at Auschwitz https://www.youtube.com/watch?v=yAm-mpCVQQs
+
+MIF-033
+
+### MIF-034: 36 ig farben defendants read indictments
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Monowitz and IG Farben
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/monowitz-ig-farben-034-36-ig-farben-defendants-read-indictments.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/monowitz-ig-farben/monowitz-ig-farben-034-36-ig-farben-defendants-read-indictments.jpg
+- Original:   
+- Video: 12,000 Prisoners Rented for 3 Marks a Day at Auschwitz https://www.youtube.com/watch?v=yAm-mpCVQQs
+
+MIF-034
+
+### MIF-035: 37 primo levi buchenwald memorial
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Monowitz and IG Farben
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/monowitz-ig-farben-035-37-primo-levi-buchenwald-memorial.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/monowitz-ig-farben/monowitz-ig-farben-035-37-primo-levi-buchenwald-memorial.jpg
+- Original:   
+- Video: 12,000 Prisoners Rented for 3 Marks a Day at Auschwitz https://www.youtube.com/watch?v=yAm-mpCVQQs
+
+MIF-035
 
