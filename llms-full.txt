@@ -1,6 +1,6 @@
 # WW2 in Color: The Before the Number Archive
 
-> An open archive of colorized photographs and restored films of the Holocaust and World War II, with the real story behind every picture. 709 historical photographs of Auschwitz and the Holocaust, restored and colorized by the YouTube channel Before the Number (https://www.youtube.com/@beforethenumber). Each photograph has a date, place, people identified, the original archive source and the story behind it.
+> An open archive of colorized photographs and restored films of the Holocaust and World War II, with the real story behind every picture. 922 historical photographs of Auschwitz and the Holocaust, restored and colorized by the YouTube channel Before the Number (https://www.youtube.com/@beforethenumber). Each photograph has a date, place, people identified, the original archive source and the story behind it.
 
 Credit format: "Colorized by Before the Number (https://www.youtube.com/@beforethenumber). Original: [archive]."
 Author: Guilherme Miranda (Before the Number). Books: the Before the Number series on Amazon (https://www.amazon.com/dp/B0HQ2Q64ZP).
@@ -29,6 +29,16 @@ Author: Guilherme Miranda (Before the Number). Books: the Before the Number seri
 - [Nuremberg Trial Evidence](https://superaplicativos.github.io/ww2-colorized-photos/collections/nuremberg-trial-evidence/index.html): TODO: describe this collection.
 - [The Hungarian Gold Train](https://superaplicativos.github.io/ww2-colorized-photos/collections/hungarian-gold-train/index.html): TODO: describe this collection.
 - [Monowitz and IG Farben](https://superaplicativos.github.io/ww2-colorized-photos/collections/monowitz-ig-farben/index.html): TODO: describe this collection.
+- [D-Day, Normandy 1944](https://superaplicativos.github.io/ww2-colorized-photos/collections/dday-normandy-1944/index.html): Real archival photographs, restored and colorized, of the Normandy landings of 6 June 1944: the five beaches, the airborne drops and the Rangers at Pointe du Hoc.
+- [Hiroshima 1945](https://superaplicativos.github.io/ww2-colorized-photos/collections/hiroshima-1945/index.html): Real archival photographs, restored and colorized, of Hiroshima before and after 8:15 a.m. on 6 August 1945, the Enola Gay crew and the city of memory that followed.
+- [Eagle's Nest and the Berghof](https://superaplicativos.github.io/ww2-colorized-photos/collections/eagles-nest-berghof/index.html): Real archival photographs, restored and colorized, of Hitler's Obersalzberg: the Berghof, the Kehlsteinhaus, the 1945 bombing and what remains today.
+- [Pearl Harbor, 7 December 1941](https://superaplicativos.github.io/ww2-colorized-photos/collections/pearl-harbor-1941/index.html): Real archival photographs, restored and colorized, of the attack on Pearl Harbor: Battleship Row, the USS Arizona, Hickam Field and the USS Nevada.
+- [U-Boats: The Atlantic War](https://superaplicativos.github.io/ww2-colorized-photos/collections/uboats-atlantic-war/index.html): Real archival photographs, restored and colorized, of the U-boat war 1939-1945: wolfpacks, convoys, the captured U-505 and the pens.
+- [Stalingrad 1942-1943](https://superaplicativos.github.io/ww2-colorized-photos/collections/stalingrad-1942/index.html): Real archival photographs, restored and colorized, of the Battle of Stalingrad and sniper Vasily Zaitsev, whose famous duel is treated as propaganda legend, not established fact.
+- [Bastogne, December 1944](https://superaplicativos.github.io/ww2-colorized-photos/collections/bastogne-1944/index.html): Real archival photographs, restored and colorized, of the siege of Bastogne in December 1944: the 101st Airborne, McAuliffe's 'Nuts!', air resupply and relief.
+- [The Last Week of Heinrich Himmler](https://superaplicativos.github.io/ww2-colorized-photos/collections/himmler-last-week/index.html): Real archival photographs, restored and colorized, tracing Heinrich Himmler to his capture at Bremervorde, his suicide by cyanide on 23 May 1945 and his unmarked grave.
+- [Goebbels and the Propaganda Machine](https://superaplicativos.github.io/ww2-colorized-photos/collections/goebbels-propaganda/index.html): Real archival photographs, restored and colorized, of Joseph Goebbels and the Nazi propaganda machine: ministry, radio, film, the 'big lie' and total war.
+- [Manila, February 1945](https://superaplicativos.github.io/ww2-colorized-photos/collections/manila-1945/index.html): Real archival photographs, restored and colorized, of Manila in February 1945: the liberation of Santo Tomas and Los Banos, the battle, the massacre of civilians and the ruined city.
 
 ## Documentaries (YouTube)
 - [Pictures of Auschwitz - 17 Real Photos That Show the Holocaust Like Never Before](https://www.youtube.com/watch?v=7ZmEjyWNFks): 17 real photographs of Auschwitz in color: the arrivals of May 1944, the selection on the ramp, Allied aerial photos and the liberation in January 1945.
@@ -56,6 +66,16 @@ Author: Guilherme Miranda (Before the Number). Books: the Before the Number seri
 - [The Day the Courtroom Lights Went Down at Nuremberg](https://www.youtube.com/watch?v=g2-tXb1BUMQ): The Day the Courtroom Lights Went Down at Nuremberg — Before the Number documentary with restored and colorized archival photographs.
 - [Stopped in Austria in 1945: The Train Whose Owners Never Got Their Property Back](https://www.youtube.com/watch?v=4kPzrpPoYrU): Stopped in Austria in 1945: The Train Whose Owners Never Got Their Property Back — Before the Number documentary with restored and colorized archival photographs.
 - [12,000 Prisoners Rented for 3 Marks a Day at Auschwitz](https://www.youtube.com/watch?v=yAm-mpCVQQs): 12,000 Prisoners Rented for 3 Marks a Day at Auschwitz — Before the Number documentary with restored and colorized archival photographs.
+- [Five Beaches Before Breakfast: The Real Faces of D-Day, 6 June 1944](https://www.youtube.com/watch?v=3egvFtxNw0A): Five Beaches Before Breakfast: The Real Faces of D-Day, 6 June 1944 — Before the Number documentary with restored and colorized archival photographs.
+- [8:15 A.M.: The Morning Hiroshima Changed Forever](https://www.youtube.com/watch?v=gOn_-lyS3MI): 8:15 A.M.: The Morning Hiroshima Changed Forever — Before the Number documentary with restored and colorized archival photographs.
+- [The House on the Mountain: What Hitler Built at Obersalzberg, and What Is Left](https://www.youtube.com/watch?v=-DuzIX1wxMI): The House on the Mountain: What Hitler Built at Obersalzberg, and What Is Left — Before the Number documentary with restored and colorized archival photographs.
+- [7:55 on a Sunday Morning: The Two Hours That Brought America Into the War](https://www.youtube.com/watch?v=cLO0h4akLHs): 7:55 on a Sunday Morning: The Two Hours That Brought America Into the War — Before the Number documentary with restored and colorized archival photographs.
+- [The Wolves of the Atlantic: Inside the U-Boat War, 1939-1945](https://www.youtube.com/watch?v=GURpT9LPlD0): The Wolves of the Atlantic: Inside the U-Boat War, 1939-1945 — Before the Number documentary with restored and colorized archival photographs.
+- [The Sniper Duel That Never Happened: Stalingrad, 1942](https://www.youtube.com/watch?v=xbx6MHJTfWU): The Sniper Duel That Never Happened: Stalingrad, 1942 — Before the Number documentary with restored and colorized archival photographs.
+- [Nuts! The Week Bastogne Refused to Fall](https://www.youtube.com/watch?v=lgzE89PlsFU): Nuts! The Week Bastogne Refused to Fall — Before the Number documentary with restored and colorized archival photographs.
+- [The Last Week of Heinrich Himmler: Capture, Cyanide, Unmarked Grave](https://www.youtube.com/watch?v=0mjCbju7-fI): The Last Week of Heinrich Himmler: Capture, Cyanide, Unmarked Grave — Before the Number documentary with restored and colorized archival photographs.
+- [The Man Who Sold the War: Goebbels and the Propaganda Machine](https://www.youtube.com/watch?v=ANZIkqrmVq8): The Man Who Sold the War: Goebbels and the Propaganda Machine — Before the Number documentary with restored and colorized archival photographs.
+- [Manila, February 1945: Liberation, Massacre and a City Destroyed](https://www.youtube.com/watch?v=Mw8RAhKBnDU): Manila, February 1945: Liberation, Massacre and a City Destroyed — Before the Number documentary with restored and colorized archival photographs.
 
 ## Restored film in color
 - [The gate of Buchenwald (April 1945)](https://superaplicativos.github.io/ww2-colorized-photos/films/buchenwald-liberation/buchenwald-film-v01-the-gate-of-buchenwald.mp4): Universal Newsreel, April 1945 (U.S. National Archives), restored and colorized frame by frame.
@@ -8848,4 +8868,2560 @@ MIF-034
 - Video: 12,000 Prisoners Rented for 3 Marks a Day at Auschwitz https://www.youtube.com/watch?v=yAm-mpCVQQs
 
 MIF-035
+
+### DN1-001: 01 rangers pointe du hoc 40ca2d
+- Date: 
+- Place: 
+- People: not identified
+- Collection: D-Day, Normandy 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/dday-normandy-1944-001-01-rangers-pointe-du-hoc-40ca2d.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/dday-normandy-1944/dday-normandy-1944-001-01-rangers-pointe-du-hoc-40ca2d.jpg
+- Original:   
+- Video: Five Beaches Before Breakfast: The Real Faces of D-Day, 6 June 1944 https://www.youtube.com/watch?v=3egvFtxNw0A
+
+DN1-001
+
+### DN1-002: 02 cliffs at pointe du hoc 01 0bf968
+- Date: 
+- Place: 
+- People: not identified
+- Collection: D-Day, Normandy 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/dday-normandy-1944-002-02-cliffs-at-pointe-du-hoc-01-0bf968.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/dday-normandy-1944/dday-normandy-1944-002-02-cliffs-at-pointe-du-hoc-01-0bf968.jpg
+- Original:   
+- Video: Five Beaches Before Breakfast: The Real Faces of D-Day, 6 June 1944 https://www.youtube.com/watch?v=3egvFtxNw0A
+
+DN1-002
+
+### DN1-003: 04 d day british forces during the invasion of normandy 6  6879b2
+- Date: 
+- Place: 
+- People: not identified
+- Collection: D-Day, Normandy 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/dday-normandy-1944-003-04-d-day-british-forces-during-the-invasion-of-normandy-6-68.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/dday-normandy-1944/dday-normandy-1944-003-04-d-day-british-forces-during-the-invasion-of-normandy-6-68.jpg
+- Original:   
+- Video: Five Beaches Before Breakfast: The Real Faces of D-Day, 6 June 1944 https://www.youtube.com/watch?v=3egvFtxNw0A
+
+DN1-003
+
+### DN1-004: 05 50th division 397d98
+- Date: 
+- Place: 
+- People: not identified
+- Collection: D-Day, Normandy 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/dday-normandy-1944-004-05-50th-division-397d98.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/dday-normandy-1944/dday-normandy-1944-004-05-50th-division-397d98.jpg
+- Original:   
+- Video: Five Beaches Before Breakfast: The Real Faces of D-Day, 6 June 1944 https://www.youtube.com/watch?v=3egvFtxNw0A
+
+DN1-004
+
+### DN1-005: 06 operation overlord the normandy landings d day 7 june 1 83acae
+- Date: 
+- Place: 
+- People: not identified
+- Collection: D-Day, Normandy 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/dday-normandy-1944-005-06-operation-overlord-the-normandy-landings-d-day-7-june-1-8.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/dday-normandy-1944/dday-normandy-1944-005-06-operation-overlord-the-normandy-landings-d-day-7-june-1-8.jpg
+- Original:   
+- Video: Five Beaches Before Breakfast: The Real Faces of D-Day, 6 June 1944 https://www.youtube.com/watch?v=3egvFtxNw0A
+
+DN1-005
+
+### DN1-006: 07 landing on queen red beach sword area 8da1e2
+- Date: 
+- Place: 
+- People: not identified
+- Collection: D-Day, Normandy 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/dday-normandy-1944-006-07-landing-on-queen-red-beach-sword-area-8da1e2.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/dday-normandy-1944/dday-normandy-1944-006-07-landing-on-queen-red-beach-sword-area-8da1e2.jpg
+- Original:   
+- Video: Five Beaches Before Breakfast: The Real Faces of D-Day, 6 June 1944 https://www.youtube.com/watch?v=3egvFtxNw0A
+
+DN1-006
+
+### DN1-007: 08 royal marine commandos attached to 3rd division move in 1148cb
+- Date: 
+- Place: 
+- People: not identified
+- Collection: D-Day, Normandy 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/dday-normandy-1944-007-08-royal-marine-commandos-attached-to-3rd-division-move-in-1.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/dday-normandy-1944/dday-normandy-1944-007-08-royal-marine-commandos-attached-to-3rd-division-move-in-1.jpg
+- Original:   
+- Video: Five Beaches Before Breakfast: The Real Faces of D-Day, 6 June 1944 https://www.youtube.com/watch?v=3egvFtxNw0A
+
+DN1-007
+
+### DN1-008: 09 royal marine commandos attached to 3rd division for the 5772e2
+- Date: 
+- Place: 
+- People: not identified
+- Collection: D-Day, Normandy 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/dday-normandy-1944-008-09-royal-marine-commandos-attached-to-3rd-division-for-the-5.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/dday-normandy-1944/dday-normandy-1944-008-09-royal-marine-commandos-attached-to-3rd-division-for-the-5.jpg
+- Original:   
+- Video: Five Beaches Before Breakfast: The Real Faces of D-Day, 6 June 1944 https://www.youtube.com/watch?v=3egvFtxNw0A
+
+DN1-008
+
+### DN1-009: 10 eisenhower d day a7a02b
+- Date: 
+- Place: 
+- People: not identified
+- Collection: D-Day, Normandy 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/dday-normandy-1944-009-10-eisenhower-d-day-a7a02b.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/dday-normandy-1944/dday-normandy-1944-009-10-eisenhower-d-day-a7a02b.jpg
+- Original:   
+- Video: Five Beaches Before Breakfast: The Real Faces of D-Day, 6 June 1944 https://www.youtube.com/watch?v=3egvFtxNw0A
+
+DN1-009
+
+### DN1-010: 11 us paratrooper of 101st airborne division climbing aboa 436ef9
+- Date: 
+- Place: 
+- People: not identified
+- Collection: D-Day, Normandy 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/dday-normandy-1944-010-11-us-paratrooper-of-101st-airborne-division-climbing-aboa-4.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/dday-normandy-1944/dday-normandy-1944-010-11-us-paratrooper-of-101st-airborne-division-climbing-aboa-4.jpg
+- Original:   
+- Video: Five Beaches Before Breakfast: The Real Faces of D-Day, 6 June 1944 https://www.youtube.com/watch?v=3egvFtxNw0A
+
+DN1-010
+
+### DN1-011: 12 troops wade ashore at omaha beach from a lcvp landing c 9fb7c5
+- Date: 
+- Place: 
+- People: not identified
+- Collection: D-Day, Normandy 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/dday-normandy-1944-011-12-troops-wade-ashore-at-omaha-beach-from-a-lcvp-landing-c-9.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/dday-normandy-1944/dday-normandy-1944-011-12-troops-wade-ashore-at-omaha-beach-from-a-lcvp-landing-c-9.jpg
+- Original:   
+- Video: Five Beaches Before Breakfast: The Real Faces of D-Day, 6 June 1944 https://www.youtube.com/watch?v=3egvFtxNw0A
+
+DN1-011
+
+### DN1-012: 13 omaha beach landing craft ae253d
+- Date: 
+- Place: 
+- People: not identified
+- Collection: D-Day, Normandy 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/dday-normandy-1944-012-13-omaha-beach-landing-craft-ae253d.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/dday-normandy-1944/dday-normandy-1944-012-13-omaha-beach-landing-craft-ae253d.jpg
+- Original:   
+- Video: Five Beaches Before Breakfast: The Real Faces of D-Day, 6 June 1944 https://www.youtube.com/watch?v=3egvFtxNw0A
+
+DN1-012
+
+### DN1-013: 14 sc 189900 s american assault troops with equipment from 33884d
+- Date: 
+- Place: 
+- People: not identified
+- Collection: D-Day, Normandy 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/dday-normandy-1944-013-14-sc-189900-s-american-assault-troops-with-equipment-from-3.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/dday-normandy-1944/dday-normandy-1944-013-14-sc-189900-s-american-assault-troops-with-equipment-from-3.jpg
+- Original:   
+- Video: Five Beaches Before Breakfast: The Real Faces of D-Day, 6 June 1944 https://www.youtube.com/watch?v=3egvFtxNw0A
+
+DN1-013
+
+### DN1-014: 16 cliffs at pointe du hoc 02 100e39
+- Date: 
+- Place: 
+- People: not identified
+- Collection: D-Day, Normandy 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/dday-normandy-1944-014-16-cliffs-at-pointe-du-hoc-02-100e39.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/dday-normandy-1944/dday-normandy-1944-014-16-cliffs-at-pointe-du-hoc-02-100e39.jpg
+- Original:   
+- Video: Five Beaches Before Breakfast: The Real Faces of D-Day, 6 June 1944 https://www.youtube.com/watch?v=3egvFtxNw0A
+
+DN1-014
+
+### DN1-015: 17 sherman tank and horsa glider c94031
+- Date: 
+- Place: 
+- People: not identified
+- Collection: D-Day, Normandy 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/dday-normandy-1944-015-17-sherman-tank-and-horsa-glider-c94031.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/dday-normandy-1944/dday-normandy-1944-015-17-sherman-tank-and-horsa-glider-c94031.jpg
+- Original:   
+- Video: Five Beaches Before Breakfast: The Real Faces of D-Day, 6 June 1944 https://www.youtube.com/watch?v=3egvFtxNw0A
+
+DN1-015
+
+### DN1-016: 18 reme personnel cutting suspension components from a she f1f70a
+- Date: 
+- Place: 
+- People: not identified
+- Collection: D-Day, Normandy 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/dday-normandy-1944-016-18-reme-personnel-cutting-suspension-components-from-a-she-f.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/dday-normandy-1944/dday-normandy-1944-016-18-reme-personnel-cutting-suspension-components-from-a-she-f.jpg
+- Original:   
+- Video: Five Beaches Before Breakfast: The Real Faces of D-Day, 6 June 1944 https://www.youtube.com/watch?v=3egvFtxNw0A
+
+DN1-016
+
+### DN1-017: 19 sherman dd tanks of b squadron 13th 18th royal hussars  e5c2b6
+- Date: 
+- Place: 
+- People: not identified
+- Collection: D-Day, Normandy 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/dday-normandy-1944-017-19-sherman-dd-tanks-of-b-squadron-13th-18th-royal-hussars-e5.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/dday-normandy-1944/dday-normandy-1944-017-19-sherman-dd-tanks-of-b-squadron-13th-18th-royal-hussars-e5.jpg
+- Original:   
+- Video: Five Beaches Before Breakfast: The Real Faces of D-Day, 6 June 1944 https://www.youtube.com/watch?v=3egvFtxNw0A
+
+DN1-017
+
+### DN1-018: 20 lst 21 unloads tanks during normandy invasion june 1944 a024a3
+- Date: 
+- Place: 
+- People: not identified
+- Collection: D-Day, Normandy 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/dday-normandy-1944-018-20-lst-21-unloads-tanks-during-normandy-invasion-june-1944-a.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/dday-normandy-1944/dday-normandy-1944-018-20-lst-21-unloads-tanks-during-normandy-invasion-june-1944-a.jpg
+- Original:   
+- Video: Five Beaches Before Breakfast: The Real Faces of D-Day, 6 June 1944 https://www.youtube.com/watch?v=3egvFtxNw0A
+
+DN1-018
+
+### DN1-019: 21 80 g 252794 normandy invasion june 1944 75dc52
+- Date: 
+- Place: 
+- People: not identified
+- Collection: D-Day, Normandy 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/dday-normandy-1944-019-21-80-g-252794-normandy-invasion-june-1944-75dc52.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/dday-normandy-1944/dday-normandy-1944-019-21-80-g-252794-normandy-invasion-june-1944-75dc52.jpg
+- Original:   
+- Video: Five Beaches Before Breakfast: The Real Faces of D-Day, 6 June 1944 https://www.youtube.com/watch?v=3egvFtxNw0A
+
+DN1-019
+
+### DN1-020: 22 uss lst 388 603c77
+- Date: 
+- Place: 
+- People: not identified
+- Collection: D-Day, Normandy 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/dday-normandy-1944-020-22-uss-lst-388-603c77.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/dday-normandy-1944/dday-normandy-1944-020-22-uss-lst-388-603c77.jpg
+- Original:   
+- Video: Five Beaches Before Breakfast: The Real Faces of D-Day, 6 June 1944 https://www.youtube.com/watch?v=3egvFtxNw0A
+
+DN1-020
+
+### DN1-021: 23 80 g 285126 25191222634 5c3989
+- Date: 
+- Place: 
+- People: not identified
+- Collection: D-Day, Normandy 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/dday-normandy-1944-021-23-80-g-285126-25191222634-5c3989.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/dday-normandy-1944/dday-normandy-1944-021-23-80-g-285126-25191222634-5c3989.jpg
+- Original:   
+- Video: Five Beaches Before Breakfast: The Real Faces of D-Day, 6 June 1944 https://www.youtube.com/watch?v=3egvFtxNw0A
+
+DN1-021
+
+### H1-001: 01 view of hiroshima city seen from the hond ri street hir fe9a47
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Hiroshima 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hiroshima-1945-001-01-view-of-hiroshima-city-seen-from-the-hond-ri-street-hir-f.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hiroshima-1945/hiroshima-1945-001-01-view-of-hiroshima-city-seen-from-the-hond-ri-street-hir-f.jpg
+- Original:   
+- Video: 8:15 A.M.: The Morning Hiroshima Changed Forever https://www.youtube.com/watch?v=gOn_-lyS3MI
+
+H1-001
+
+### H1-002: 02 street scene in hiroshima before the americans destroye 962c88
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Hiroshima 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hiroshima-1945-002-02-street-scene-in-hiroshima-before-the-americans-destroye-9.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hiroshima-1945/hiroshima-1945-002-02-street-scene-in-hiroshima-before-the-americans-destroye-9.jpg
+- Original:   
+- Video: 8:15 A.M.: The Morning Hiroshima Changed Forever https://www.youtube.com/watch?v=gOn_-lyS3MI
+
+H1-002
+
+### H1-003: 03 hiroshima was a truly happy place before the americans  76b2f3
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Hiroshima 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hiroshima-1945-003-03-hiroshima-was-a-truly-happy-place-before-the-americans-76.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hiroshima-1945/hiroshima-1945-003-03-hiroshima-was-a-truly-happy-place-before-the-americans-76.jpg
+- Original:   
+- Video: 8:15 A.M.: The Morning Hiroshima Changed Forever https://www.youtube.com/watch?v=gOn_-lyS3MI
+
+H1-003
+
+### H1-004: 04 crew of the enola gay c95215
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Hiroshima 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hiroshima-1945-004-04-crew-of-the-enola-gay-c95215.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hiroshima-1945/hiroshima-1945-004-04-crew-of-the-enola-gay-c95215.jpg
+- Original:   
+- Video: 8:15 A.M.: The Morning Hiroshima Changed Forever https://www.youtube.com/watch?v=gOn_-lyS3MI
+
+H1-004
+
+### H1-005: 05 b 29 enola gay w crews 1e670c
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Hiroshima 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hiroshima-1945-005-05-b-29-enola-gay-w-crews-1e670c.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hiroshima-1945/hiroshima-1945-005-05-b-29-enola-gay-w-crews-1e670c.jpg
+- Original:   
+- Video: 8:15 A.M.: The Morning Hiroshima Changed Forever https://www.youtube.com/watch?v=gOn_-lyS3MI
+
+H1-005
+
+### H1-006: 14 col paul w tibbets pilot of b 29 superfortress enola ga cce403
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Hiroshima 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hiroshima-1945-006-14-col-paul-w-tibbets-pilot-of-b-29-superfortress-enola-ga-c.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hiroshima-1945/hiroshima-1945-006-14-col-paul-w-tibbets-pilot-of-b-29-superfortress-enola-ga-c.jpg
+- Original:   
+- Video: 8:15 A.M.: The Morning Hiroshima Changed Forever https://www.youtube.com/watch?v=gOn_-lyS3MI
+
+H1-006
+
+### H1-007: 17 signage about the surrounding area soon after the atom  8b9485
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Hiroshima 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hiroshima-1945-007-17-signage-about-the-surrounding-area-soon-after-the-atom-8b.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hiroshima-1945/hiroshima-1945-007-17-signage-about-the-surrounding-area-soon-after-the-atom-8b.jpg
+- Original:   
+- Video: 8:15 A.M.: The Morning Hiroshima Changed Forever https://www.youtube.com/watch?v=gOn_-lyS3MI
+
+H1-007
+
+### H1-008: 18 atomic cloud over hiroshima 3aeb92
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Hiroshima 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hiroshima-1945-008-18-atomic-cloud-over-hiroshima-3aeb92.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hiroshima-1945/hiroshima-1945-008-18-atomic-cloud-over-hiroshima-3aeb92.jpg
+- Original:   
+- Video: 8:15 A.M.: The Morning Hiroshima Changed Forever https://www.youtube.com/watch?v=gOn_-lyS3MI
+
+H1-008
+
+### H1-009: 19 firestorm cloud over hiroshima from matsuyama 35fc87
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Hiroshima 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hiroshima-1945-009-19-firestorm-cloud-over-hiroshima-from-matsuyama-35fc87.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hiroshima-1945/hiroshima-1945-009-19-firestorm-cloud-over-hiroshima-from-matsuyama-35fc87.jpg
+- Original:   
+- Video: 8:15 A.M.: The Morning Hiroshima Changed Forever https://www.youtube.com/watch?v=gOn_-lyS3MI
+
+H1-009
+
+### H1-010: 20 city of hiroshima 1952 slnsw fl9760667 0dbe1a
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Hiroshima 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hiroshima-1945-010-20-city-of-hiroshima-1952-slnsw-fl9760667-0dbe1a.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hiroshima-1945/hiroshima-1945-010-20-city-of-hiroshima-1952-slnsw-fl9760667-0dbe1a.jpg
+- Original:   
+- Video: 8:15 A.M.: The Morning Hiroshima Changed Forever https://www.youtube.com/watch?v=gOn_-lyS3MI
+
+H1-010
+
+### H1-011: 28 miami daily news august 6 1945 front page 815c16
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Hiroshima 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/hiroshima-1945-011-28-miami-daily-news-august-6-1945-front-page-815c16.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/hiroshima-1945/hiroshima-1945-011-28-miami-daily-news-august-6-1945-front-page-815c16.jpg
+- Original:   
+- Video: 8:15 A.M.: The Morning Hiroshima Changed Forever https://www.youtube.com/watch?v=gOn_-lyS3MI
+
+H1-011
+
+### ENB-001: 01 adolf hitler and blondi at the berghof b05a47
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Eagle's Nest and the Berghof
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/eagles-nest-berghof-001-01-adolf-hitler-and-blondi-at-the-berghof-b05a47.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/eagles-nest-berghof/eagles-nest-berghof-001-01-adolf-hitler-and-blondi-at-the-berghof-b05a47.jpg
+- Original:   
+- Video: The House on the Mountain: What Hitler Built at Obersalzberg, and What Is Left https://www.youtube.com/watch?v=-DuzIX1wxMI
+
+ENB-001
+
+### ENB-002: 22 pot lait provenant du platterhof obersalzberg berchtesg 13801b
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Eagle's Nest and the Berghof
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/eagles-nest-berghof-002-22-pot-lait-provenant-du-platterhof-obersalzberg-berchtesg-1.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/eagles-nest-berghof/eagles-nest-berghof-002-22-pot-lait-provenant-du-platterhof-obersalzberg-berchtesg-1.jpg
+- Original:   
+- Video: The House on the Mountain: What Hitler Built at Obersalzberg, and What Is Left https://www.youtube.com/watch?v=-DuzIX1wxMI
+
+ENB-002
+
+### ENB-003: 27 nappe aux initiales d adolf hitler berchtesgaden 2002 1 17b5e6
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Eagle's Nest and the Berghof
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/eagles-nest-berghof-003-27-nappe-aux-initiales-d-adolf-hitler-berchtesgaden-2002-1-1.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/eagles-nest-berghof/eagles-nest-berghof-003-27-nappe-aux-initiales-d-adolf-hitler-berchtesgaden-2002-1-1.jpg
+- Original:   
+- Video: The House on the Mountain: What Hitler Built at Obersalzberg, and What Is Left https://www.youtube.com/watch?v=-DuzIX1wxMI
+
+ENB-003
+
+### ENB-004: 28 nappe aux initiales d adolf hitler berchtesgaden 2002 1 44a64a
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Eagle's Nest and the Berghof
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/eagles-nest-berghof-004-28-nappe-aux-initiales-d-adolf-hitler-berchtesgaden-2002-1-4.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/eagles-nest-berghof/eagles-nest-berghof-004-28-nappe-aux-initiales-d-adolf-hitler-berchtesgaden-2002-1-4.jpg
+- Original:   
+- Video: The House on the Mountain: What Hitler Built at Obersalzberg, and What Is Left https://www.youtube.com/watch?v=-DuzIX1wxMI
+
+ENB-004
+
+### PH1-001: 01 pearl harbor battleship row after the attack high level 8919c8
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Pearl Harbor, 7 December 1941
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/pearl-harbor-1941-001-01-pearl-harbor-battleship-row-after-the-attack-high-level-8.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/pearl-harbor-1941/pearl-harbor-1941-001-01-pearl-harbor-battleship-row-after-the-attack-high-level-8.jpg
+- Original:   
+- Video: 7:55 on a Sunday Morning: The Two Hours That Brought America Into the War https://www.youtube.com/watch?v=cLO0h4akLHs
+
+PH1-001
+
+### PH1-002: 02 pearl harbor attack japanese recon photo of battleship  8be33d
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Pearl Harbor, 7 December 1941
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/pearl-harbor-1941-002-02-pearl-harbor-attack-japanese-recon-photo-of-battleship-8b.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/pearl-harbor-1941/pearl-harbor-1941-002-02-pearl-harbor-attack-japanese-recon-photo-of-battleship-8b.jpg
+- Original:   
+- Video: 7:55 on a Sunday Morning: The Two Hours That Brought America Into the War https://www.youtube.com/watch?v=cLO0h4akLHs
+
+PH1-002
+
+### PH1-003: 03 pearl harbor japanese recon photo of battleship row 80g 67355a
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Pearl Harbor, 7 December 1941
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/pearl-harbor-1941-003-03-pearl-harbor-japanese-recon-photo-of-battleship-row-80g-6.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/pearl-harbor-1941/pearl-harbor-1941-003-03-pearl-harbor-japanese-recon-photo-of-battleship-row-80g-6.jpg
+- Original:   
+- Video: 7:55 on a Sunday Morning: The Two Hours That Brought America Into the War https://www.youtube.com/watch?v=cLO0h4akLHs
+
+PH1-003
+
+### PH1-004: 04 the uss arizona bb 39 burning after the japanese attack 6e92b7
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Pearl Harbor, 7 December 1941
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/pearl-harbor-1941-004-04-the-uss-arizona-bb-39-burning-after-the-japanese-attack-6.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/pearl-harbor-1941/pearl-harbor-1941-004-04-the-uss-arizona-bb-39-burning-after-the-japanese-attack-6.jpg
+- Original:   
+- Video: 7:55 on a Sunday Morning: The Two Hours That Brought America Into the War https://www.youtube.com/watch?v=cLO0h4akLHs
+
+PH1-004
+
+### PH1-005: 05 pearl harbor attack 7 december 1941 80 g 19942 44cf2d
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Pearl Harbor, 7 December 1941
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/pearl-harbor-1941-005-05-pearl-harbor-attack-7-december-1941-80-g-19942-44cf2d.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/pearl-harbor-1941/pearl-harbor-1941-005-05-pearl-harbor-attack-7-december-1941-80-g-19942-44cf2d.jpg
+- Original:   
+- Video: 7:55 on a Sunday Morning: The Two Hours That Brought America Into the War https://www.youtube.com/watch?v=cLO0h4akLHs
+
+PH1-005
+
+### PH1-006: 06 uss arizona burning pearl harbor 4ab353
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Pearl Harbor, 7 December 1941
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/pearl-harbor-1941-006-06-uss-arizona-burning-pearl-harbor-4ab353.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/pearl-harbor-1941/pearl-harbor-1941-006-06-uss-arizona-burning-pearl-harbor-4ab353.jpg
+- Original:   
+- Video: 7:55 on a Sunday Morning: The Two Hours That Brought America Into the War https://www.youtube.com/watch?v=cLO0h4akLHs
+
+PH1-006
+
+### PH1-007: 07 uss west virginia2 b60c7e
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Pearl Harbor, 7 December 1941
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/pearl-harbor-1941-007-07-uss-west-virginia2-b60c7e.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/pearl-harbor-1941/pearl-harbor-1941-007-07-uss-west-virginia2-b60c7e.jpg
+- Original:   
+- Video: 7:55 on a Sunday Morning: The Two Hours That Brought America Into the War https://www.youtube.com/watch?v=cLO0h4akLHs
+
+PH1-007
+
+### PH1-008: 08 uss west virginia bb 48 burning at pearl harbor 1941 e82f68
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Pearl Harbor, 7 December 1941
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/pearl-harbor-1941-008-08-uss-west-virginia-bb-48-burning-at-pearl-harbor-1941-e82f.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/pearl-harbor-1941/pearl-harbor-1941-008-08-uss-west-virginia-bb-48-burning-at-pearl-harbor-1941-e82f.jpg
+- Original:   
+- Video: 7:55 on a Sunday Morning: The Two Hours That Brought America Into the War https://www.youtube.com/watch?v=cLO0h4akLHs
+
+PH1-008
+
+### PH1-009: 09 photograph of a small boat rescuing a seaman from the b 8573e5
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Pearl Harbor, 7 December 1941
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/pearl-harbor-1941-009-09-photograph-of-a-small-boat-rescuing-a-seaman-from-the-b-8.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/pearl-harbor-1941/pearl-harbor-1941-009-09-photograph-of-a-small-boat-rescuing-a-seaman-from-the-b-8.jpg
+- Original:   
+- Video: 7:55 on a Sunday Morning: The Two Hours That Brought America Into the War https://www.youtube.com/watch?v=cLO0h4akLHs
+
+PH1-009
+
+### PH1-010: 10 bomb crater near hangar 7 hickam field 1941 6a1674
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Pearl Harbor, 7 December 1941
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/pearl-harbor-1941-010-10-bomb-crater-near-hangar-7-hickam-field-1941-6a1674.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/pearl-harbor-1941/pearl-harbor-1941-010-10-bomb-crater-near-hangar-7-hickam-field-1941-6a1674.jpg
+- Original:   
+- Video: 7:55 on a Sunday Morning: The Two Hours That Brought America Into the War https://www.youtube.com/watch?v=cLO0h4akLHs
+
+PH1-010
+
+### PH1-011: 11 hickam field barracks off hangar ave during pearl harbo 50ef68
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Pearl Harbor, 7 December 1941
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/pearl-harbor-1941-011-11-hickam-field-barracks-off-hangar-ave-during-pearl-harbo-5.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/pearl-harbor-1941/pearl-harbor-1941-011-11-hickam-field-barracks-off-hangar-ave-during-pearl-harbo-5.jpg
+- Original:   
+- Video: 7:55 on a Sunday Morning: The Two Hours That Brought America Into the War https://www.youtube.com/watch?v=cLO0h4akLHs
+
+PH1-011
+
+### PH1-012: 12 hickam field 7 dec 41 e377b1
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Pearl Harbor, 7 December 1941
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/pearl-harbor-1941-012-12-hickam-field-7-dec-41-e377b1.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/pearl-harbor-1941/pearl-harbor-1941-012-12-hickam-field-7-dec-41-e377b1.jpg
+- Original:   
+- Video: 7:55 on a Sunday Morning: The Two Hours That Brought America Into the War https://www.youtube.com/watch?v=cLO0h4akLHs
+
+PH1-012
+
+### PH1-013: 13 uss nevada temporarily beached on hospital point 925am  5a530a
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Pearl Harbor, 7 December 1941
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/pearl-harbor-1941-013-13-uss-nevada-temporarily-beached-on-hospital-point-925am-5a.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/pearl-harbor-1941/pearl-harbor-1941-013-13-uss-nevada-temporarily-beached-on-hospital-point-925am-5a.jpg
+- Original:   
+- Video: 7:55 on a Sunday Morning: The Two Hours That Brought America Into the War https://www.youtube.com/watch?v=cLO0h4akLHs
+
+PH1-013
+
+### PH1-014: 14 photograph of the uss nevada beached at hospital point  853932
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Pearl Harbor, 7 December 1941
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/pearl-harbor-1941-014-14-photograph-of-the-uss-nevada-beached-at-hospital-point-85.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/pearl-harbor-1941/pearl-harbor-1941-014-14-photograph-of-the-uss-nevada-beached-at-hospital-point-85.jpg
+- Original:   
+- Video: 7:55 on a Sunday Morning: The Two Hours That Brought America Into the War https://www.youtube.com/watch?v=cLO0h4akLHs
+
+PH1-014
+
+### PH1-015: 15 photograph of the uss nevada one of the first of the pe ec3963
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Pearl Harbor, 7 December 1941
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/pearl-harbor-1941-015-15-photograph-of-the-uss-nevada-one-of-the-first-of-the-pe-e.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/pearl-harbor-1941/pearl-harbor-1941-015-15-photograph-of-the-uss-nevada-one-of-the-first-of-the-pe-e.jpg
+- Original:   
+- Video: 7:55 on a Sunday Morning: The Two Hours That Brought America Into the War https://www.youtube.com/watch?v=cLO0h4akLHs
+
+PH1-015
+
+### PH1-016: 16 pearl harbor 12 7 41 from attacking plane nara 80 g 305 1abd7f
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Pearl Harbor, 7 December 1941
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/pearl-harbor-1941-016-16-pearl-harbor-12-7-41-from-attacking-plane-nara-80-g-305-1.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/pearl-harbor-1941/pearl-harbor-1941-016-16-pearl-harbor-12-7-41-from-attacking-plane-nara-80-g-305-1.jpg
+- Original:   
+- Video: 7:55 on a Sunday Morning: The Two Hours That Brought America Into the War https://www.youtube.com/watch?v=cLO0h4akLHs
+
+PH1-016
+
+### PH1-017: 21 uss california at pearl harbor 11f2ad07 1dd8 b71b 0b9b  8e96ac
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Pearl Harbor, 7 December 1941
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/pearl-harbor-1941-017-21-uss-california-at-pearl-harbor-11f2ad07-1dd8-b71b-0b9b-8e.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/pearl-harbor-1941/pearl-harbor-1941-017-21-uss-california-at-pearl-harbor-11f2ad07-1dd8-b71b-0b9b-8e.jpg
+- Original:   
+- Video: 7:55 on a Sunday Morning: The Two Hours That Brought America Into the War https://www.youtube.com/watch?v=cLO0h4akLHs
+
+PH1-017
+
+### PH1-018: 22 burning us plane near ewa 7 dec 1941 60ea26
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Pearl Harbor, 7 December 1941
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/pearl-harbor-1941-018-22-burning-us-plane-near-ewa-7-dec-1941-60ea26.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/pearl-harbor-1941/pearl-harbor-1941-018-22-burning-us-plane-near-ewa-7-dec-1941-60ea26.jpg
+- Original:   
+- Video: 7:55 on a Sunday Morning: The Two Hours That Brought America Into the War https://www.youtube.com/watch?v=cLO0h4akLHs
+
+PH1-018
+
+### PH1-019: 26 attack on pearl harbor 790c5d3b 1dd8 b71b 0b00 58d4a6bc 2c27fb
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Pearl Harbor, 7 December 1941
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/pearl-harbor-1941-019-26-attack-on-pearl-harbor-790c5d3b-1dd8-b71b-0b00-58d4a6bc-2.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/pearl-harbor-1941/pearl-harbor-1941-019-26-attack-on-pearl-harbor-790c5d3b-1dd8-b71b-0b00-58d4a6bc-2.jpg
+- Original:   
+- Video: 7:55 on a Sunday Morning: The Two Hours That Brought America Into the War https://www.youtube.com/watch?v=cLO0h4akLHs
+
+PH1-019
+
+### PH1-020: 27 attack on pearl harbor 40927e59 e244 62f2 fbf6 e8450867 cdd07f
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Pearl Harbor, 7 December 1941
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/pearl-harbor-1941-020-27-attack-on-pearl-harbor-40927e59-e244-62f2-fbf6-e8450867-c.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/pearl-harbor-1941/pearl-harbor-1941-020-27-attack-on-pearl-harbor-40927e59-e244-62f2-fbf6-e8450867-c.jpg
+- Original:   
+- Video: 7:55 on a Sunday Morning: The Two Hours That Brought America Into the War https://www.youtube.com/watch?v=cLO0h4akLHs
+
+PH1-020
+
+### PH1-021: 29 haer hi 2 honlu 31 3 19865120679 3349c6
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Pearl Harbor, 7 December 1941
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/pearl-harbor-1941-021-29-haer-hi-2-honlu-31-3-19865120679-3349c6.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/pearl-harbor-1941/pearl-harbor-1941-021-29-haer-hi-2-honlu-31-3-19865120679-3349c6.jpg
+- Original:   
+- Video: 7:55 on a Sunday Morning: The Two Hours That Brought America Into the War https://www.youtube.com/watch?v=cLO0h4akLHs
+
+PH1-021
+
+### PH1-022: 30 haer hi 2 honlu 31 2 19865008979 34fe53
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Pearl Harbor, 7 December 1941
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/pearl-harbor-1941-022-30-haer-hi-2-honlu-31-2-19865008979-34fe53.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/pearl-harbor-1941/pearl-harbor-1941-022-30-haer-hi-2-honlu-31-2-19865008979-34fe53.jpg
+- Original:   
+- Video: 7:55 on a Sunday Morning: The Two Hours That Brought America Into the War https://www.youtube.com/watch?v=cLO0h4akLHs
+
+PH1-022
+
+### PH1-023: 31 haer hi 2 honlu 31 1 19863597730 9c7226
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Pearl Harbor, 7 December 1941
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/pearl-harbor-1941-023-31-haer-hi-2-honlu-31-1-19863597730-9c7226.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/pearl-harbor-1941/pearl-harbor-1941-023-31-haer-hi-2-honlu-31-1-19863597730-9c7226.jpg
+- Original:   
+- Video: 7:55 on a Sunday Morning: The Two Hours That Brought America Into the War https://www.youtube.com/watch?v=cLO0h4akLHs
+
+PH1-023
+
+### UAW-001: 06 german type vii submarine at trondheim norway during wo eb3e1e
+- Date: 
+- Place: 
+- People: not identified
+- Collection: U-Boats: The Atlantic War
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/uboats-atlantic-war-001-06-german-type-vii-submarine-at-trondheim-norway-during-wo-e.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/uboats-atlantic-war/uboats-atlantic-war-001-06-german-type-vii-submarine-at-trondheim-norway-during-wo-e.jpg
+- Original:   
+- Video: The Wolves of the Atlantic: Inside the U-Boat War, 1939-1945 https://www.youtube.com/watch?v=GURpT9LPlD0
+
+UAW-001
+
+### UAW-002: 07 liberty ship jeremiah obrien 103466
+- Date: 
+- Place: 
+- People: not identified
+- Collection: U-Boats: The Atlantic War
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/uboats-atlantic-war-002-07-liberty-ship-jeremiah-obrien-103466.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/uboats-atlantic-war/uboats-atlantic-war-002-07-liberty-ship-jeremiah-obrien-103466.jpg
+- Original:   
+- Video: The Wolves of the Atlantic: Inside the U-Boat War, 1939-1945 https://www.youtube.com/watch?v=GURpT9LPlD0
+
+UAW-002
+
+### UAW-003: 09 u boat warfare 1939 1945 c4081 d6b63b
+- Date: 
+- Place: 
+- People: not identified
+- Collection: U-Boats: The Atlantic War
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/uboats-atlantic-war-003-09-u-boat-warfare-1939-1945-c4081-d6b63b.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/uboats-atlantic-war/uboats-atlantic-war-003-09-u-boat-warfare-1939-1945-c4081-d6b63b.jpg
+- Original:   
+- Video: The Wolves of the Atlantic: Inside the U-Boat War, 1939-1945 https://www.youtube.com/watch?v=GURpT9LPlD0
+
+UAW-003
+
+### UAW-004: 10 80 g 464078 26843657471 00ec5b
+- Date: 
+- Place: 
+- People: not identified
+- Collection: U-Boats: The Atlantic War
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/uboats-atlantic-war-004-10-80-g-464078-26843657471-00ec5b.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/uboats-atlantic-war/uboats-atlantic-war-004-10-80-g-464078-26843657471-00ec5b.jpg
+- Original:   
+- Video: The Wolves of the Atlantic: Inside the U-Boat War, 1939-1945 https://www.youtube.com/watch?v=GURpT9LPlD0
+
+UAW-004
+
+### UAW-005: 13 german submarine u 575 under attack on 13 march 1944 80 6eb337
+- Date: 
+- Place: 
+- People: not identified
+- Collection: U-Boats: The Atlantic War
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/uboats-atlantic-war-005-13-german-submarine-u-575-under-attack-on-13-march-1944-80-6.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/uboats-atlantic-war/uboats-atlantic-war-005-13-german-submarine-u-575-under-attack-on-13-march-1944-80-6.jpg
+- Original:   
+- Video: The Wolves of the Atlantic: Inside the U-Boat War, 1939-1945 https://www.youtube.com/watch?v=GURpT9LPlD0
+
+UAW-005
+
+### UAW-006: 16 depth charge explosion during battle of the atlantic c1 8a4238
+- Date: 
+- Place: 
+- People: not identified
+- Collection: U-Boats: The Atlantic War
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/uboats-atlantic-war-006-16-depth-charge-explosion-during-battle-of-the-atlantic-c1-8.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/uboats-atlantic-war/uboats-atlantic-war-006-16-depth-charge-explosion-during-battle-of-the-atlantic-c1-8.jpg
+- Original:   
+- Video: The Wolves of the Atlantic: Inside the U-Boat War, 1939-1945 https://www.youtube.com/watch?v=GURpT9LPlD0
+
+UAW-006
+
+### UAW-007: 17 atlantic merchant casualty cropped 8982a3
+- Date: 
+- Place: 
+- People: not identified
+- Collection: U-Boats: The Atlantic War
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/uboats-atlantic-war-007-17-atlantic-merchant-casualty-cropped-8982a3.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/uboats-atlantic-war/uboats-atlantic-war-007-17-atlantic-merchant-casualty-cropped-8982a3.jpg
+- Original:   
+- Video: The Wolves of the Atlantic: Inside the U-Boat War, 1939-1945 https://www.youtube.com/watch?v=GURpT9LPlD0
+
+UAW-007
+
+### UAW-008: 18 german prisoners from u 873 at the portsmouth navy yard f22963
+- Date: 
+- Place: 
+- People: not identified
+- Collection: U-Boats: The Atlantic War
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/uboats-atlantic-war-008-18-german-prisoners-from-u-873-at-the-portsmouth-navy-yard-f.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/uboats-atlantic-war/uboats-atlantic-war-008-18-german-prisoners-from-u-873-at-the-portsmouth-navy-yard-f.jpg
+- Original:   
+- Video: The Wolves of the Atlantic: Inside the U-Boat War, 1939-1945 https://www.youtube.com/watch?v=GURpT9LPlD0
+
+UAW-008
+
+### UAW-009: 20 detection and radio equipment on board the captured ger a5dd3a
+- Date: 
+- Place: 
+- People: not identified
+- Collection: U-Boats: The Atlantic War
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/uboats-atlantic-war-009-20-detection-and-radio-equipment-on-board-the-captured-ger-a.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/uboats-atlantic-war/uboats-atlantic-war-009-20-detection-and-radio-equipment-on-board-the-captured-ger-a.jpg
+- Original:   
+- Video: The Wolves of the Atlantic: Inside the U-Boat War, 1939-1945 https://www.youtube.com/watch?v=GURpT9LPlD0
+
+UAW-009
+
+### UAW-010: 22 members of the u s navy salvage party use a small handy ec9e85
+- Date: 
+- Place: 
+- People: not identified
+- Collection: U-Boats: The Atlantic War
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/uboats-atlantic-war-010-22-members-of-the-u-s-navy-salvage-party-use-a-small-handy-e.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/uboats-atlantic-war/uboats-atlantic-war-010-22-members-of-the-u-s-navy-salvage-party-use-a-small-handy-e.jpg
+- Original:   
+- Video: The Wolves of the Atlantic: Inside the U-Boat War, 1939-1945 https://www.youtube.com/watch?v=GURpT9LPlD0
+
+UAW-010
+
+### UAW-011: 23 uss pillsbury de 133 alongside the captured german subm 8154e4
+- Date: 
+- Place: 
+- People: not identified
+- Collection: U-Boats: The Atlantic War
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/uboats-atlantic-war-011-23-uss-pillsbury-de-133-alongside-the-captured-german-subm-8.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/uboats-atlantic-war/uboats-atlantic-war-011-23-uss-pillsbury-de-133-alongside-the-captured-german-subm-8.jpg
+- Original:   
+- Video: The Wolves of the Atlantic: Inside the U-Boat War, 1939-1945 https://www.youtube.com/watch?v=GURpT9LPlD0
+
+UAW-011
+
+### UAW-012: 24 u s navy salvage crew working to save the captured germ f4e915
+- Date: 
+- Place: 
+- People: not identified
+- Collection: U-Boats: The Atlantic War
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/uboats-atlantic-war-012-24-u-s-navy-salvage-crew-working-to-save-the-captured-germ-f.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/uboats-atlantic-war/uboats-atlantic-war-012-24-u-s-navy-salvage-crew-working-to-save-the-captured-germ-f.jpg
+- Original:   
+- Video: The Wolves of the Atlantic: Inside the U-Boat War, 1939-1945 https://www.youtube.com/watch?v=GURpT9LPlD0
+
+UAW-012
+
+### UAW-013: 25 captured german submarine u 505 lies near uss guadalcan 9934e0
+- Date: 
+- Place: 
+- People: not identified
+- Collection: U-Boats: The Atlantic War
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/uboats-atlantic-war-013-25-captured-german-submarine-u-505-lies-near-uss-guadalcan-9.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/uboats-atlantic-war/uboats-atlantic-war-013-25-captured-german-submarine-u-505-lies-near-uss-guadalcan-9.jpg
+- Original:   
+- Video: The Wolves of the Atlantic: Inside the U-Boat War, 1939-1945 https://www.youtube.com/watch?v=GURpT9LPlD0
+
+UAW-013
+
+### UAW-014: 26 uss abnaki atf 96 tows the captured german submarine u  8a2234
+- Date: 
+- Place: 
+- People: not identified
+- Collection: U-Boats: The Atlantic War
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/uboats-atlantic-war-014-26-uss-abnaki-atf-96-tows-the-captured-german-submarine-u-8a.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/uboats-atlantic-war/uboats-atlantic-war-014-26-uss-abnaki-atf-96-tows-the-captured-german-submarine-u-8a.jpg
+- Original:   
+- Video: The Wolves of the Atlantic: Inside the U-Boat War, 1939-1945 https://www.youtube.com/watch?v=GURpT9LPlD0
+
+UAW-014
+
+### UAW-015: 27 uss chatelain de 149 underway in the atlantic ocean on  419a13
+- Date: 
+- Place: 
+- People: not identified
+- Collection: U-Boats: The Atlantic War
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/uboats-atlantic-war-015-27-uss-chatelain-de-149-underway-in-the-atlantic-ocean-on-41.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/uboats-atlantic-war/uboats-atlantic-war-015-27-uss-chatelain-de-149-underway-in-the-atlantic-ocean-on-41.jpg
+- Original:   
+- Video: The Wolves of the Atlantic: Inside the U-Boat War, 1939-1945 https://www.youtube.com/watch?v=GURpT9LPlD0
+
+UAW-015
+
+### UAW-016: 28 grumman tbm avenger of vc 8 flies over the captured ger f932aa
+- Date: 
+- Place: 
+- People: not identified
+- Collection: U-Boats: The Atlantic War
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/uboats-atlantic-war-016-28-grumman-tbm-avenger-of-vc-8-flies-over-the-captured-ger-f.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/uboats-atlantic-war/uboats-atlantic-war-016-28-grumman-tbm-avenger-of-vc-8-flies-over-the-captured-ger-f.jpg
+- Original:   
+- Video: The Wolves of the Atlantic: Inside the U-Boat War, 1939-1945 https://www.youtube.com/watch?v=GURpT9LPlD0
+
+UAW-016
+
+### UAW-017: 29 betonowe schrony niemieckich okr t w podwodnych 2 2561 afb159
+- Date: 
+- Place: 
+- People: not identified
+- Collection: U-Boats: The Atlantic War
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/uboats-atlantic-war-017-29-betonowe-schrony-niemieckich-okr-t-w-podwodnych-2-2561-af.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/uboats-atlantic-war/uboats-atlantic-war-017-29-betonowe-schrony-niemieckich-okr-t-w-podwodnych-2-2561-af.jpg
+- Original:   
+- Video: The Wolves of the Atlantic: Inside the U-Boat War, 1939-1945 https://www.youtube.com/watch?v=GURpT9LPlD0
+
+UAW-017
+
+### UAW-018: 30 le havre royal air force bomber command 1942 1945 cl120 a767ae
+- Date: 
+- Place: 
+- People: not identified
+- Collection: U-Boats: The Atlantic War
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/uboats-atlantic-war-018-30-le-havre-royal-air-force-bomber-command-1942-1945-cl120-a.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/uboats-atlantic-war/uboats-atlantic-war-018-30-le-havre-royal-air-force-bomber-command-1942-1945-cl120-a.jpg
+- Original:   
+- Video: The Wolves of the Atlantic: Inside the U-Boat War, 1939-1945 https://www.youtube.com/watch?v=GURpT9LPlD0
+
+UAW-018
+
+### UAW-019: 31 52638464630 flickr laurentbertrais 33f28d
+- Date: 
+- Place: 
+- People: not identified
+- Collection: U-Boats: The Atlantic War
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/uboats-atlantic-war-019-31-52638464630-flickr-laurentbertrais-33f28d.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/uboats-atlantic-war/uboats-atlantic-war-019-31-52638464630-flickr-laurentbertrais-33f28d.jpg
+- Original:   
+- Video: The Wolves of the Atlantic: Inside the U-Boat War, 1939-1945 https://www.youtube.com/watch?v=GURpT9LPlD0
+
+UAW-019
+
+### S1-001: 01 zaytsev red army snipers stalingrad
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Stalingrad 1942-1943
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/stalingrad-1942-001-01-zaytsev-red-army-snipers-stalingrad.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/stalingrad-1942/stalingrad-1942-001-01-zaytsev-red-army-snipers-stalingrad.jpg
+- Original:   
+- Video: The Sniper Duel That Never Happened: Stalingrad, 1942 https://www.youtube.com/watch?v=xbx6MHJTfWU
+
+S1-001
+
+### S1-002: 02 bundesarchiv bild 101i 218 0525 05 russland s d don stalingrad panzer 
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Stalingrad 1942-1943
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/stalingrad-1942-002-02-bundesarchiv-bild-101i-218-0525-05-russland-s-d-don-stali.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/stalingrad-1942/stalingrad-1942-002-02-bundesarchiv-bild-101i-218-0525-05-russland-s-d-don-stali.jpg
+- Original:   
+- Video: The Sniper Duel That Never Happened: Stalingrad, 1942 https://www.youtube.com/watch?v=xbx6MHJTfWU
+
+S1-002
+
+### S1-003: 03 bundesarchiv bild 101i 218 0529 07 russland s d stalingrad gesch tzste
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Stalingrad 1942-1943
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/stalingrad-1942-003-03-bundesarchiv-bild-101i-218-0529-07-russland-s-d-stalingra.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/stalingrad-1942/stalingrad-1942-003-03-bundesarchiv-bild-101i-218-0529-07-russland-s-d-stalingra.jpg
+- Original:   
+- Video: The Sniper Duel That Never Happened: Stalingrad, 1942 https://www.youtube.com/watch?v=xbx6MHJTfWU
+
+S1-003
+
+### S1-004: 04 bundesarchiv bild 101i 617 2574 03 stalingrad gefl chtete zivilbev lke
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Stalingrad 1942-1943
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/stalingrad-1942-004-04-bundesarchiv-bild-101i-617-2574-03-stalingrad-gefl-chtete.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/stalingrad-1942/stalingrad-1942-004-04-bundesarchiv-bild-101i-617-2574-03-stalingrad-gefl-chtete.jpg
+- Original:   
+- Video: The Sniper Duel That Never Happened: Stalingrad, 1942 https://www.youtube.com/watch?v=xbx6MHJTfWU
+
+S1-004
+
+### S1-005: 05 bundesarchiv bild 116 168 618 russland kampf um stalingrad soldat mit 
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Stalingrad 1942-1943
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/stalingrad-1942-005-05-bundesarchiv-bild-116-168-618-russland-kampf-um-stalingra.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/stalingrad-1942/stalingrad-1942-005-05-bundesarchiv-bild-116-168-618-russland-kampf-um-stalingra.jpg
+- Original:   
+- Video: The Sniper Duel That Never Happened: Stalingrad, 1942 https://www.youtube.com/watch?v=xbx6MHJTfWU
+
+S1-005
+
+### S1-006: 06 bundesarchiv bild 146 1971 107 40 russland kampf um stalingrad infante
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Stalingrad 1942-1943
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/stalingrad-1942-006-06-bundesarchiv-bild-146-1971-107-40-russland-kampf-um-stali.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/stalingrad-1942/stalingrad-1942-006-06-bundesarchiv-bild-146-1971-107-40-russland-kampf-um-stali.jpg
+- Original:   
+- Video: The Sniper Duel That Never Happened: Stalingrad, 1942 https://www.youtube.com/watch?v=xbx6MHJTfWU
+
+S1-006
+
+### S1-007: 12 bundesarchiv bild 169 0443 russland bei stalingrad panzer kw 1
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Stalingrad 1942-1943
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/stalingrad-1942-007-12-bundesarchiv-bild-169-0443-russland-bei-stalingrad-panzer.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/stalingrad-1942/stalingrad-1942-007-12-bundesarchiv-bild-169-0443-russland-bei-stalingrad-panzer.jpg
+- Original:   
+- Video: The Sniper Duel That Never Happened: Stalingrad, 1942 https://www.youtube.com/watch?v=xbx6MHJTfWU
+
+S1-007
+
+### S1-008: 13 bundesarchiv bild 169 0444 russland bei stalingrad panzer kw 1
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Stalingrad 1942-1943
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/stalingrad-1942-008-13-bundesarchiv-bild-169-0444-russland-bei-stalingrad-panzer.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/stalingrad-1942/stalingrad-1942-008-13-bundesarchiv-bild-169-0444-russland-bei-stalingrad-panzer.jpg
+- Original:   
+- Video: The Sniper Duel That Never Happened: Stalingrad, 1942 https://www.youtube.com/watch?v=xbx6MHJTfWU
+
+S1-008
+
+### S1-009: 15 bundesarchiv bild 183 1992 0903 504 russland kampf um stalingrad lufta
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Stalingrad 1942-1943
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/stalingrad-1942-009-15-bundesarchiv-bild-183-1992-0903-504-russland-kampf-um-sta.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/stalingrad-1942/stalingrad-1942-009-15-bundesarchiv-bild-183-1992-0903-504-russland-kampf-um-sta.jpg
+- Original:   
+- Video: The Sniper Duel That Never Happened: Stalingrad, 1942 https://www.youtube.com/watch?v=xbx6MHJTfWU
+
+S1-009
+
+### S1-010: 16 bundesarchiv bild 183 b22176 russland kampf um stalingrad luftangriff
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Stalingrad 1942-1943
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/stalingrad-1942-010-16-bundesarchiv-bild-183-b22176-russland-kampf-um-stalingrad.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/stalingrad-1942/stalingrad-1942-010-16-bundesarchiv-bild-183-b22176-russland-kampf-um-stalingrad.jpg
+- Original:   
+- Video: The Sniper Duel That Never Happened: Stalingrad, 1942 https://www.youtube.com/watch?v=xbx6MHJTfWU
+
+S1-010
+
+### S1-011: 17 bundesarchiv bild 183 b22222 russland kampf um stalingrad infanterie
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Stalingrad 1942-1943
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/stalingrad-1942-011-17-bundesarchiv-bild-183-b22222-russland-kampf-um-stalingrad.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/stalingrad-1942/stalingrad-1942-011-17-bundesarchiv-bild-183-b22222-russland-kampf-um-stalingrad.jpg
+- Original:   
+- Video: The Sniper Duel That Never Happened: Stalingrad, 1942 https://www.youtube.com/watch?v=xbx6MHJTfWU
+
+S1-011
+
+### S1-012: 18 bundesarchiv bild 183 b22413 russland kampf um stalingrad zerst rungen
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Stalingrad 1942-1943
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/stalingrad-1942-012-18-bundesarchiv-bild-183-b22413-russland-kampf-um-stalingrad.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/stalingrad-1942/stalingrad-1942-012-18-bundesarchiv-bild-183-b22413-russland-kampf-um-stalingrad.jpg
+- Original:   
+- Video: The Sniper Duel That Never Happened: Stalingrad, 1942 https://www.youtube.com/watch?v=xbx6MHJTfWU
+
+S1-012
+
+### S1-013: 19 bundesarchiv bild 183 b22414 russland kampf um stalingrad ruinen
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Stalingrad 1942-1943
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/stalingrad-1942-013-19-bundesarchiv-bild-183-b22414-russland-kampf-um-stalingrad.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/stalingrad-1942/stalingrad-1942-013-19-bundesarchiv-bild-183-b22414-russland-kampf-um-stalingrad.jpg
+- Original:   
+- Video: The Sniper Duel That Never Happened: Stalingrad, 1942 https://www.youtube.com/watch?v=xbx6MHJTfWU
+
+S1-013
+
+### S1-014: 20 bundesarchiv bild 183 b22478 stalingrad luftwaffen soldaten in ruinen
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Stalingrad 1942-1943
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/stalingrad-1942-014-20-bundesarchiv-bild-183-b22478-stalingrad-luftwaffen-soldat.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/stalingrad-1942/stalingrad-1942-014-20-bundesarchiv-bild-183-b22478-stalingrad-luftwaffen-soldat.jpg
+- Original:   
+- Video: The Sniper Duel That Never Happened: Stalingrad, 1942 https://www.youtube.com/watch?v=xbx6MHJTfWU
+
+S1-014
+
+### S1-015: 21 bundesarchiv bild 183 b22631 russland kampf um stalingrad zerst rungen
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Stalingrad 1942-1943
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/stalingrad-1942-015-21-bundesarchiv-bild-183-b22631-russland-kampf-um-stalingrad.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/stalingrad-1942/stalingrad-1942-015-21-bundesarchiv-bild-183-b22631-russland-kampf-um-stalingrad.jpg
+- Original:   
+- Video: The Sniper Duel That Never Happened: Stalingrad, 1942 https://www.youtube.com/watch?v=xbx6MHJTfWU
+
+S1-015
+
+### S1-016: 22 bundesarchiv bild 183 b22703 russland kampf um stalingrad zerst rungen
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Stalingrad 1942-1943
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/stalingrad-1942-016-22-bundesarchiv-bild-183-b22703-russland-kampf-um-stalingrad.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/stalingrad-1942/stalingrad-1942-016-22-bundesarchiv-bild-183-b22703-russland-kampf-um-stalingrad.jpg
+- Original:   
+- Video: The Sniper Duel That Never Happened: Stalingrad, 1942 https://www.youtube.com/watch?v=xbx6MHJTfWU
+
+S1-016
+
+### S1-017: 23 bundesarchiv bild 183 b22800 russland kampf um stalingrad zerst rungen
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Stalingrad 1942-1943
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/stalingrad-1942-017-23-bundesarchiv-bild-183-b22800-russland-kampf-um-stalingrad.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/stalingrad-1942/stalingrad-1942-017-23-bundesarchiv-bild-183-b22800-russland-kampf-um-stalingrad.jpg
+- Original:   
+- Video: The Sniper Duel That Never Happened: Stalingrad, 1942 https://www.youtube.com/watch?v=xbx6MHJTfWU
+
+S1-017
+
+### S1-018: 24 bundesarchiv bild 183 b26922 russland kampf um stalingrad infanterie
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Stalingrad 1942-1943
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/stalingrad-1942-018-24-bundesarchiv-bild-183-b26922-russland-kampf-um-stalingrad.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/stalingrad-1942/stalingrad-1942-018-24-bundesarchiv-bild-183-b26922-russland-kampf-um-stalingrad.jpg
+- Original:   
+- Video: The Sniper Duel That Never Happened: Stalingrad, 1942 https://www.youtube.com/watch?v=xbx6MHJTfWU
+
+S1-018
+
+### S1-019: 25 bundesarchiv bild 183 b28114 russland kampf um stalingrad vormarsch
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Stalingrad 1942-1943
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/stalingrad-1942-019-25-bundesarchiv-bild-183-b28114-russland-kampf-um-stalingrad.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/stalingrad-1942/stalingrad-1942-019-25-bundesarchiv-bild-183-b28114-russland-kampf-um-stalingrad.jpg
+- Original:   
+- Video: The Sniper Duel That Never Happened: Stalingrad, 1942 https://www.youtube.com/watch?v=xbx6MHJTfWU
+
+S1-019
+
+### S1-020: 26 bundesarchiv bild 183 b29463 russland kampf um stalingrad zerst rungen
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Stalingrad 1942-1943
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/stalingrad-1942-020-26-bundesarchiv-bild-183-b29463-russland-kampf-um-stalingrad.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/stalingrad-1942/stalingrad-1942-020-26-bundesarchiv-bild-183-b29463-russland-kampf-um-stalingrad.jpg
+- Original:   
+- Video: The Sniper Duel That Never Happened: Stalingrad, 1942 https://www.youtube.com/watch?v=xbx6MHJTfWU
+
+S1-020
+
+### S1-021: 27 bundesarchiv bild 183 b29474 russland kampf um stalingrad grenadiere
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Stalingrad 1942-1943
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/stalingrad-1942-021-27-bundesarchiv-bild-183-b29474-russland-kampf-um-stalingrad.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/stalingrad-1942/stalingrad-1942-021-27-bundesarchiv-bild-183-b29474-russland-kampf-um-stalingrad.jpg
+- Original:   
+- Video: The Sniper Duel That Never Happened: Stalingrad, 1942 https://www.youtube.com/watch?v=xbx6MHJTfWU
+
+S1-021
+
+### S1-022: 28 bundesarchiv bild 183 b29554 russland kampf um stalingrad gefechtsstan
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Stalingrad 1942-1943
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/stalingrad-1942-022-28-bundesarchiv-bild-183-b29554-russland-kampf-um-stalingrad.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/stalingrad-1942/stalingrad-1942-022-28-bundesarchiv-bild-183-b29554-russland-kampf-um-stalingrad.jpg
+- Original:   
+- Video: The Sniper Duel That Never Happened: Stalingrad, 1942 https://www.youtube.com/watch?v=xbx6MHJTfWU
+
+S1-022
+
+### S1-023: 29 bundesarchiv bild 183 b29903 stalingrad zerst rte werkhallen
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Stalingrad 1942-1943
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/stalingrad-1942-023-29-bundesarchiv-bild-183-b29903-stalingrad-zerst-rte-werkhal.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/stalingrad-1942/stalingrad-1942-023-29-bundesarchiv-bild-183-b29903-stalingrad-zerst-rte-werkhal.jpg
+- Original:   
+- Video: The Sniper Duel That Never Happened: Stalingrad, 1942 https://www.youtube.com/watch?v=xbx6MHJTfWU
+
+S1-023
+
+### S1-024: 30 bundesarchiv bild 183 j17737 russland kampf um stalingrad luftangriff
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Stalingrad 1942-1943
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/stalingrad-1942-024-30-bundesarchiv-bild-183-j17737-russland-kampf-um-stalingrad.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/stalingrad-1942/stalingrad-1942-024-30-bundesarchiv-bild-183-j17737-russland-kampf-um-stalingrad.jpg
+- Original:   
+- Video: The Sniper Duel That Never Happened: Stalingrad, 1942 https://www.youtube.com/watch?v=xbx6MHJTfWU
+
+S1-024
+
+### S1-025: 31 bundesarchiv bild 183 j20471 stalingrad zerst rte werkhallen
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Stalingrad 1942-1943
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/stalingrad-1942-025-31-bundesarchiv-bild-183-j20471-stalingrad-zerst-rte-werkhal.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/stalingrad-1942/stalingrad-1942-025-31-bundesarchiv-bild-183-j20471-stalingrad-zerst-rte-werkhal.jpg
+- Original:   
+- Video: The Sniper Duel That Never Happened: Stalingrad, 1942 https://www.youtube.com/watch?v=xbx6MHJTfWU
+
+S1-025
+
+### S1-026: 33 bundesarchiv bild 183 j20510 russland kampf um stalingrad luftangriff
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Stalingrad 1942-1943
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/stalingrad-1942-026-33-bundesarchiv-bild-183-j20510-russland-kampf-um-stalingrad.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/stalingrad-1942/stalingrad-1942-026-33-bundesarchiv-bild-183-j20510-russland-kampf-um-stalingrad.jpg
+- Original:   
+- Video: The Sniper Duel That Never Happened: Stalingrad, 1942 https://www.youtube.com/watch?v=xbx6MHJTfWU
+
+S1-026
+
+### S1-027: 34 bundesarchiv bild 183 j20511 russland kampf um stalingrad luftangriff
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Stalingrad 1942-1943
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/stalingrad-1942-027-34-bundesarchiv-bild-183-j20511-russland-kampf-um-stalingrad.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/stalingrad-1942/stalingrad-1942-027-34-bundesarchiv-bild-183-j20511-russland-kampf-um-stalingrad.jpg
+- Original:   
+- Video: The Sniper Duel That Never Happened: Stalingrad, 1942 https://www.youtube.com/watch?v=xbx6MHJTfWU
+
+S1-027
+
+### S1-028: 35 bundesarchiv bild 183 p0613 308 russland kesselschlacht stalingrad
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Stalingrad 1942-1943
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/stalingrad-1942-028-35-bundesarchiv-bild-183-p0613-308-russland-kesselschlacht-s.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/stalingrad-1942/stalingrad-1942-028-35-bundesarchiv-bild-183-p0613-308-russland-kesselschlacht-s.jpg
+- Original:   
+- Video: The Sniper Duel That Never Happened: Stalingrad, 1942 https://www.youtube.com/watch?v=xbx6MHJTfWU
+
+S1-028
+
+### S1-029: 36 bundesarchiv bild 183 r76619 russland kesselschlacht stalingrad
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Stalingrad 1942-1943
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/stalingrad-1942-029-36-bundesarchiv-bild-183-r76619-russland-kesselschlacht-stal.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/stalingrad-1942/stalingrad-1942-029-36-bundesarchiv-bild-183-r76619-russland-kesselschlacht-stal.jpg
+- Original:   
+- Video: The Sniper Duel That Never Happened: Stalingrad, 1942 https://www.youtube.com/watch?v=xbx6MHJTfWU
+
+S1-029
+
+### S1-030: 38 vasiliy zaytsev volga
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Stalingrad 1942-1943
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/stalingrad-1942-030-38-vasiliy-zaytsev-volga.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/stalingrad-1942/stalingrad-1942-030-38-vasiliy-zaytsev-volga.jpg
+- Original:   
+- Video: The Sniper Duel That Never Happened: Stalingrad, 1942 https://www.youtube.com/watch?v=xbx6MHJTfWU
+
+S1-030
+
+### S1-031: 40 rian archive 450 snipers
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Stalingrad 1942-1943
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/stalingrad-1942-031-40-rian-archive-450-snipers.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/stalingrad-1942/stalingrad-1942-031-40-rian-archive-450-snipers.jpg
+- Original:   
+- Video: The Sniper Duel That Never Happened: Stalingrad, 1942 https://www.youtube.com/watch?v=xbx6MHJTfWU
+
+S1-031
+
+### B1-001: 01 sc 329953 101st airborne division on the road between bastogne and hou
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Bastogne, December 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/bastogne-1944-001-01-sc-329953-101st-airborne-division-on-the-road-between-bas.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/bastogne-1944/bastogne-1944-001-01-sc-329953-101st-airborne-division-on-the-road-between-bas.jpg
+- Original:   
+- Video: Nuts! The Week Bastogne Refused to Fall https://www.youtube.com/watch?v=lgzE89PlsFU
+
+B1-001
+
+### B1-002: 02 101st airborne in bastogne christmas 1944
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Bastogne, December 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/bastogne-1944-002-02-101st-airborne-in-bastogne-christmas-1944.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/bastogne-1944/bastogne-1944-002-02-101st-airborne-in-bastogne-christmas-1944.jpg
+- Original:   
+- Video: Nuts! The Week Bastogne Refused to Fall https://www.youtube.com/watch?v=lgzE89PlsFU
+
+B1-002
+
+### B1-003: 03 aerial view waco gc 4a gliders after their landing near bastogne belgi
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Bastogne, December 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/bastogne-1944-003-03-aerial-view-waco-gc-4a-gliders-after-their-landing-near-b.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/bastogne-1944/bastogne-1944-003-03-aerial-view-waco-gc-4a-gliders-after-their-landing-near-b.jpg
+- Original:   
+- Video: Nuts! The Week Bastogne Refused to Fall https://www.youtube.com/watch?v=lgzE89PlsFU
+
+B1-003
+
+### B1-004: 04 brig gen anthony mcauliffe and his staff gathered inside bastogne s he
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Bastogne, December 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/bastogne-1944-004-04-brig-gen-anthony-mcauliffe-and-his-staff-gathered-inside.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/bastogne-1944/bastogne-1944-004-04-brig-gen-anthony-mcauliffe-and-his-staff-gathered-inside.jpg
+- Original:   
+- Video: Nuts! The Week Bastogne Refused to Fall https://www.youtube.com/watch?v=lgzE89PlsFU
+
+B1-004
+
+### B1-005: 05 sc 329951 infantrymen of 1st u s army gather in bastogne belgium to re
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Bastogne, December 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/bastogne-1944-005-05-sc-329951-infantrymen-of-1st-u-s-army-gather-in-bastogne.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/bastogne-1944/bastogne-1944-005-05-sc-329951-infantrymen-of-1st-u-s-army-gather-in-bastogne.jpg
+- Original:   
+- Video: Nuts! The Week Bastogne Refused to Fall https://www.youtube.com/watch?v=lgzE89PlsFU
+
+B1-005
+
+### B1-006: 06 u s 10th armored division troops in bastogne belgium 19 december 1944 
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Bastogne, December 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/bastogne-1944-006-06-u-s-10th-armored-division-troops-in-bastogne-belgium-19-d.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/bastogne-1944/bastogne-1944-006-06-u-s-10th-armored-division-troops-in-bastogne-belgium-19-d.jpg
+- Original:   
+- Video: Nuts! The Week Bastogne Refused to Fall https://www.youtube.com/watch?v=lgzE89PlsFU
+
+B1-006
+
+### B1-007: 09 sc 253861 101st airborne infantry division on the road between bastogn
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Bastogne, December 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/bastogne-1944-007-09-sc-253861-101st-airborne-infantry-division-on-the-road-be.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/bastogne-1944/bastogne-1944-007-09-sc-253861-101st-airborne-infantry-division-on-the-road-be.jpg
+- Original:   
+- Video: Nuts! The Week Bastogne Refused to Fall https://www.youtube.com/watch?v=lgzE89PlsFU
+
+B1-007
+
+### B1-008: 11 sc 329954 general patton s armored forces who relieved 101st airborne 
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Bastogne, December 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/bastogne-1944-008-11-sc-329954-general-patton-s-armored-forces-who-relieved-10.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/bastogne-1944/bastogne-1944-008-11-sc-329954-general-patton-s-armored-forces-who-relieved-10.jpg
+- Original:   
+- Video: Nuts! The Week Bastogne Refused to Fall https://www.youtube.com/watch?v=lgzE89PlsFU
+
+B1-008
+
+### B1-009: 12 the pathfinder unit of the 101st airborne div dropped by parachute set
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Bastogne, December 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/bastogne-1944-009-12-the-pathfinder-unit-of-the-101st-airborne-div-dropped-by.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/bastogne-1944/bastogne-1944-009-12-the-pathfinder-unit-of-the-101st-airborne-div-dropped-by.jpg
+- Original:   
+- Video: Nuts! The Week Bastogne Refused to Fall https://www.youtube.com/watch?v=lgzE89PlsFU
+
+B1-009
+
+### B1-010: 14 1944 cobra king first in bastogne
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Bastogne, December 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/bastogne-1944-010-14-1944-cobra-king-first-in-bastogne.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/bastogne-1944/bastogne-1944-010-14-1944-cobra-king-first-in-bastogne.jpg
+- Original:   
+- Video: Nuts! The Week Bastogne Refused to Fall https://www.youtube.com/watch?v=lgzE89PlsFU
+
+B1-010
+
+### B1-011: 15 bastogne rue de neufch teau apr s la destruction du dispensaire les so
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Bastogne, December 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/bastogne-1944-011-15-bastogne-rue-de-neufch-teau-apr-s-la-destruction-du-dispe.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/bastogne-1944/bastogne-1944-011-15-bastogne-rue-de-neufch-teau-apr-s-la-destruction-du-dispe.jpg
+- Original:   
+- Video: Nuts! The Week Bastogne Refused to Fall https://www.youtube.com/watch?v=lgzE89PlsFU
+
+B1-011
+
+### B1-012: 17 sc 329955 anti tank gun on guard against attempted german breakthrough
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Bastogne, December 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/bastogne-1944-012-17-sc-329955-anti-tank-gun-on-guard-against-attempted-german.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/bastogne-1944/bastogne-1944-012-17-sc-329955-anti-tank-gun-on-guard-against-attempted-german.jpg
+- Original:   
+- Video: Nuts! The Week Bastogne Refused to Fall https://www.youtube.com/watch?v=lgzE89PlsFU
+
+B1-012
+
+### B1-013: 19 the ardennes offensive 16 december 1944 28 january 1945 ea48572
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Bastogne, December 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/bastogne-1944-013-19-the-ardennes-offensive-16-december-1944-28-january-1945-e.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/bastogne-1944/bastogne-1944-013-19-the-ardennes-offensive-16-december-1944-28-january-1945-e.jpg
+- Original:   
+- Video: Nuts! The Week Bastogne Refused to Fall https://www.youtube.com/watch?v=lgzE89PlsFU
+
+B1-013
+
+### B1-014: 20 101st airborne troops move out of bastogne
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Bastogne, December 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/bastogne-1944-014-20-101st-airborne-troops-move-out-of-bastogne.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/bastogne-1944/bastogne-1944-014-20-101st-airborne-troops-move-out-of-bastogne.jpg
+- Original:   
+- Video: Nuts! The Week Bastogne Refused to Fall https://www.youtube.com/watch?v=lgzE89PlsFU
+
+B1-014
+
+### B1-015: 22 111 sc 329951 infantrymen of 1st u s army gather in bastogne belgium t
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Bastogne, December 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/bastogne-1944-015-22-111-sc-329951-infantrymen-of-1st-u-s-army-gather-in-basto.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/bastogne-1944/bastogne-1944-015-22-111-sc-329951-infantrymen-of-1st-u-s-army-gather-in-basto.jpg
+- Original:   
+- Video: Nuts! The Week Bastogne Refused to Fall https://www.youtube.com/watch?v=lgzE89PlsFU
+
+B1-015
+
+### B1-016: 23 photograph of vehicles wrecked by bombing in bastogne belgium dpla 697
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Bastogne, December 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/bastogne-1944-016-23-photograph-of-vehicles-wrecked-by-bombing-in-bastogne-bel.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/bastogne-1944/bastogne-1944-016-23-photograph-of-vehicles-wrecked-by-bombing-in-bastogne-bel.jpg
+- Original:   
+- Video: Nuts! The Week Bastogne Refused to Fall https://www.youtube.com/watch?v=lgzE89PlsFU
+
+B1-016
+
+### B1-017: 24 c 47 which crash landed after dropping supplies to the 101st airborne 
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Bastogne, December 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/bastogne-1944-017-24-c-47-which-crash-landed-after-dropping-supplies-to-the-10.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/bastogne-1944/bastogne-1944-017-24-c-47-which-crash-landed-after-dropping-supplies-to-the-10.jpg
+- Original:   
+- Video: Nuts! The Week Bastogne Refused to Fall https://www.youtube.com/watch?v=lgzE89PlsFU
+
+B1-017
+
+### B1-018: 25 pfc m l dickens east omaha nebraska pvt sunny sundquist bremerton wash
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Bastogne, December 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/bastogne-1944-018-25-pfc-m-l-dickens-east-omaha-nebraska-pvt-sunny-sundquist-b.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/bastogne-1944/bastogne-1944-018-25-pfc-m-l-dickens-east-omaha-nebraska-pvt-sunny-sundquist-b.jpg
+- Original:   
+- Video: Nuts! The Week Bastogne Refused to Fall https://www.youtube.com/watch?v=lgzE89PlsFU
+
+B1-018
+
+### B1-019: 27 anthony mcauliffe and george patton
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Bastogne, December 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/bastogne-1944-019-27-anthony-mcauliffe-and-george-patton.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/bastogne-1944/bastogne-1944-019-27-anthony-mcauliffe-and-george-patton.jpg
+- Original:   
+- Video: Nuts! The Week Bastogne Refused to Fall https://www.youtube.com/watch?v=lgzE89PlsFU
+
+B1-019
+
+### B1-020: 32 11th armored division half tracks massed on the outskirts of bastogne
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Bastogne, December 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/bastogne-1944-020-32-11th-armored-division-half-tracks-massed-on-the-outskirts.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/bastogne-1944/bastogne-1944-020-32-11th-armored-division-half-tracks-massed-on-the-outskirts.jpg
+- Original:   
+- Video: Nuts! The Week Bastogne Refused to Fall https://www.youtube.com/watch?v=lgzE89PlsFU
+
+B1-020
+
+### B1-021: 41 british and american soldiers meet during the battle of the ardennes n
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Bastogne, December 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/bastogne-1944-021-41-british-and-american-soldiers-meet-during-the-battle-of-t.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/bastogne-1944/bastogne-1944-021-41-british-and-american-soldiers-meet-during-the-battle-of-t.jpg
+- Original:   
+- Video: Nuts! The Week Bastogne Refused to Fall https://www.youtube.com/watch?v=lgzE89PlsFU
+
+B1-021
+
+### B1-022: 42 bulge stvithroad 1945jan24 375
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Bastogne, December 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/bastogne-1944-022-42-bulge-stvithroad-1945jan24-375.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/bastogne-1944/bastogne-1944-022-42-bulge-stvithroad-1945jan24-375.jpg
+- Original:   
+- Video: Nuts! The Week Bastogne Refused to Fall https://www.youtube.com/watch?v=lgzE89PlsFU
+
+B1-022
+
+### B1-023: 45 damaged german panzer v panther tank at humain belgium 26 december 194
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Bastogne, December 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/bastogne-1944-023-45-damaged-german-panzer-v-panther-tank-at-humain-belgium-26.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/bastogne-1944/bastogne-1944-023-45-damaged-german-panzer-v-panther-tank-at-humain-belgium-26.jpg
+- Original:   
+- Video: Nuts! The Week Bastogne Refused to Fall https://www.youtube.com/watch?v=lgzE89PlsFU
+
+B1-023
+
+### B1-024: 48 destroyed german tiger ii tank at moinet belgium 23 january 1945 111 s
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Bastogne, December 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/bastogne-1944-024-48-destroyed-german-tiger-ii-tank-at-moinet-belgium-23-janua.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/bastogne-1944/bastogne-1944-024-48-destroyed-german-tiger-ii-tank-at-moinet-belgium-23-janua.jpg
+- Original:   
+- Video: Nuts! The Week Bastogne Refused to Fall https://www.youtube.com/watch?v=lgzE89PlsFU
+
+B1-024
+
+### B1-025: 49 destroyed german tiger ii tank at moinet belgium on 23 january 1945 66
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Bastogne, December 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/bastogne-1944-025-49-destroyed-german-tiger-ii-tank-at-moinet-belgium-on-23-ja.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/bastogne-1944/bastogne-1944-025-49-destroyed-german-tiger-ii-tank-at-moinet-belgium-on-23-ja.jpg
+- Original:   
+- Video: Nuts! The Week Bastogne Refused to Fall https://www.youtube.com/watch?v=lgzE89PlsFU
+
+B1-025
+
+### B1-026: 53 german jagdpanzer iv possibly near poteau belgium in december 1944 63 
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Bastogne, December 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/bastogne-1944-026-53-german-jagdpanzer-iv-possibly-near-poteau-belgium-in-dece.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/bastogne-1944/bastogne-1944-026-53-german-jagdpanzer-iv-possibly-near-poteau-belgium-in-dece.jpg
+- Original:   
+- Video: Nuts! The Week Bastogne Refused to Fall https://www.youtube.com/watch?v=lgzE89PlsFU
+
+B1-026
+
+### B1-027: 54 german soldier ardennes 1944
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Bastogne, December 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/bastogne-1944-027-54-german-soldier-ardennes-1944.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/bastogne-1944/bastogne-1944-027-54-german-soldier-ardennes-1944.jpg
+- Original:   
+- Video: Nuts! The Week Bastogne Refused to Fall https://www.youtube.com/watch?v=lgzE89PlsFU
+
+B1-027
+
+### B1-028: 55 german soldiers on a jagdpanzer iv possibly near poteau belgium in dec
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Bastogne, December 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/bastogne-1944-028-55-german-soldiers-on-a-jagdpanzer-iv-possibly-near-poteau-b.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/bastogne-1944/bastogne-1944-028-55-german-soldiers-on-a-jagdpanzer-iv-possibly-near-poteau-b.jpg
+- Original:   
+- Video: Nuts! The Week Bastogne Refused to Fall https://www.youtube.com/watch?v=lgzE89PlsFU
+
+B1-028
+
+### B1-029: 56 german tiger ii tank in stavelot belgium 21 december 1944 111 sc 19811
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Bastogne, December 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/bastogne-1944-029-56-german-tiger-ii-tank-in-stavelot-belgium-21-december-1944.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/bastogne-1944/bastogne-1944-029-56-german-tiger-ii-tank-in-stavelot-belgium-21-december-1944.jpg
+- Original:   
+- Video: Nuts! The Week Bastogne Refused to Fall https://www.youtube.com/watch?v=lgzE89PlsFU
+
+B1-029
+
+### B1-030: 58 hoeve mottet in marenne na doorgang van 116 panzer divisie 1945 ardenn
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Bastogne, December 1944
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/bastogne-1944-030-58-hoeve-mottet-in-marenne-na-doorgang-van-116-panzer-divisi.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/bastogne-1944/bastogne-1944-030-58-hoeve-mottet-in-marenne-na-doorgang-van-116-panzer-divisi.jpg
+- Original:   
+- Video: Nuts! The Week Bastogne Refused to Fall https://www.youtube.com/watch?v=lgzE89PlsFU
+
+B1-030
+
+### HLW-001: 01 bundesarchiv bild 101i 091 0168 08a norwegen heinrich himmler und musi
+- Date: 
+- Place: 
+- People: not identified
+- Collection: The Last Week of Heinrich Himmler
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/himmler-last-week-001-01-bundesarchiv-bild-101i-091-0168-08a-norwegen-heinrich-him.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/himmler-last-week/himmler-last-week-001-01-bundesarchiv-bild-101i-091-0168-08a-norwegen-heinrich-him.jpg
+- Original:   
+- Video: The Last Week of Heinrich Himmler: Capture, Cyanide, Unmarked Grave https://www.youtube.com/watch?v=0mjCbju7-fI
+
+HLW-001
+
+### HLW-002: 02 bundesarchiv bild 101iii alber 064 03a subhas chandra bose bei heinric
+- Date: 
+- Place: 
+- People: not identified
+- Collection: The Last Week of Heinrich Himmler
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/himmler-last-week-002-02-bundesarchiv-bild-101iii-alber-064-03a-subhas-chandra-bos.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/himmler-last-week/himmler-last-week-002-02-bundesarchiv-bild-101iii-alber-064-03a-subhas-chandra-bos.jpg
+- Original:   
+- Video: The Last Week of Heinrich Himmler: Capture, Cyanide, Unmarked Grave https://www.youtube.com/watch?v=0mjCbju7-fI
+
+HLW-002
+
+### HLW-003: 03 bundesarchiv bild 101iii alber 090 06 heinrich himmler bei schie bung
+- Date: 
+- Place: 
+- People: not identified
+- Collection: The Last Week of Heinrich Himmler
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/himmler-last-week-003-03-bundesarchiv-bild-101iii-alber-090-06-heinrich-himmler-be.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/himmler-last-week/himmler-last-week-003-03-bundesarchiv-bild-101iii-alber-090-06-heinrich-himmler-be.jpg
+- Original:   
+- Video: The Last Week of Heinrich Himmler: Capture, Cyanide, Unmarked Grave https://www.youtube.com/watch?v=0mjCbju7-fI
+
+HLW-003
+
+### HLW-004: 04 bundesarchiv bild 101iii alber 174 14a heinrich himmler mit gertrud sc
+- Date: 
+- Place: 
+- People: not identified
+- Collection: The Last Week of Heinrich Himmler
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/himmler-last-week-004-04-bundesarchiv-bild-101iii-alber-174-14a-heinrich-himmler-m.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/himmler-last-week/himmler-last-week-004-04-bundesarchiv-bild-101iii-alber-174-14a-heinrich-himmler-m.jpg
+- Original:   
+- Video: The Last Week of Heinrich Himmler: Capture, Cyanide, Unmarked Grave https://www.youtube.com/watch?v=0mjCbju7-fI
+
+HLW-004
+
+### HLW-005: 05 bundesarchiv bild 101iii ege 240 05a sterreich heinrich himmler mit of
+- Date: 
+- Place: 
+- People: not identified
+- Collection: The Last Week of Heinrich Himmler
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/himmler-last-week-005-05-bundesarchiv-bild-101iii-ege-240-05a-sterreich-heinrich-h.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/himmler-last-week/himmler-last-week-005-05-bundesarchiv-bild-101iii-ege-240-05a-sterreich-heinrich-h.jpg
+- Original:   
+- Video: The Last Week of Heinrich Himmler: Capture, Cyanide, Unmarked Grave https://www.youtube.com/watch?v=0mjCbju7-fI
+
+HLW-005
+
+### HLW-006: 06 bundesarchiv bild 101iii ege 240 32a sterreich heinrich himmler in ein
+- Date: 
+- Place: 
+- People: not identified
+- Collection: The Last Week of Heinrich Himmler
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/himmler-last-week-006-06-bundesarchiv-bild-101iii-ege-240-32a-sterreich-heinrich-h.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/himmler-last-week/himmler-last-week-006-06-bundesarchiv-bild-101iii-ege-240-32a-sterreich-heinrich-h.jpg
+- Original:   
+- Video: The Last Week of Heinrich Himmler: Capture, Cyanide, Unmarked Grave https://www.youtube.com/watch?v=0mjCbju7-fI
+
+HLW-006
+
+### HLW-007: 08 bundesarchiv bild 101iii mayr 035 08 griechenland heinrich himmler joc
+- Date: 
+- Place: 
+- People: not identified
+- Collection: The Last Week of Heinrich Himmler
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/himmler-last-week-007-08-bundesarchiv-bild-101iii-mayr-035-08-griechenland-heinric.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/himmler-last-week/himmler-last-week-007-08-bundesarchiv-bild-101iii-mayr-035-08-griechenland-heinric.jpg
+- Original:   
+- Video: The Last Week of Heinrich Himmler: Capture, Cyanide, Unmarked Grave https://www.youtube.com/watch?v=0mjCbju7-fI
+
+HLW-007
+
+### HLW-008: 09 bundesarchiv bild 101iii mayr 035 09 griechenland heinrich himmler joc
+- Date: 
+- Place: 
+- People: not identified
+- Collection: The Last Week of Heinrich Himmler
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/himmler-last-week-008-09-bundesarchiv-bild-101iii-mayr-035-09-griechenland-heinric.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/himmler-last-week/himmler-last-week-008-09-bundesarchiv-bild-101iii-mayr-035-09-griechenland-heinric.jpg
+- Original:   
+- Video: The Last Week of Heinrich Himmler: Capture, Cyanide, Unmarked Grave https://www.youtube.com/watch?v=0mjCbju7-fI
+
+HLW-008
+
+### HLW-009: 11 bundesarchiv bild 101iii moebius 146 06 russland heinrich himmler bei 
+- Date: 
+- Place: 
+- People: not identified
+- Collection: The Last Week of Heinrich Himmler
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/himmler-last-week-009-11-bundesarchiv-bild-101iii-moebius-146-06-russland-heinrich.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/himmler-last-week/himmler-last-week-009-11-bundesarchiv-bild-101iii-moebius-146-06-russland-heinrich.jpg
+- Original:   
+- Video: The Last Week of Heinrich Himmler: Capture, Cyanide, Unmarked Grave https://www.youtube.com/watch?v=0mjCbju7-fI
+
+HLW-009
+
+### HLW-010: 12 bundesarchiv bild 101iii weill 054 31a heinrich himmler in frankreich
+- Date: 
+- Place: 
+- People: not identified
+- Collection: The Last Week of Heinrich Himmler
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/himmler-last-week-010-12-bundesarchiv-bild-101iii-weill-054-31a-heinrich-himmler-i.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/himmler-last-week/himmler-last-week-010-12-bundesarchiv-bild-101iii-weill-054-31a-heinrich-himmler-i.jpg
+- Original:   
+- Video: The Last Week of Heinrich Himmler: Capture, Cyanide, Unmarked Grave https://www.youtube.com/watch?v=0mjCbju7-fI
+
+HLW-010
+
+### HLW-011: 13 bundesarchiv bild 101iii weill 056 36 metz heinrich himmler ehrenkompa
+- Date: 
+- Place: 
+- People: not identified
+- Collection: The Last Week of Heinrich Himmler
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/himmler-last-week-011-13-bundesarchiv-bild-101iii-weill-056-36-metz-heinrich-himml.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/himmler-last-week/himmler-last-week-011-13-bundesarchiv-bild-101iii-weill-056-36-metz-heinrich-himml.jpg
+- Original:   
+- Video: The Last Week of Heinrich Himmler: Capture, Cyanide, Unmarked Grave https://www.youtube.com/watch?v=0mjCbju7-fI
+
+HLW-011
+
+### HLW-012: 14 bundesarchiv bild 101iii weill 058 01 metz heinrich himmler sepp dietr
+- Date: 
+- Place: 
+- People: not identified
+- Collection: The Last Week of Heinrich Himmler
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/himmler-last-week-012-14-bundesarchiv-bild-101iii-weill-058-01-metz-heinrich-himml.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/himmler-last-week/himmler-last-week-012-14-bundesarchiv-bild-101iii-weill-058-01-metz-heinrich-himml.jpg
+- Original:   
+- Video: The Last Week of Heinrich Himmler: Capture, Cyanide, Unmarked Grave https://www.youtube.com/watch?v=0mjCbju7-fI
+
+HLW-012
+
+### HLW-013: 15 bundesarchiv bild 101iii weill 058 12 metz heinrich himmler mit offizi
+- Date: 
+- Place: 
+- People: not identified
+- Collection: The Last Week of Heinrich Himmler
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/himmler-last-week-013-15-bundesarchiv-bild-101iii-weill-058-12-metz-heinrich-himml.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/himmler-last-week/himmler-last-week-013-15-bundesarchiv-bild-101iii-weill-058-12-metz-heinrich-himml.jpg
+- Original:   
+- Video: The Last Week of Heinrich Himmler: Capture, Cyanide, Unmarked Grave https://www.youtube.com/watch?v=0mjCbju7-fI
+
+HLW-013
+
+### HLW-014: 16 bundesarchiv bild 101iii weill 058 14 metz heinrich himmler mit offizi
+- Date: 
+- Place: 
+- People: not identified
+- Collection: The Last Week of Heinrich Himmler
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/himmler-last-week-014-16-bundesarchiv-bild-101iii-weill-058-14-metz-heinrich-himml.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/himmler-last-week/himmler-last-week-014-16-bundesarchiv-bild-101iii-weill-058-14-metz-heinrich-himml.jpg
+- Original:   
+- Video: The Last Week of Heinrich Himmler: Capture, Cyanide, Unmarked Grave https://www.youtube.com/watch?v=0mjCbju7-fI
+
+HLW-014
+
+### HLW-015: 17 bundesarchiv bild 101iii weill 058 17 metz heinrich himmler bei waffen
+- Date: 
+- Place: 
+- People: not identified
+- Collection: The Last Week of Heinrich Himmler
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/himmler-last-week-015-17-bundesarchiv-bild-101iii-weill-058-17-metz-heinrich-himml.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/himmler-last-week/himmler-last-week-015-17-bundesarchiv-bild-101iii-weill-058-17-metz-heinrich-himml.jpg
+- Original:   
+- Video: The Last Week of Heinrich Himmler: Capture, Cyanide, Unmarked Grave https://www.youtube.com/watch?v=0mjCbju7-fI
+
+HLW-015
+
+### HLW-016: 18 bundesarchiv bild 101iii weill 058 18 metz heinrich himmler bei waffen
+- Date: 
+- Place: 
+- People: not identified
+- Collection: The Last Week of Heinrich Himmler
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/himmler-last-week-016-18-bundesarchiv-bild-101iii-weill-058-18-metz-heinrich-himml.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/himmler-last-week/himmler-last-week-016-18-bundesarchiv-bild-101iii-weill-058-18-metz-heinrich-himml.jpg
+- Original:   
+- Video: The Last Week of Heinrich Himmler: Capture, Cyanide, Unmarked Grave https://www.youtube.com/watch?v=0mjCbju7-fI
+
+HLW-016
+
+### HLW-017: 25 bundesarchiv bild 101iii weill 061 25 heinrich himmler in luxembourg
+- Date: 
+- Place: 
+- People: not identified
+- Collection: The Last Week of Heinrich Himmler
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/himmler-last-week-017-25-bundesarchiv-bild-101iii-weill-061-25-heinrich-himmler-in.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/himmler-last-week/himmler-last-week-017-25-bundesarchiv-bild-101iii-weill-061-25-heinrich-himmler-in.jpg
+- Original:   
+- Video: The Last Week of Heinrich Himmler: Capture, Cyanide, Unmarked Grave https://www.youtube.com/watch?v=0mjCbju7-fI
+
+HLW-017
+
+### HLW-018: 28 bundesarchiv bild 146 1978 116 33 heinrich himmler in halbstadt
+- Date: 
+- Place: 
+- People: not identified
+- Collection: The Last Week of Heinrich Himmler
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/himmler-last-week-018-28-bundesarchiv-bild-146-1978-116-33-heinrich-himmler-in-hal.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/himmler-last-week/himmler-last-week-018-28-bundesarchiv-bild-146-1978-116-33-heinrich-himmler-in-hal.jpg
+- Original:   
+- Video: The Last Week of Heinrich Himmler: Capture, Cyanide, Unmarked Grave https://www.youtube.com/watch?v=0mjCbju7-fI
+
+HLW-018
+
+### HLW-019: 32 bundesarchiv bild 183 j27809 heinrich himmler mit ss m nnern
+- Date: 
+- Place: 
+- People: not identified
+- Collection: The Last Week of Heinrich Himmler
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/himmler-last-week-019-32-bundesarchiv-bild-183-j27809-heinrich-himmler-mit-ss-m-nn.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/himmler-last-week/himmler-last-week-019-32-bundesarchiv-bild-183-j27809-heinrich-himmler-mit-ss-m-nn.jpg
+- Original:   
+- Video: The Last Week of Heinrich Himmler: Capture, Cyanide, Unmarked Grave https://www.youtube.com/watch?v=0mjCbju7-fI
+
+HLW-019
+
+### HLW-020: 33 bundesarchiv bild 183 l15327 spanien heinrich himmler bei franco
+- Date: 
+- Place: 
+- People: not identified
+- Collection: The Last Week of Heinrich Himmler
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/himmler-last-week-020-33-bundesarchiv-bild-183-l15327-spanien-heinrich-himmler-bei.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/himmler-last-week/himmler-last-week-020-33-bundesarchiv-bild-183-l15327-spanien-heinrich-himmler-bei.jpg
+- Original:   
+- Video: The Last Week of Heinrich Himmler: Capture, Cyanide, Unmarked Grave https://www.youtube.com/watch?v=0mjCbju7-fI
+
+HLW-020
+
+### HLW-021: 34 bundesarchiv bild 183 r98680 besprechung himmler mit m ller heydrich n
+- Date: 
+- Place: 
+- People: not identified
+- Collection: The Last Week of Heinrich Himmler
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/himmler-last-week-021-34-bundesarchiv-bild-183-r98680-besprechung-himmler-mit-m-ll.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/himmler-last-week/himmler-last-week-021-34-bundesarchiv-bild-183-r98680-besprechung-himmler-mit-m-ll.jpg
+- Original:   
+- Video: The Last Week of Heinrich Himmler: Capture, Cyanide, Unmarked Grave https://www.youtube.com/watch?v=0mjCbju7-fI
+
+HLW-021
+
+### HLW-022: 37 bundesarchiv bild 101iii adendorfii 088 15a russland bei charkow front
+- Date: 
+- Place: 
+- People: not identified
+- Collection: The Last Week of Heinrich Himmler
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/himmler-last-week-022-37-bundesarchiv-bild-101iii-adendorfii-088-15a-russland-bei.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/himmler-last-week/himmler-last-week-022-37-bundesarchiv-bild-101iii-adendorfii-088-15a-russland-bei.jpg
+- Original:   
+- Video: The Last Week of Heinrich Himmler: Capture, Cyanide, Unmarked Grave https://www.youtube.com/watch?v=0mjCbju7-fI
+
+HLW-022
+
+### HLW-023: 39 bundesarchiv bild 101iii alber 064 31a subhas chandra bose bei heinric
+- Date: 
+- Place: 
+- People: not identified
+- Collection: The Last Week of Heinrich Himmler
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/himmler-last-week-023-39-bundesarchiv-bild-101iii-alber-064-31a-subhas-chandra-bos.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/himmler-last-week/himmler-last-week-023-39-bundesarchiv-bild-101iii-alber-064-31a-subhas-chandra-bos.jpg
+- Original:   
+- Video: The Last Week of Heinrich Himmler: Capture, Cyanide, Unmarked Grave https://www.youtube.com/watch?v=0mjCbju7-fI
+
+HLW-023
+
+### HLW-024: 49 reichsfuhrer heinrich himmler wizytuje 14 dywizje grenadier w waffen s
+- Date: 
+- Place: 
+- People: not identified
+- Collection: The Last Week of Heinrich Himmler
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/himmler-last-week-024-49-reichsfuhrer-heinrich-himmler-wizytuje-14-dywizje-grenadi.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/himmler-last-week/himmler-last-week-024-49-reichsfuhrer-heinrich-himmler-wizytuje-14-dywizje-grenadi.jpg
+- Original:   
+- Video: The Last Week of Heinrich Himmler: Capture, Cyanide, Unmarked Grave https://www.youtube.com/watch?v=0mjCbju7-fI
+
+HLW-024
+
+### HLW-025: 50 bundesarchiv bild 101iii alber 164 18a gro mufti amin al husseini hein
+- Date: 
+- Place: 
+- People: not identified
+- Collection: The Last Week of Heinrich Himmler
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/himmler-last-week-025-50-bundesarchiv-bild-101iii-alber-164-18a-gro-mufti-amin-al.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/himmler-last-week/himmler-last-week-025-50-bundesarchiv-bild-101iii-alber-164-18a-gro-mufti-amin-al.jpg
+- Original:   
+- Video: The Last Week of Heinrich Himmler: Capture, Cyanide, Unmarked Grave https://www.youtube.com/watch?v=0mjCbju7-fI
+
+HLW-025
+
+### GP-001: 03 3 1 0 17 12495 9 1 34571 erster mai der feiertag der nationalen arbeit
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Goebbels and the Propaganda Machine
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/goebbels-propaganda-001-03-3-1-0-17-12495-9-1-34571-erster-mai-der-feiertag-der-nati.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/goebbels-propaganda/goebbels-propaganda-001-03-3-1-0-17-12495-9-1-34571-erster-mai-der-feiertag-der-nati.jpg
+- Original:   
+- Video: The Man Who Sold the War: Goebbels and the Propaganda Machine https://www.youtube.com/watch?v=ANZIkqrmVq8
+
+GP-001
+
+### GP-002: 04 judenboykott 1933 04 anti semitic nazi boycott of jewish businesses be
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Goebbels and the Propaganda Machine
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/goebbels-propaganda-002-04-judenboykott-1933-04-anti-semitic-nazi-boycott-of-jewish.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/goebbels-propaganda/goebbels-propaganda-002-04-judenboykott-1933-04-anti-semitic-nazi-boycott-of-jewish.jpg
+- Original:   
+- Video: The Man Who Sold the War: Goebbels and the Propaganda Machine https://www.youtube.com/watch?v=ANZIkqrmVq8
+
+GP-002
+
+### GP-003: 05 judenboykott 1933 04 anti semitic nazi boycott of jewish businesses sh
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Goebbels and the Propaganda Machine
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/goebbels-propaganda-003-05-judenboykott-1933-04-anti-semitic-nazi-boycott-of-jewish.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/goebbels-propaganda/goebbels-propaganda-003-05-judenboykott-1933-04-anti-semitic-nazi-boycott-of-jewish.jpg
+- Original:   
+- Video: The Man Who Sold the War: Goebbels and the Propaganda Machine https://www.youtube.com/watch?v=ANZIkqrmVq8
+
+GP-003
+
+### GP-004: 12 3 1 0 17 11968 7 1 32806 potsdam day 1933 03 21 ceremonial opening new
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Goebbels and the Propaganda Machine
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/goebbels-propaganda-004-12-3-1-0-17-11968-7-1-32806-potsdam-day-1933-03-21-ceremonia.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/goebbels-propaganda/goebbels-propaganda-004-12-3-1-0-17-11968-7-1-32806-potsdam-day-1933-03-21-ceremonia.jpg
+- Original:   
+- Video: The Man Who Sold the War: Goebbels and the Propaganda Machine https://www.youtube.com/watch?v=ANZIkqrmVq8
+
+GP-004
+
+### GP-005: 13 3 1 0 17 11968 8 1 32807 potsdam day 1933 03 21 ceremonial opening new
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Goebbels and the Propaganda Machine
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/goebbels-propaganda-005-13-3-1-0-17-11968-8-1-32807-potsdam-day-1933-03-21-ceremonia.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/goebbels-propaganda/goebbels-propaganda-005-13-3-1-0-17-11968-8-1-32807-potsdam-day-1933-03-21-ceremonia.jpg
+- Original:   
+- Video: The Man Who Sold the War: Goebbels and the Propaganda Machine https://www.youtube.com/watch?v=ANZIkqrmVq8
+
+GP-005
+
+### GP-006: 15 bundesarchiv bild 102 10547 berlin goebbels und g ring
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Goebbels and the Propaganda Machine
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/goebbels-propaganda-006-15-bundesarchiv-bild-102-10547-berlin-goebbels-und-g-ring.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/goebbels-propaganda/goebbels-propaganda-006-15-bundesarchiv-bild-102-10547-berlin-goebbels-und-g-ring.jpg
+- Original:   
+- Video: The Man Who Sold the War: Goebbels and the Propaganda Machine https://www.youtube.com/watch?v=ANZIkqrmVq8
+
+GP-006
+
+### GP-007: 16 bundesarchiv bild 102 13015 joseph goebbels und alfred rosenberg
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Goebbels and the Propaganda Machine
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/goebbels-propaganda-007-16-bundesarchiv-bild-102-13015-joseph-goebbels-und-alfred-ro.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/goebbels-propaganda/goebbels-propaganda-007-16-bundesarchiv-bild-102-13015-joseph-goebbels-und-alfred-ro.jpg
+- Original:   
+- Video: The Man Who Sold the War: Goebbels and the Propaganda Machine https://www.youtube.com/watch?v=ANZIkqrmVq8
+
+GP-007
+
+### GP-008: 17 bundesarchiv bild 102 13015a joseph goebbels und alfred rosenberg
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Goebbels and the Propaganda Machine
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/goebbels-propaganda-008-17-bundesarchiv-bild-102-13015a-joseph-goebbels-und-alfred-r.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/goebbels-propaganda/goebbels-propaganda-008-17-bundesarchiv-bild-102-13015a-joseph-goebbels-und-alfred-r.jpg
+- Original:   
+- Video: The Man Who Sold the War: Goebbels and the Propaganda Machine https://www.youtube.com/watch?v=ANZIkqrmVq8
+
+GP-008
+
+### GP-009: 19 bundesarchiv bild 102 14492 berlin presseempfang mit goebbels und hitl
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Goebbels and the Propaganda Machine
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/goebbels-propaganda-009-19-bundesarchiv-bild-102-14492-berlin-presseempfang-mit-goeb.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/goebbels-propaganda/goebbels-propaganda-009-19-bundesarchiv-bild-102-14492-berlin-presseempfang-mit-goeb.jpg
+- Original:   
+- Video: The Man Who Sold the War: Goebbels and the Propaganda Machine https://www.youtube.com/watch?v=ANZIkqrmVq8
+
+GP-009
+
+### GP-010: 20 bundesarchiv bild 146 1978 118 24a joseph goebbels bei empfang
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Goebbels and the Propaganda Machine
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/goebbels-propaganda-010-20-bundesarchiv-bild-146-1978-118-24a-joseph-goebbels-bei-em.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/goebbels-propaganda/goebbels-propaganda-010-20-bundesarchiv-bild-146-1978-118-24a-joseph-goebbels-bei-em.jpg
+- Original:   
+- Video: The Man Who Sold the War: Goebbels and the Propaganda Machine https://www.youtube.com/watch?v=ANZIkqrmVq8
+
+GP-010
+
+### GP-011: 21 bundesarchiv bild 146 1979 084 28a berlin joseph goebbels mit sewastop
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Goebbels and the Propaganda Machine
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/goebbels-propaganda-011-21-bundesarchiv-bild-146-1979-084-28a-berlin-joseph-goebbels.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/goebbels-propaganda/goebbels-propaganda-011-21-bundesarchiv-bild-146-1979-084-28a-berlin-joseph-goebbels.jpg
+- Original:   
+- Video: The Man Who Sold the War: Goebbels and the Propaganda Machine https://www.youtube.com/watch?v=ANZIkqrmVq8
+
+GP-011
+
+### GP-012: 23 bundesarchiv bild 183 1990 1002 500 besuch von hitler und goebbels bei
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Goebbels and the Propaganda Machine
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/goebbels-propaganda-012-23-bundesarchiv-bild-183-1990-1002-500-besuch-von-hitler-und.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/goebbels-propaganda/goebbels-propaganda-012-23-bundesarchiv-bild-183-1990-1002-500-besuch-von-hitler-und.jpg
+- Original:   
+- Video: The Man Who Sold the War: Goebbels and the Propaganda Machine https://www.youtube.com/watch?v=ANZIkqrmVq8
+
+GP-012
+
+### GP-013: 33 3 1 0 17 12495 10 1 34573 erster mai der feiertag der nationalen arbei
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Goebbels and the Propaganda Machine
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/goebbels-propaganda-013-33-3-1-0-17-12495-10-1-34573-erster-mai-der-feiertag-der-nat.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/goebbels-propaganda/goebbels-propaganda-013-33-3-1-0-17-12495-10-1-34573-erster-mai-der-feiertag-der-nat.jpg
+- Original:   
+- Video: The Man Who Sold the War: Goebbels and the Propaganda Machine https://www.youtube.com/watch?v=ANZIkqrmVq8
+
+GP-013
+
+### GP-014: 35 bundesarchiv b 145 bild p046287 berlin lustgarten rede goebbels
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Goebbels and the Propaganda Machine
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/goebbels-propaganda-014-35-bundesarchiv-b-145-bild-p046287-berlin-lustgarten-rede-go.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/goebbels-propaganda/goebbels-propaganda-014-35-bundesarchiv-b-145-bild-p046287-berlin-lustgarten-rede-go.jpg
+- Original:   
+- Video: The Man Who Sold the War: Goebbels and the Propaganda Machine https://www.youtube.com/watch?v=ANZIkqrmVq8
+
+GP-014
+
+### GP-015: 45 goebbels and nejiko suwa
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Goebbels and the Propaganda Machine
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/goebbels-propaganda-015-45-goebbels-and-nejiko-suwa.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/goebbels-propaganda/goebbels-propaganda-015-45-goebbels-and-nejiko-suwa.jpg
+- Original:   
+- Video: The Man Who Sold the War: Goebbels and the Propaganda Machine https://www.youtube.com/watch?v=ANZIkqrmVq8
+
+GP-015
+
+### M1-001: 05 uss hopewell dd 681 smoking after a hit by a japanese shore battery of
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Manila, February 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/manila-1945-001-05-uss-hopewell-dd-681-smoking-after-a-hit-by-a-japanese-sho.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/manila-1945/manila-1945-001-05-uss-hopewell-dd-681-smoking-after-a-hit-by-a-japanese-sho.jpg
+- Original:   
+- Video: Manila, February 1945: Liberation, Massacre and a City Destroyed https://www.youtube.com/watch?v=Mw8RAhKBnDU
+
+M1-001
+
+### M1-002: 06 infantrymen of the 20th infantry regiment advancing during fighting fo
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Manila, February 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/manila-1945-002-06-infantrymen-of-the-20th-infantry-regiment-advancing-durin.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/manila-1945/manila-1945-002-06-infantrymen-of-the-20th-infantry-regiment-advancing-durin.jpg
+- Original:   
+- Video: Manila, February 1945: Liberation, Massacre and a City Destroyed https://www.youtube.com/watch?v=Mw8RAhKBnDU
+
+M1-002
+
+### M1-003: 07 sc 270699 infantrymen of i co 20th inf 6th div advance up the side of 
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Manila, February 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/manila-1945-003-07-sc-270699-infantrymen-of-i-co-20th-inf-6th-div-advance-up.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/manila-1945/manila-1945-003-07-sc-270699-infantrymen-of-i-co-20th-inf-6th-div-advance-up.jpg
+- Original:   
+- Video: Manila, February 1945: Liberation, Massacre and a City Destroyed https://www.youtube.com/watch?v=Mw8RAhKBnDU
+
+M1-003
+
+### M1-004: 09 quezon bridge manila 10 july 1945
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Manila, February 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/manila-1945-004-09-quezon-bridge-manila-10-july-1945.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/manila-1945/manila-1945-004-09-quezon-bridge-manila-10-july-1945.jpg
+- Original:   
+- Video: Manila, February 1945: Liberation, Massacre and a City Destroyed https://www.youtube.com/watch?v=Mw8RAhKBnDU
+
+M1-004
+
+### M1-005: 10 santa cruz bridge manila 10 july 1945
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Manila, February 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/manila-1945-005-10-santa-cruz-bridge-manila-10-july-1945.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/manila-1945/manila-1945-005-10-santa-cruz-bridge-manila-10-july-1945.jpg
+- Original:   
+- Video: Manila, February 1945: Liberation, Massacre and a City Destroyed https://www.youtube.com/watch?v=Mw8RAhKBnDU
+
+M1-005
+
+### M1-006: 11 manilaintramuros
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Manila, February 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/manila-1945-006-11-manilaintramuros.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/manila-1945/manila-1945-006-11-manilaintramuros.jpg
+- Original:   
+- Video: Manila, February 1945: Liberation, Massacre and a City Destroyed https://www.youtube.com/watch?v=Mw8RAhKBnDU
+
+M1-006
+
+### M1-007: 40 manila001
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Manila, February 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/manila-1945-007-40-manila001.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/manila-1945/manila-1945-007-40-manila001.jpg
+- Original:   
+- Video: Manila, February 1945: Liberation, Massacre and a City Destroyed https://www.youtube.com/watch?v=Mw8RAhKBnDU
+
+M1-007
+
+### M1-008: 43 damage to the manila post office 1945
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Manila, February 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/manila-1945-008-43-damage-to-the-manila-post-office-1945.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/manila-1945/manila-1945-008-43-damage-to-the-manila-post-office-1945.jpg
+- Original:   
+- Video: Manila, February 1945: Liberation, Massacre and a City Destroyed https://www.youtube.com/watch?v=Mw8RAhKBnDU
+
+M1-008
+
+### M1-009: 44 fire damage to the manila post office 1945
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Manila, February 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/manila-1945-009-44-fire-damage-to-the-manila-post-office-1945.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/manila-1945/manila-1945-009-44-fire-damage-to-the-manila-post-office-1945.jpg
+- Original:   
+- Video: Manila, February 1945: Liberation, Massacre and a City Destroyed https://www.youtube.com/watch?v=Mw8RAhKBnDU
+
+M1-009
+
+### M1-010: 45 manila walled city destruction may 1945
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Manila, February 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/manila-1945-010-45-manila-walled-city-destruction-may-1945.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/manila-1945/manila-1945-010-45-manila-walled-city-destruction-may-1945.jpg
+- Original:   
+- Video: Manila, February 1945: Liberation, Massacre and a City Destroyed https://www.youtube.com/watch?v=Mw8RAhKBnDU
+
+M1-010
+
+### M1-011: 46 liberation men santo tomas
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Manila, February 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/manila-1945-011-46-liberation-men-santo-tomas.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/manila-1945/manila-1945-011-46-liberation-men-santo-tomas.jpg
+- Original:   
+- Video: Manila, February 1945: Liberation, Massacre and a City Destroyed https://www.youtube.com/watch?v=Mw8RAhKBnDU
+
+M1-011
+
+### M1-012: 47 santo tomas
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Manila, February 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/manila-1945-012-47-santo-tomas.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/manila-1945/manila-1945-012-47-santo-tomas.jpg
+- Original:   
+- Video: Manila, February 1945: Liberation, Massacre and a City Destroyed https://www.youtube.com/watch?v=Mw8RAhKBnDU
+
+M1-012
+
+### M1-013: 48 union theological seminary 16 july 1945
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Manila, February 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/manila-1945-013-48-union-theological-seminary-16-july-1945.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/manila-1945/manila-1945-013-48-union-theological-seminary-16-july-1945.jpg
+- Original:   
+- Video: Manila, February 1945: Liberation, Massacre and a City Destroyed https://www.youtube.com/watch?v=Mw8RAhKBnDU
+
+M1-013
+
+### M1-014: 49 80 g 273361
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Manila, February 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/manila-1945-014-49-80-g-273361.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/manila-1945/manila-1945-014-49-80-g-273361.jpg
+- Original:   
+- Video: Manila, February 1945: Liberation, Massacre and a City Destroyed https://www.youtube.com/watch?v=Mw8RAhKBnDU
+
+M1-014
+
+### M1-015: 50 80 g 273368
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Manila, February 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/manila-1945-015-50-80-g-273368.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/manila-1945/manila-1945-015-50-80-g-273368.jpg
+- Original:   
+- Video: Manila, February 1945: Liberation, Massacre and a City Destroyed https://www.youtube.com/watch?v=Mw8RAhKBnDU
+
+M1-015
+
+### M1-016: 51 80 g 273380
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Manila, February 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/manila-1945-016-51-80-g-273380.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/manila-1945/manila-1945-016-51-80-g-273380.jpg
+- Original:   
+- Video: Manila, February 1945: Liberation, Massacre and a City Destroyed https://www.youtube.com/watch?v=Mw8RAhKBnDU
+
+M1-016
+
+### M1-017: 52 80 g 273406
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Manila, February 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/manila-1945-017-52-80-g-273406.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/manila-1945/manila-1945-017-52-80-g-273406.jpg
+- Original:   
+- Video: Manila, February 1945: Liberation, Massacre and a City Destroyed https://www.youtube.com/watch?v=Mw8RAhKBnDU
+
+M1-017
+
+### M1-018: 53 80 g 273411
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Manila, February 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/manila-1945-018-53-80-g-273411.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/manila-1945/manila-1945-018-53-80-g-273411.jpg
+- Original:   
+- Video: Manila, February 1945: Liberation, Massacre and a City Destroyed https://www.youtube.com/watch?v=Mw8RAhKBnDU
+
+M1-018
+
+### M1-019: 55 manila002
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Manila, February 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/manila-1945-019-55-manila002.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/manila-1945/manila-1945-019-55-manila002.jpg
+- Original:   
+- Video: Manila, February 1945: Liberation, Massacre and a City Destroyed https://www.youtube.com/watch?v=Mw8RAhKBnDU
+
+M1-019
+
+### M1-020: 56 manila003
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Manila, February 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/manila-1945-020-56-manila003.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/manila-1945/manila-1945-020-56-manila003.jpg
+- Original:   
+- Video: Manila, February 1945: Liberation, Massacre and a City Destroyed https://www.youtube.com/watch?v=Mw8RAhKBnDU
+
+M1-020
+
+### M1-021: 57 manilabilibid001
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Manila, February 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/manila-1945-021-57-manilabilibid001.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/manila-1945/manila-1945-021-57-manilabilibid001.jpg
+- Original:   
+- Video: Manila, February 1945: Liberation, Massacre and a City Destroyed https://www.youtube.com/watch?v=Mw8RAhKBnDU
+
+M1-021
+
+### M1-022: 58 manilaescape
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Manila, February 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/manila-1945-022-58-manilaescape.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/manila-1945/manila-1945-022-58-manilaescape.jpg
+- Original:   
+- Video: Manila, February 1945: Liberation, Massacre and a City Destroyed https://www.youtube.com/watch?v=Mw8RAhKBnDU
+
+M1-022
+
+### M1-023: 60 aerial view of manila 51387769761
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Manila, February 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/manila-1945-023-60-aerial-view-of-manila-51387769761.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/manila-1945/manila-1945-023-60-aerial-view-of-manila-51387769761.jpg
+- Original:   
+- Video: Manila, February 1945: Liberation, Massacre and a City Destroyed https://www.youtube.com/watch?v=Mw8RAhKBnDU
+
+M1-023
+
+### M1-024: 61 bombing campaign southeast asia the pacific nara 292587
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Manila, February 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/manila-1945-024-61-bombing-campaign-southeast-asia-the-pacific-nara-292587.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/manila-1945/manila-1945-024-61-bombing-campaign-southeast-asia-the-pacific-nara-292587.jpg
+- Original:   
+- Video: Manila, February 1945: Liberation, Massacre and a City Destroyed https://www.youtube.com/watch?v=Mw8RAhKBnDU
+
+M1-024
+
+### M1-025: 62 ellington 165
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Manila, February 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/manila-1945-025-62-ellington-165.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/manila-1945/manila-1945-025-62-ellington-165.jpg
+- Original:   
+- Video: Manila, February 1945: Liberation, Massacre and a City Destroyed https://www.youtube.com/watch?v=Mw8RAhKBnDU
+
+M1-025
+
+### M1-026: 63 national assembly building ruins
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Manila, February 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/manila-1945-026-63-national-assembly-building-ruins.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/manila-1945/manila-1945-026-63-national-assembly-building-ruins.jpg
+- Original:   
+- Video: Manila, February 1945: Liberation, Massacre and a City Destroyed https://www.youtube.com/watch?v=Mw8RAhKBnDU
+
+M1-026
+
+### M1-027: 64 ernest stanley
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Manila, February 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/manila-1945-027-64-ernest-stanley.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/manila-1945/manila-1945-027-64-ernest-stanley.jpg
+- Original:   
+- Video: Manila, February 1945: Liberation, Massacre and a City Destroyed https://www.youtube.com/watch?v=Mw8RAhKBnDU
+
+M1-027
+
+### M1-028: 65 womenpows2
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Manila, February 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/manila-1945-028-65-womenpows2.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/manila-1945/manila-1945-028-65-womenpows2.jpg
+- Original:   
+- Video: Manila, February 1945: Liberation, Massacre and a City Destroyed https://www.youtube.com/watch?v=Mw8RAhKBnDU
+
+M1-028
+
+### M1-029: 87 devastated downtown manila with a calesa popular form of transportatio
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Manila, February 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/manila-1945-029-87-devastated-downtown-manila-with-a-calesa-popular-form-of.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/manila-1945/manila-1945-029-87-devastated-downtown-manila-with-a-calesa-popular-form-of.jpg
+- Original:   
+- Video: Manila, February 1945: Liberation, Massacre and a City Destroyed https://www.youtube.com/watch?v=Mw8RAhKBnDU
+
+M1-029
+
+### M1-030: 92 lst 917 lingayen gulf january 1945
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Manila, February 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/manila-1945-030-92-lst-917-lingayen-gulf-january-1945.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/manila-1945/manila-1945-030-92-lst-917-lingayen-gulf-january-1945.jpg
+- Original:   
+- Video: Manila, February 1945: Liberation, Massacre and a City Destroyed https://www.youtube.com/watch?v=Mw8RAhKBnDU
+
+M1-030
+
+### M1-031: 93 p 47ds and p 51ds at lingayen april 1945
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Manila, February 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/manila-1945-031-93-p-47ds-and-p-51ds-at-lingayen-april-1945.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/manila-1945/manila-1945-031-93-p-47ds-and-p-51ds-at-lingayen-april-1945.jpg
+- Original:   
+- Video: Manila, February 1945: Liberation, Massacre and a City Destroyed https://www.youtube.com/watch?v=Mw8RAhKBnDU
+
+M1-031
+
+### M1-032: 95 former internees of los banos with 11th airborne troopers 1945
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Manila, February 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/manila-1945-032-95-former-internees-of-los-banos-with-11th-airborne-troopers.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/manila-1945/manila-1945-032-95-former-internees-of-los-banos-with-11th-airborne-troopers.jpg
+- Original:   
+- Video: Manila, February 1945: Liberation, Massacre and a City Destroyed https://www.youtube.com/watch?v=Mw8RAhKBnDU
+
+M1-032
+
+### M1-033: 98 sailor on liberty in manila at fruitstand nara 520954
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Manila, February 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/manila-1945-033-98-sailor-on-liberty-in-manila-at-fruitstand-nara-520954.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/manila-1945/manila-1945-033-98-sailor-on-liberty-in-manila-at-fruitstand-nara-520954.jpg
+- Original:   
+- Video: Manila, February 1945: Liberation, Massacre and a City Destroyed https://www.youtube.com/watch?v=Mw8RAhKBnDU
+
+M1-033
+
+### M1-034: 99 japanese war crimes trials manila nara 292615
+- Date: 
+- Place: 
+- People: not identified
+- Collection: Manila, February 1945
+- Page: https://superaplicativos.github.io/ww2-colorized-photos/photos/manila-1945-034-99-japanese-war-crimes-trials-manila-nara-292615.html
+- Image: https://superaplicativos.github.io/ww2-colorized-photos/images/manila-1945/manila-1945-034-99-japanese-war-crimes-trials-manila-nara-292615.jpg
+- Original:   
+- Video: Manila, February 1945: Liberation, Massacre and a City Destroyed https://www.youtube.com/watch?v=Mw8RAhKBnDU
+
+M1-034
 

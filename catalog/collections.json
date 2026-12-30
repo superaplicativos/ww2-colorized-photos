@@ -287,5 +287,105 @@
   "description": "TODO: describe this collection.",
   "facts": [],
   "videos": []
+ },
+ {
+  "slug": "dday-normandy-1944",
+  "title": "D-Day, Normandy 1944",
+  "short": "D-Day, Normandy 1944",
+  "description": "Real archival photographs, restored and colorized, of the Normandy landings of 6 June 1944: the five beaches, the airborne drops and the Rangers at Pointe du Hoc.",
+  "facts": [],
+  "videos": [
+   "3egvFtxNw0A"
+  ]
+ },
+ {
+  "slug": "hiroshima-1945",
+  "title": "Hiroshima 1945",
+  "short": "Hiroshima 1945",
+  "description": "Real archival photographs, restored and colorized, of Hiroshima before and after 8:15 a.m. on 6 August 1945, the Enola Gay crew and the city of memory that followed.",
+  "facts": [],
+  "videos": [
+   "gOn_-lyS3MI"
+  ]
+ },
+ {
+  "slug": "eagles-nest-berghof",
+  "title": "Eagle's Nest and the Berghof",
+  "short": "Eagle's Nest and the Berghof",
+  "description": "Real archival photographs, restored and colorized, of Hitler's Obersalzberg: the Berghof, the Kehlsteinhaus, the 1945 bombing and what remains today.",
+  "facts": [],
+  "videos": [
+   "-DuzIX1wxMI"
+  ]
+ },
+ {
+  "slug": "pearl-harbor-1941",
+  "title": "Pearl Harbor, 7 December 1941",
+  "short": "Pearl Harbor, 7 December 1941",
+  "description": "Real archival photographs, restored and colorized, of the attack on Pearl Harbor: Battleship Row, the USS Arizona, Hickam Field and the USS Nevada.",
+  "facts": [],
+  "videos": [
+   "cLO0h4akLHs"
+  ]
+ },
+ {
+  "slug": "uboats-atlantic-war",
+  "title": "U-Boats: The Atlantic War",
+  "short": "U-Boats: The Atlantic War",
+  "description": "Real archival photographs, restored and colorized, of the U-boat war 1939-1945: wolfpacks, convoys, the captured U-505 and the pens.",
+  "facts": [],
+  "videos": [
+   "GURpT9LPlD0"
+  ]
+ },
+ {
+  "slug": "stalingrad-1942",
+  "title": "Stalingrad 1942-1943",
+  "short": "Stalingrad 1942-1943",
+  "description": "Real archival photographs, restored and colorized, of the Battle of Stalingrad and sniper Vasily Zaitsev, whose famous duel is treated as propaganda legend, not established fact.",
+  "facts": [],
+  "videos": [
+   "xbx6MHJTfWU"
+  ]
+ },
+ {
+  "slug": "bastogne-1944",
+  "title": "Bastogne, December 1944",
+  "short": "Bastogne, December 1944",
+  "description": "Real archival photographs, restored and colorized, of the siege of Bastogne in December 1944: the 101st Airborne, McAuliffe's 'Nuts!', air resupply and relief.",
+  "facts": [],
+  "videos": [
+   "lgzE89PlsFU"
+  ]
+ },
+ {
+  "slug": "himmler-last-week",
+  "title": "The Last Week of Heinrich Himmler",
+  "short": "The Last Week of Heinrich Himmler",
+  "description": "Real archival photographs, restored and colorized, tracing Heinrich Himmler to his capture at Bremervorde, his suicide by cyanide on 23 May 1945 and his unmarked grave.",
+  "facts": [],
+  "videos": [
+   "0mjCbju7-fI"
+  ]
+ },
+ {
+  "slug": "goebbels-propaganda",
+  "title": "Goebbels and the Propaganda Machine",
+  "short": "Goebbels and the Propaganda Machine",
+  "description": "Real archival photographs, restored and colorized, of Joseph Goebbels and the Nazi propaganda machine: ministry, radio, film, the 'big lie' and total war.",
+  "facts": [],
+  "videos": [
+   "ANZIkqrmVq8"
+  ]
+ },
+ {
+  "slug": "manila-1945",
+  "title": "Manila, February 1945",
+  "short": "Manila, February 1945",
+  "description": "Real archival photographs, restored and colorized, of Manila in February 1945: the liberation of Santo Tomas and Los Banos, the battle, the massacre of civilians and the ruined city.",
+  "facts": [],
+  "videos": [
+   "Mw8RAhKBnDU"
+  ]
  }
 ]
